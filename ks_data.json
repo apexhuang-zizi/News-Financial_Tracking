@@ -1,10 +1,10 @@
 [
  {
   "date": "2026-12-01",
-  "generatedAt": "2026-12-01T00:03:08+07:00",
+  "generatedAt": "2026-12-01T23:54:45+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
   "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
-  "poolSize": 42,
+  "poolSize": 43,
   "projects": [
    {
     "id": 2110062810,
@@ -18,11 +18,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 593222.0,
-    "usdPledged": "593222.0",
+    "pledged": 614916.0,
+    "usdPledged": "614916.0",
     "goalUsd": 10000.0,
-    "percentFunded": 5932.22,
-    "backers": 3732,
+    "percentFunded": 6149.16,
+    "backers": 3867,
     "deadline": 1799244023,
     "launchedAt": 1794924023,
     "staffPick": true,
@@ -34,10 +34,10 @@
      "ai",
      "mechanical keyboard"
     ],
-    "score": 0.7239,
+    "score": 0.6503,
     "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": "https://v2.kickstarter.com/1796036995-27VSgINL5PkohNUGuthWG%2BrIn%2Bt%2FGacuOixj4nHR4hs%3D/projects/5405349/video-1477659-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1796036995-27VSgINL5PkohNUGuthWG%2BrIn%2Bt%2FGacuOixj4nHR4hs%3D/projects/5405349/video-1477659-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11498595,
@@ -355,11 +355,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 20000.0,
-    "pledged": 687517.0,
-    "usdPledged": "687517.0",
+    "pledged": 709258.0,
+    "usdPledged": "709258.0",
     "goalUsd": 20000.0,
-    "percentFunded": 3437.585,
-    "backers": 3964,
+    "percentFunded": 3546.29,
+    "backers": 4069,
     "deadline": 1797786338,
     "launchedAt": 1794330338,
     "staffPick": true,
@@ -371,10 +371,10 @@
      "ai",
      "voice"
     ],
-    "score": 0.6444,
+    "score": 0.6455,
     "coverRemote": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794479140&width=1024&sig=UyS8SPLXyzmBY%2F9PRysXGpHgxxhcWCnbmpytFMtf8j0%3D",
-    "videoMp4": "https://v2.kickstarter.com/1795980918-28Ngq82Hx%2BFiJ6JOf2Z1SvLBFH9%2FsshSkWSgcX2YX3E%3D/projects/5413240/video-1476329-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1795980918-28Ngq82Hx%2BFiJ6JOf2Z1SvLBFH9%2FsshSkWSgcX2YX3E%3D/projects/5413240/video-1476329-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11519924,
@@ -972,11 +972,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 300000.0,
-    "pledged": 18575876.0,
-    "usdPledged": "18575876.0",
+    "pledged": 20023271.0,
+    "usdPledged": "20023271.0",
     "goalUsd": 300000.0,
-    "percentFunded": 6191.958666666666,
-    "backers": 33851,
+    "percentFunded": 6674.423666666667,
+    "backers": 33866,
     "deadline": 1797523230,
     "launchedAt": 1794931230,
     "staffPick": true,
@@ -984,10 +984,10 @@
      "Technology 热门"
     ],
     "kwHits": [],
-    "score": 0.6287,
+    "score": 0.63,
     "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
-    "videoMp4": "https://v2.kickstarter.com/1795977080-vMmxPUh6JDa%2BEPuBeh3%2Fzsk6UaP7IFdvrzI6eWfBdh8%3D/projects/5339535/video-1477755-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1795977080-vMmxPUh6JDa%2BEPuBeh3%2Fzsk6UaP7IFdvrzI6eWfBdh8%3D/projects/5339535/video-1477755-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11532338,
@@ -1224,11 +1224,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 236216.0,
-    "usdPledged": "236216.0",
+    "pledged": 237836.0,
+    "usdPledged": "237836.0",
     "goalUsd": 10000.0,
-    "percentFunded": 2362.16,
-    "backers": 1871,
+    "percentFunded": 2378.36,
+    "backers": 1885,
     "deadline": 1796479162,
     "launchedAt": 1793887162,
     "staffPick": true,
@@ -1239,10 +1239,10 @@
      "ai",
      "voice"
     ],
-    "score": 0.5917,
+    "score": 0.592,
     "coverRemote": "https://i.kickstarter.com/assets/055/883/871/80adb09f803a9521768699b466255e16_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794580560&width=1024&sig=JZgKyxrjuW%2FofgwXVzj%2BQ2uzibvU6V4Um0d9iDlxSPc%3D",
-    "videoMp4": "https://v2.kickstarter.com/1796050773-chO4u%2FSzeKscgMlGfyKzT6rBFXHdFQk4jDpVS4zJSnI%3D/projects/5397971/video-1471623-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1796050773-chO4u%2FSzeKscgMlGfyKzT6rBFXHdFQk4jDpVS4zJSnI%3D/projects/5397971/video-1471623-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11497576,
@@ -1634,450 +1634,41 @@
     ]
    },
    {
-    "id": 719050846,
-    "name": "TACO AI - The Natively Built AI Voice Typing Remote",
-    "blurb": "Speak naturally. TACO turns your words into clear, polished writing in the apps you use & keeps the next action within reach.",
-    "url": "https://www.kickstarter.com/projects/taco-ai/the-natively-built-ai-voice-typing-remote",
+    "id": 1353712873,
+    "name": "CUBE: The 4-in-1 Splittable Lantern, ZERO DARK CORNERS",
+    "blurb": "Splits Into 4 Lights|2K Lumens|Flashlight+Lantern|Shadowless Light|0.09lb Per Cube|3 Color Temps|IP54 Cradle|12H Runtime|Tripod Mount",
+    "url": "https://www.kickstarter.com/projects/magpietech/cube-the-4-in-1-splittable-lantern",
     "category": "Hardware",
-    "creator": "Taco AI",
-    "location": "London, UK",
-    "country": "the United Kingdom",
-    "currency": "GBP",
-    "currencySymbol": "£",
+    "creator": "Magpie Tech",
+    "location": "Wilmington, DE",
+    "country": "the United States",
+    "currency": "USD",
+    "currencySymbol": "$",
     "goal": 3000.0,
-    "pledged": 48165.0,
-    "usdPledged": "64209.98344605",
-    "goalUsd": 3999.38,
-    "percentFunded": 1605.5,
-    "backers": 525,
-    "deadline": 1796477439,
-    "launchedAt": 1792585839,
-    "staffPick": false,
+    "pledged": 114099.0,
+    "usdPledged": "114099.0",
+    "goalUsd": 3000.0,
+    "percentFunded": 3803.3,
+    "backers": 702,
+    "deadline": 1799283600,
+    "launchedAt": 1796050980,
+    "staffPick": true,
     "sources": [
-     "AI 关键词"
+     "Hardware 热门",
+     "Technology 热门"
     ],
-    "kwHits": [
-     "ai",
-     "voice"
-    ],
-    "score": 0.5836,
-    "coverRemote": "https://i.kickstarter.com/assets/055/710/069/dbe977e3e95319d8f81a1a0420c61066_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1793299262&width=1024&sig=ZqD23BdRfR9qYNw5HPVFC6QY%2BLk5OLtGrsxKzv9JTgE%3D",
-    "videoMp4": "https://v2.kickstarter.com/1795974109-4Vgt5MEwjXK1LdC53%2BQKfYUmVncgFbvdcD6MAOcLXBI%3D/projects/5399981/video-1472688-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1795974109-4Vgt5MEwjXK1LdC53%2BQKfYUmVncgFbvdcD6MAOcLXBI%3D/projects/5399981/video-1472688-hls_playlist.m3u8",
-    "rewards": [
-     {
-      "id": 11465139,
-      "price": 74.0,
-      "title": "Launch Special | TACO x1",
-      "desc": "⏰ First 12 Hours Only\\n\\n⚡️ 50% OFF｜$199 MSRP (save $100)\\n⚡️ Priority Free Shipping\\n⚡️ 12-Month Warranty\\n\\nNote: \\n-Shipping information will be collected in the fulfillment survey when the Kickstarter campaign ends.\\n\\n-Shipping fees will be collected through the fulfillment survey before delivery.",
-      "backers": 92,
-      "limit": null,
-      "remaining": null,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11511000,
-      "price": 82.0,
-      "title": "Super Early Bird | TACO x1",
-      "desc": "⏰ First 72 Hours Only\\n\\n⚡️ 45% OFF｜$199 MSRP (save $90)\\n⚡️ 12-Month Warranty\\n\\nNote: \\n-Shipping information will be collected in the fulfillment survey when the Kickstarter campaign ends.\\n\\n-Shipping fees will be collected through the fulfillment survey before delivery.",
-      "backers": 228,
-      "limit": null,
-      "remaining": null,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11465141,
-      "price": 82.0,
-      "title": "Super Early Bird | TACO x1",
-      "desc": "⏰ First 72 Hours Only\\n\\n⚡️ 45% OFF｜$199 MSRP (save $90)\\n⚡️ Priority Free Shipping\\n⚡️ 12-Month Warranty\\n\\nNote: \\n-Shipping information will be collected in the fulfillment survey when the Kickstarter campaign ends.\\n\\n-Shipping fees will be collected through the fulfillment survey before delivery.",
-      "backers": 110,
-      "limit": null,
-      "remaining": null,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     }
-    ],
-    "rewardsTotal": 8,
-    "tiersDate": "2026-12-01",
+    "kwHits": [],
+    "score": 0.587,
+    "coverRemote": "https://i.kickstarter.com/assets/056/053/507/ec9e0011a42edd95de2098537d6fed57_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796038663&width=1024&sig=CItttsoqKiA4frMaPjX9vwol8aE%2BiElDgOp6rpkNXZc%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [],
+    "rewardsTotal": 0,
+    "tiersDate": "",
     "tiersCarried": "",
-    "cues": [
-     [
-      0.02,
-      3.02,
-      "快速回复。一个新想法。"
-     ],
-     [
-      3.02,
-      5.02,
-      "一个简单的任务。"
-     ],
-     [
-      5.02,
-      8.0,
-      "为什么需要这么多的打字、点击"
-     ],
-     [
-      8.0,
-      9.02,
-      "和切换？"
-     ],
-     [
-      9.02,
-      11.02,
-      "认识塔可。"
-     ],
-     [
-      11.02,
-      13.18,
-      "手持式听写硬件"
-     ],
-     [
-      13.18,
-      15.02,
-      "语音和控制您的工作流程。"
-     ],
-     [
-      15.02,
-      18.83,
-      "视觉设计需要最终确定"
-     ],
-     [
-      18.83,
-      19.65,
-      "星期四。"
-     ],
-     [
-      19.65,
-      22.65,
-      "哦不，实际上是星期三。"
-     ],
-     [
-      22.65,
-      25.65,
-      "听写在你的手掌中。"
-     ],
-     [
-      25.65,
-      27.78,
-      "Taco 实时转录你的演讲，清理"
-     ],
-     [
-      27.78,
-      29.65,
-      "并遵循您的更正。"
-     ],
-     [
-      29.65,
-      32.65,
-      "一切都完成得非常快。"
-     ],
-     [
-      32.65,
-      34.65,
-      "你知道发生什么事吗，格蕾丝先生？"
-     ],
-     [
-      34.65,
-      37.0,
-      "询问下周三她是否有空"
-     ],
-     [
-      37.0,
-      37.65,
-      "到任何应用程序。"
-     ],
-     [
-      37.65,
-      39.41,
-      "不再需要通过应用程序寻找或到达"
-     ],
-     [
-      39.41,
-      40.65,
-      "用于您的键盘和鼠标。"
-     ],
-     [
-      40.65,
-      42.65,
-      "让 Taco 为您做一切。"
-     ],
-     [
-      42.65,
-      45.65,
-      "打开应用程序，听写消息并发送。"
-     ],
-     [
-      45.65,
-      53.14,
-      "这根本不是手绘风格。尝试一下"
-     ],
-     [
-      53.14,
-      54.26,
-      "再次。"
-     ],
-     [
-      54.26,
-      56.26,
-      "向后靠并放松。"
-     ],
-     [
-      56.26,
-      59.46,
-      "听写、发送、删除、滚动和切换"
-     ],
-     [
-      59.46,
-      61.26,
-      "应用程序全部用一只手完成。"
-     ],
-     [
-      61.26,
-      63.26,
-      "还在想清楚吗？"
-     ],
-     [
-      63.26,
-      65.28,
-      "从 Figma Design 构建此页面。做一个"
-     ],
-     [
-      65.28,
-      67.26,
-      "响应式和音乐现有组件。"
-     ],
-     [
-      67.26,
-      69.38,
-      "内置的提示工程师将您的"
-     ],
-     [
-      69.38,
-      71.55,
-      "将凌乱的想法转化为清晰、结构化的人工智能"
-     ],
-     [
-      71.55,
-      72.26,
-      "说明。"
-     ],
-     [
-      72.26,
-      74.26,
-      "不再打字。"
-     ],
-     [
-      74.26,
-      76.26,
-      "更容易控制。"
-     ],
-     [
-      76.26,
-      78.26,
-      "更多思考空间。"
-     ],
-     [
-      78.26,
-      79.26,
-      "塔可。"
-     ],
-     [
-      79.26,
-      81.26,
-      "说话和控制。"
-     ]
-    ],
-    "vttLang": "zh",
-    "story": [
-     {
-      "t": "p",
-      "x": "*   [**Meet TACO AI**](h:Meet-TACO-AI)",
-      "z": "* [**认识 TACO AI**](h:认识-TACO-AI)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**One-Handed Control, Replace your mouse**](h:One-Handed-Control-Replace-your-mouse)",
-      "z": "* [**单手控制，更换鼠标**](h:单手控制-更换鼠标)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**4x Faster Than Typing**](h:4x-Faster-Than-Typing)",
-      "z": "* [**比打字快 4 倍**](h:比打字快 4 倍)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Speak Naturally, Taco Polishes**](h:Speak-Naturally-Taco-Polishes)",
-      "z": "* [**自然地说话，Taco 抛光**](h:自然地说话-Taco 抛光)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**In Every App, on Every Device**](h:In-Every-App-on-Every-Device)",
-      "z": "* [**在每个应用程序中，在每个设备上**](h:在每个设备上的每个应用程序中)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Ergonomic Design**](h:Ergonomic-Design)",
-      "z": "* [**人体工程学设计**](h:人体工程学设计)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**See When it is Done**](h:See-When-it-is-Done)",
-      "z": "* [**查看何时完成**](h:查看何时完成)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Stay Local, Stay Vocal**](h:Stay-Local-Stay-Vocal)",
-      "z": "* [**保持本地化，保持声音**](h:保持本地化，保持声音)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**What's in the Box**](h:What-s-in-the-Box)",
-      "z": "* [**盒子里有什么**](h:盒子里有什么)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Rewards**](h:Rewards)",
-      "z": "* [**奖励**](h:奖励)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Timeline**](h:Timeline)",
-      "z": "* [**时间线**](h:时间线)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Connet with TACO AI**](h:Connet-with-TACO-AI)",
-      "z": "* [**与 TACO AI 连接**](h:Connet-with-TACO-AI)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Risks**](https://www.kickstarter.com/projects/taco-ai/risks-and-challenges)",
-      "z": "* [**风险**](https://www.kickstarter.com/projects/taco-ai/risks-and-challenges)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**AI Use**](https://www.kickstarter.com/projects/taco-ai/use-of-ai)",
-      "z": "* [**人工智能使用**](https://www.kickstarter.com/projects/taco-ai/use-of-ai)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Environmental Commitments**](https://www.kickstarter.com/projects/taco-ai/environmental-commitments)",
-      "z": "* [**环境承诺**](https://www.kickstarter.com/projects/taco-ai/environmental-commitments)"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/708/985/5946150060643ced81606e58a6388a3d_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793293850&width=680&sig=UGLmKNxMrZl64TrkRvfjDIsuRHSrSDxk4GAfgd2PWXU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/882/154/6b1e83943c6d4f8fb8ffec3b355fcb36_original.png?fit=scale-down&origin=ugc&q=100&v=1794567028&width=680&sig=hzjaiz5F%2BM5%2FMRIQY6Wncu5EDiXg0LSEx1lPicwnTes%3D"
-     },
-     {
-      "t": "p",
-      "x": "TACO AI is a handheld voice remote that turns talking into text and action. Hold it, speak, and your words are transcribed into polished text or a command our AI agent carries out for you.",
-      "z": "TACO AI 是一款手持式语音遥控器，可将谈话转化为文本和动作。握住它，说话，您的话语就会被转录成精美的文本或我们的人工智能代理为您执行的命令。"
-     },
-     {
-      "t": "p",
-      "x": "Use the tactile hardware buttons to submit or delete text, and the OLED touchscreen to move the pointer, scroll through a document, or switch apps. No typing, no hunting through menus.",
-      "z": "使用触觉硬件按钮提交或删除文本，使用 OLED 触摸屏移动指针、滚动文档或切换应用程序。无需打字，无需浏览菜单。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/882/164/e52b94409e9ee3380bce764608167460_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794567122&width=680&sig=KIUF9K8tvcwzg1rL0JFYrYuCoaxUJ1RlVJknp7eMet4%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/709/114/301d1eb7cb8ba37bf34aae3a49007b17_original.gif?fit=scale-down&origin=ugc&q=92&v=1793294494&width=680&sig=ANA2cmBFICtb8MwUiDxSieDXE3aMgU4Lyj7CRumq4g4%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/882/172/d3c20836bf4e5933ee084a13fb6457a9_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794567193&width=680&sig=sq1wOUHRxyfbRRb3vSWyoTB0kWF8CLeHrQ%2BG0QV%2BwUc%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/882/173/d7030ea4cc7bb0be2cdf4442ba8c62c5_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794567202&width=680&sig=w0gwn7dskibTM1Vv9o7WvCY9JG5VXfZ38Gev0RB850E%3D"
-     },
-     {
-      "t": "p",
-      "x": "With Taco in one hand, you can navigate by touch and put your voice to work: say what you want to write, or tell Taco what you want done. It’s a more natural way to interact with your devices.",
-      "z": "一只手握着 Taco，您可以通过触摸进行导航，并用您的声音工作：说出您想写的内容，或告诉 Taco 您想做的事情。这是与设备交互的更自然的方式。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/882/174/05f618246c7f08553436973c15700cd5_original.png?fit=scale-down&origin=ugc&q=100&v=1794567230&width=680&sig=0qn4I%2F3fuIZSlj1Uc2yUbwl4KcW%2BmyWT0WtL4cGPksw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/789/431/17f9e9f8e3aad79b51bae4da1ef571ac_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793889827&width=680&sig=qBFK%2BwKQYcqUbhq7u2myX%2BOUx1SFDxZustu%2BAZZIPVg%3D"
-     },
-     {
-      "t": "p",
-      "x": "Lean back and work on your terms. With Taco in hand, you can work more comfortably, stay in control, and get more done with fewer interruptions.",
-      "z": "向后靠并按照您的方式工作。有了 Taco，您可以更舒适地工作，保持控制，并在更少的干扰下完成更多工作。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/599/166/142783c6ebbdb5ac75ec67da88e77d11_original.webp?fit=scale-down&origin=ugc&q=92&v=1792569673&width=680&sig=kyn7n3ZZHtirGjwQvKve61yooxii2ynMNYdxB0hfAb0%3D"
-     },
-     {
-      "t": "p",
-      "x": "Get[20% Cash back](https://pixel-marketing.kickbooster.me/boost/taco-ai-the-natively-built-ai)on every [TACO A I](https://pixel-marketing.kickbooster.me/boost/taco-ai-the-natively-built-ai) pledge made through your referral link.",
-      "z": "通过推荐链接做出的每个 [TACO A I](https://pixel-marketing.kickbooster.me/boost/taco-ai-the-natively-built-ai) 承诺均可获得 [20% 现金返还](https://pixel-marketing.kickbooster.me/boost/taco-ai-the-natively-built-ai)。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/734/891/1f39f6b6070dcfb417e1bf8e65e6baeb_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793530166&width=680&sig=YlV8%2B%2BYrmCAFeBHBpQIu3jt%2Fsw0MBSbbzlBs1zTsSGw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/789/216/67fba84ea17b23e77e3bb84ece7664df_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793888679&width=680&sig=b7jrIGZyQt9jZT6ncuvNRBLUSOWfE70uMnMwuqxsVYU%3D"
-     },
-     {
-      "t": "p",
-      "x": "Press and hold the Action Button, say what you need in a plain language, and let Taco’s AI agent do in seconds what might take you minutes or even hours - whether it’s opening an app, finding information, or drafting content.",
-      "z": "按住操作按钮，用简单的语言说出您的需求，然后让 Taco 的 AI 代理在几秒钟内完成可能需要您几分钟甚至几小时的操作 - 无论是打开应用程序、查找信息还是起草内容。"
-     },
-     {
-      "t": "p",
-      "x": "Taco’s AI agent builds up a memory of you, so it gets better the more you use it. When it's unsure, it asks for clarification, and gets your permission before taking important actions.",
-      "z": "Taco 的人工智能代理会建立你的记忆，所以你使用得越多，记忆就会越好。当不确定时，它会要求澄清，并在采取重要行动之前获得您的许可。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/586/875/35a2f8bd425a94902862030e47b1552c_original.gif?fit=scale-down&origin=ugc&q=92&v=1792503558&width=680&sig=wXBF9nbSppykjeHgeZ6VEX8yAprtliZnyme8BmHAzpQ%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/789/254/2c823c76c5cf59f0e1ae342be34fd65f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793888830&width=680&sig=ca5i5QhYn8ffHRm4XV2FPCKLnOEgnshdITzO5ad37O8%3D"
-     },
-     {
-      "t": "p",
-      "x": "Tap on your recent apps on the TACO touchscreen to bring its window to the front. You can also customize the on-screen buttons for shortcuts you use often.",
-      "z": "在 TACO 触摸屏上点击您最近使用的应用程序，将其窗口置于前面。您还可以自定义经常使用的快捷方式的屏幕按钮。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/586/885/c68ea924fc44ceb890059a98517582d6_original.gif?fit=scale-down&origin=ugc&q=92&v=1792503578&width=680&sig=9hZS7mKOfR9%2BglTKQbma0%2FkPasa1WdT4uUSqBh8k46Q%3D"
-     },
-     {
-      "t": "p",
-      "x": "Dictating emails, messages, documents, code, and AI prompts straight into the field you're working in. For anything longer than a few words, speaking it out loud beats typing character by character — on compatible desktop and mobile devices alike.",
-      "z": "听写电子邮件、消息、文档、代码和人工智能提示可以直接进入您正在工作的领域。对于超过几个单词的任何内容，大声说出比逐个字符地打字要好——在兼容的桌面和移动设备上都是如此。"
-     },
-     {
-      "t": "p",
-      "x": "Talk the way you actually think — trail off, circle back, correct yourself mid-sentence. TACO AI strips out the filler words and false starts and cleans up the self-corrections, so what lands on the page already reads like a first draft, not a transcript. A single tap on the Action Button directly sends or submits the text.",
-      "z": "按照你真正的想法说话——声音减弱，回过头来，在句子中纠正自己。 TACO AI 会剔除填充词和错误的开头，并清理自我更正，因此页面上的内容读起来就像初稿，而不是抄本。单击操作按钮即可直接发送或提交文本。"
-     },
-     {
-      "t": "p",
-      "x": "TACO AI intelligently understands the context and shapes the wording and format to match - more formal for an email, shorter for a message, structured for meeting notes, direct for an AI prompt.",
-      "z": "TACO AI 智能地理解上下文，并塑造与之匹配的措辞和格式——对于电子邮件来说更正式，对于消息来说更短，对于会议记录来说是结构化的，对于人工智能提示来说是直接的。"
-     }
-    ]
+    "cues": [],
+    "vttLang": "",
+    "story": []
    }
   ]
  },
