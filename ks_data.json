@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T05:15:49+07:00",
+  "generatedAt": "2026-12-03T19:30:33+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
   "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
   "poolSize": 41,
@@ -18,11 +18,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 300000.0,
-    "pledged": 20503470.0,
-    "usdPledged": "20503470.0",
+    "pledged": 20662195.0,
+    "usdPledged": "20662195.0",
     "goalUsd": 300000.0,
-    "percentFunded": 6834.49,
-    "backers": 34203,
+    "percentFunded": 6887.398333333333,
+    "backers": 34323,
     "deadline": 1797523230,
     "launchedAt": 1794931230,
     "staffPick": true,
@@ -30,17 +30,17 @@
      "Technology 热门"
     ],
     "kwHits": [],
-    "score": 0.7557,
+    "score": 0.7559,
     "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1796297476-RyD66dYZxdYKuY4pxoaKkOqlWolhnEImEzh9RXNQo6k%3D/projects/5339535/video-1477755-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796297476-RyD66dYZxdYKuY4pxoaKkOqlWolhnEImEzh9RXNQo6k%3D/projects/5339535/video-1477755-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11532338,
       "price": 359.0,
       "title": "Flipper One — Pre-order Special",
       "desc": "Exclusive price for Pre-order coupon holders only\\n35% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 12483,
+      "backers": 12488,
       "limit": null,
       "remaining": null,
       "eta": 1814400000,
@@ -51,9 +51,9 @@
       "price": 399.0,
       "title": "Flipper One — Kickstarter Special",
       "desc": "Limited Kickstarter Special Price\\n25% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 7212,
+      "backers": 7302,
       "limit": 15000,
-      "remaining": 7788,
+      "remaining": 7698,
       "eta": 1814400000,
       "shipping": "restricted"
      },
@@ -62,7 +62,7 @@
       "price": 759.0,
       "title": "Ultimate Bundle — F1 + 5G + SDR + LoRa",
       "desc": "Limited Early Bird Price\\n35% Off Estimate Retail Price\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 8543,
+      "backers": 8729,
       "limit": null,
       "remaining": null,
       "eta": 1814400000,
@@ -70,8 +70,8 @@
      }
     ],
     "rewardsTotal": 18,
-    "tiersDate": "2026-12-02",
-    "tiersCarried": "2026-12-02",
+    "tiersDate": "2026-12-03",
+    "tiersCarried": "",
     "cues": [],
     "vttLang": "",
     "story": [
@@ -82,27 +82,27 @@
      {
       "t": "p",
       "x": "Flipper One runs on completely open-source Linux firmware with a mainline kernel. This means full compatibility with the latest kernel versions:",
-      "z": "Flipper One 在带有主线内核的完全开源 Linux 固件上运行。这意味着与最新内核版本完全兼容："
+      "z": "Flipper One 运行在完全开源的 Linux 固件上，采用主线内核。这意味着与最新内核版本完全兼容："
      },
      {
       "t": "p",
       "x": "*   Mainline Linux kernel support — full support in upstream Linux kernel.",
-      "z": "* 主线 Linux 内核支持 — 上游 Linux 内核的完全支持。"
+      "z": "* 主线 Linux 内核支持 — 在上游 Linux 内核中提供全面支持。"
      },
      {
       "t": "p",
       "x": "*   No binary blobs — no proprietary code or binaries in the boot process.",
-      "z": "* 无二进制 blob — 启动过程中没有专有代码或二进制文件。"
+      "z": "* 无二进制 Blob — 启动过程中没有专有代码或二进制文件。"
      },
      {
       "t": "p",
       "x": "*   No vendor-locked BSP — free from outdated vendor board support packages.",
-      "z": "* 无供应商锁定的 BSP — 不受过时的供应商板支持包的影响。"
+      "z": "* 无供应商锁定 BSP — 无需使用过时的供应商板级支持包。"
      },
      {
       "t": "p",
       "x": "Our goal is to create a fully upstream-supported ARM computer that never becomes outdated, along with a well-documented platform giving the community maximum freedom to customize. To pull this off, we've [partnered with the Collabora team](https://www.collabora.com/news-and-blog/news-and-events/collabora-flipper-opening-up-the-rk3576.html), well-known contributors to the Linux kernel.",
-      "z": "我们的目标是创建一款完全受上游支持且永不过时的 ARM 计算机，以及一个文档齐全的平台，为社区提供最大程度的定制自由。为了实现这一目标，我们与 Collabora 团队合作，他们是 Linux 内核的知名贡献者。"
+      "z": "我们的目标是打造一款完全由上游支持的 ARM 电脑，使其永远不会过时，同时提供一个文档齐全的平台，让社区享有最大的定制自由。为了实现这一目标，我们[与 Collabora 团队](https://www.collabora.com/news-and-blog/news-and-events/collabora-flipper-opening-up-the-rk3576.html)建立了合作关系，该团队是 Linux 内核的知名贡献者。"
      },
      {
       "t": "img",
@@ -111,12 +111,12 @@
      {
       "t": "p",
       "x": "*   Layer 0 (Zero) — Offline point-to-point access-control protocols: NFC, low-frequency RFID, Sub-1 GHz radio, Infrared, wired protocols like iButton, UART, SPI, I2C. Based on a low-power microcontroller.",
-      "z": "* 第 0 层（零）— 离线点对点访问控制协议：NFC、低频 RFID、Sub-1 GHz 无线电、红外、有线协议，如 iButton、UART、SPI、I2C。基于低功耗微控制器。"
+      "z": "* 第0层（零层）— 离线点对点访问控制协议：NFC、低频RFID、Sub-1 GHz无线电、红外、有线协议（如iButton、UART、SPI、I2C）。基于低功耗微控制器。"
      },
      {
       "t": "p",
       "x": "*   Layer 1 (One) — Everything that's IP-connected: Wi-Fi, Ethernet, 5G, and satellite. It's all about networking, data transfer, and high-performance computing. An open Linux toolkit running on powerful hardware, enough computing power to handle SDR and local AI.",
-      "z": "* 第 1 层（一）- IP 连接的一切：Wi-Fi、以太网、5G 和卫星。这一切都与网络、数据传输和高性能计算有关。一个开放的Linux工具包，运行在强大的硬件上，有足够的计算能力来处理SDR和本地AI。"
+      "z": "* 第1层（一层）——所有通过IP连接的设备：Wi-Fi、以太网、5G和卫星。核心在于联网、数据传输和高性能计算。一个在强大硬件上运行的开放式Linux工具包，具备足够的算力来处理SDR和本地AI。"
      },
      {
       "t": "img",
@@ -125,7 +125,7 @@
      {
       "t": "p",
       "x": "So they're not \"newer\" and \"older\" generations of the same product. Flipper One doesn't replace Flipper Zero — they're different categories of devices. Comparing them directly would be like comparing a hammer to a screwdriver.",
-      "z": "因此它们不是同一产品的“新”和“旧”代。 Flipper One 不会取代 Flipper Zero——它们是不同类别的设备。直接比较它们就像将锤子与螺丝刀进行比较一样。"
+      "z": "因此，它们并不是同一款产品的“更新”和“更旧”的代际产品。Flipper One 并不取代 Flipper Zero，它们属于不同类别的设备。直接比较它们就像拿锤子和螺丝刀作比较。"
      },
      {
       "t": "img",
@@ -134,17 +134,17 @@
      {
       "t": "p",
       "x": "*   Low-power MCU (Raspberry Pi RP2350) — manages LCD display, buttons, power and controls system boot stages.",
-      "z": "* 低功耗 MCU (Raspberry Pi RP2350) — 管理 LCD 显示屏、按钮、电源并控制系统启动阶段。"
+      "z": "* 低功耗 MCU（Raspberry Pi RP2350）— 管理液晶显示屏、按钮、电源并控制系统启动阶段。"
      },
      {
       "t": "p",
       "x": "*   High-performance CPU (Rockchip RK3576) — runs Linux kernel and user apps, and manages high-speed peripheral interfaces: Ethernet, Wi-Fi, PCIe, USB, HDMI, etc.",
-      "z": "* 高性能 CPU (Rockchip RK3576) — 运行 Linux 内核和用户应用程序，并管理高速外围接口：以太网、Wi-Fi、PCIe、USB、HDMI 等。"
+      "z": "* 高性能 CPU（Rockchip RK3576）——运行 Linux 内核和用户应用程序，并管理高速外围接口：以太网、Wi-Fi、PCIe、USB、HDMI 等。"
      },
      {
       "t": "p",
       "x": "The idea behind the [2-processor architecture](https://docs.flipper.net/one/mcu-firmware/architecture) is to make Flipper One a fully standalone device that remains operational even if the user completely breaks the Linux system. It allows to recover OS without needing an external computer or additional software.",
-      "z": "[2 处理器架构](https://docs.flipper.net/one/mcu-firmware/architecture) 背后的想法是使 Flipper One 成为一款完全独立的设备，即使用户完全破坏 Linux 系统也能保持运行。它允许恢复操作系统，而无需外部计算机或其他软件。"
+      "z": "[双处理器架构](https://docs.flipper.net/one/mcu-firmware/architecture)的理念是，即使用户完全破坏了Linux系统，Flipper One也能作为一个完全独立的设备保持运行。它允许在不需要外部计算机或额外软件的情况下恢复操作系统。"
      },
      {
       "t": "img",
@@ -153,32 +153,32 @@
      {
       "t": "p",
       "x": "Connect Flipper One to a laptop with a single USB-C cable to get SSH console access and charge the device at the same time. No extra adapters are needed for Linux console access or power — Flipper One can simultaneously emulate a USB network adapter, a serial (COM port), or disk device.![Image 8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)",
-      "z": "使用一根 USB-C 电缆将 Flipper One 连接到笔记本电脑，以访问 SSH 控制台并同时为设备充电。 Linux 控制台访问或电源不需要额外的适配器 - Flipper One 可以同时模拟 USB 网络适配器、串行（COM 端口）或磁盘设备。！[图片8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scal e-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)"
+      "z": "使用一根USB-C线缆将Flipper One连接到笔记本电脑，即可获得SSH控制台访问权限，并同时为设备充电。访问 Linux 控制台或供电无需额外的适配器——Flipper One 可以同时模拟 USB 网络适配器、串行（COM 端口）或磁盘设备！[图片 8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)"
      },
      {
       "t": "p",
       "x": "*   Power IN/OUT — the USB-C1 port supports 5–20 V Power Delivery and can charge Flipper One or power your laptop.",
-      "z": "* 电源输入/输出 — USB-C1 端口支持 5–20 V 供电，可为 Flipper One 充电或为笔记本电脑供电。"
+      "z": "* 电源输入/输出 — USB-C1 端口支持 5–20 V 电源传输，可为 Flipper One 充电或为您的笔记本电脑供电。"
      },
      {
       "t": "p",
       "x": "*   Device Emulation — the same port also emulates a USB network adapter, serial device, or disk drive. All at speeds of up to 5 Gbps.",
-      "z": "* 设备仿真 — 同一端口还可以仿真 USB 网络适配器、串行设备或磁盘驱动器。全部速度高达 5 Gbps。"
+      "z": "* 设备仿真 — 同一端口还可仿真 USB 网络适配器、串行设备或磁盘驱动器。所有速度均高达 5 Gbps。"
      },
      {
       "t": "p",
       "x": "Connect Flipper One to an external display using a single USB Type-C cable and get a full desktop experience. ![Image 9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=scale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)",
-      "z": "使用一根 USB Type-C 电缆将 Flipper One 连接到外部显示器，并获得完整的桌面体验。 ![图片9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=sc ale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)"
+      "z": "使用一根USB Type-C线缆将Flipper One连接到外接显示器，即可获得完整的桌面体验。！[图片 9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=scale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)"
      },
      {
       "t": "p",
       "x": "*   USB DisplayPort Alt Mode — video output at 4K@120Hz to an external display over a single USB-C cable.",
-      "z": "* USB DisplayPort Alt 模式 — 通过单根 USB-C 电缆以 4K@120Hz 的视频输出到外部显示器。"
+      "z": "* USB DisplayPort Alt 模式 — 通过单根 USB-C 线缆以 4K@120Hz 的分辨率将视频输出到外接显示器。"
      },
      {
       "t": "p",
       "x": "*   USB Host + Charging — connect peripherals such as a keyboard and mouse through your monitor’s USB hub while charging Flipper One over the same cable.",
-      "z": "* USB 主机 + 充电 — 通过显示器的 USB 集线器连接键盘和鼠标等外围设备，同时通过同一根电缆为 Flipper One 充电。"
+      "z": "* USB 主机 + 充电 — 通过显示器的 USB 集线器连接键盘和鼠标等外围设备，同时通过同一根线缆为 Flipper One 充电。"
      },
      {
       "t": "img",
@@ -187,12 +187,12 @@
      {
       "t": "p",
       "x": "We wanted to make alternative firmware development for Flipper One easier. You can debug and perform a full system recovery through the same primary USB-C port (USB-C1). For most development tasks, you won't need a separate debugger.",
-      "z": "我们希望让 Flipper One 的替代固件开发变得更加容易。您可以通过同一主 USB-C 端口 (USB-C1) 调试并执行完整系统恢复。对于大多数开发任务，您不需要单独的调试器。"
+      "z": "我们希望让Flipper One的替代固件开发变得更加容易。您可以通过同一个主USB-C端口（USB-C1）进行调试和执行完整系统恢复。对于大多数开发任务，您不需要单独的调试器。"
      },
      {
       "t": "p",
       "x": "Using the USB-C1 port, you can access the debug console & BOOTSEL mode for recovering the RP2350 MCU, and MaskROM mode for recovering the RK3576 CPU.",
-      "z": "使用USB-C1端口，您可以访问调试控制台和BOOTSEL模式以恢复RP2350 MCU，以及MaskROM模式以恢复RK3576 CPU。"
+      "z": "使用 USB-C1 端口，您可以访问调试控制台和 BOOTSEL 模式以恢复 RP2350 MCU，以及 MaskROM 模式以恢复 RK3576 CPU。"
      },
      {
       "t": "img",
@@ -201,32 +201,32 @@
      {
       "t": "p",
       "x": "*   2× Gigabit Ethernet— two independent WAN/LAN ports, each running at 1 Gbps. Can be used for a transparent bridge, MitM sniffing, and more.",
-      "z": "* 2 个千兆位以太网 — 两个独立的 WAN/LAN 端口，每个端口以 1 Gbps 运行。可用于透明桥、MitM 嗅探等。"
+      "z": "* 2 个千兆以太网端口——两个独立的 WAN/LAN 端口，每个端口的运行速度均为 1 Gbps。可用于透明网桥、中间人攻击嗅探等。"
      },
      {
       "t": "p",
       "x": "*   Wi-Fi 6E— based on the MT7921AUN chipset with monitor mode support. Covers 2.4/5/6 GHz bands and can run as both a Wi-Fi Client (STA) and a Hotspot (AP).",
-      "z": "* Wi-Fi 6E — 基于 MT7921AUN 芯片组，支持监控模式。覆盖 2.4/5/6 GHz 频段，可作为 Wi-Fi 客户端 (STA) 和热点 (AP) 运行。"
+      "z": "* Wi-Fi 6E— 基于 MT7921AUN 芯片组，支持监视模式。覆盖 2.4/5/6 GHz 频段，既可以作为 Wi-Fi 客户端 (STA) 运行，也可以作为热点 (AP) 运行。"
      },
      {
       "t": "p",
       "x": "*   Cellular modem— 5G or LTE modem via the M.2 expansion module, with support for external antennas. Accepts a physical Nano SIM (4FF) and eSIM.",
-      "z": "* 蜂窝调制解调器 — 通过 M.2 扩展模块的 5G 或 LTE 调制解调器，支持外部天线。接受物理 Nano SIM (4FF) 和 eSIM。"
+      "z": "* 蜂窝调制解调器——通过 M.2 扩展模块实现的 5G 或 LTE 调制解调器，支持外置天线。支持物理 Nano SIM 卡 (4FF) 和 eSIM 卡。"
      },
      {
       "t": "p",
       "x": "*   USB Ethernet— up to 5 Gbps emulated over USB-C. Connect your laptop or smartphone via a USB cable to add an extra network interface. Works via USB CDC-NCM, so no drivers are required.",
-      "z": "* USB 以太网 — 通过 USB-C 模拟高达 5 Gbps。通过 USB 电缆连接您的笔记本电脑或智能手机以添加额外的网络接口。通过 USB CDC-NCM 工作，因此无需驱动程序。"
+      "z": "* USB 以太网——通过 USB-C 模拟，速度高达 5 Gbps。通过 USB 线缆连接您的笔记本电脑或智能手机，即可添加额外的网络接口。通过 USB CDC-NCM 工作，因此无需驱动程序。"
      },
      {
       "t": "p",
       "x": "Out of the box, Flipper One can work as a gateway to any network, a multi-hotspot bridge, an inline Ethernet sniffer, a USB Wi-Fi/Ethernet adapter for a PC or phone.",
-      "z": "Flipper One 开箱即用，可以用作任何网络的网关、多热点桥接器、内联以太网嗅探器、PC 或手机的 USB Wi-Fi/以太网适配器。"
+      "z": "Flipper One 开箱即用，可作为任何网络的网关、多热点网桥、串联式以太网嗅探器、用于电脑或手机的 USB Wi-Fi/以太网适配器。"
      },
      {
       "t": "p",
       "x": "Analyze wired and wireless IP networks: discover active hosts, scan for open ports and services, detect network attacks and report anomalies. Flipper One comes with built-in apps for network analysis, mapping network topology, and detecting host misconfigurations.![Image 13](https://i.kickstarter.com/assets/055/901/978/c2894be981d98c00ee8d0a063b05ceb1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794772894&width=1360&sig=b8%2BQACZj70PNfVrKKT0uzYmMNTfFCY8OEM1kvDS5CGM%3D)It can also identify vulnerable and outdated services, act as a honeypot to detect network scanning activity, and save the results as exportable reports.",
-      "z": "分析有线和无线 IP 网络：发现活动主机、扫描开放端口和服务、检测网络攻击并报告异常情况。 Flipper One 附带用于网络分析、映射网络拓扑和检测主机错误配置的内置应用程序。！[图片13](https://i.kickstarter.com/assets/055/901/978/c2894be981d98c00ee8d0a063b05ceb1_original.jpg?fit=sca le-down&origin=ugc&q=92&v=1794772894&width=1360&sig=b8%2BQACZj70PNfVrKKT0uzYmMNTfFCY8OEM1kvDS5CGM%3D)It还可以识别易受攻击和过时的服务，充当蜜罐来检测网络扫描活动，并将结果保存为可导出的报告。"
+      "z": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
      },
      {
       "t": "img",
@@ -270,11 +270,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 20000.0,
-    "pledged": 747598.0,
-    "usdPledged": "747598.0",
+    "pledged": 762744.0,
+    "usdPledged": "762744.0",
     "goalUsd": 20000.0,
-    "percentFunded": 3737.99,
-    "backers": 4264,
+    "percentFunded": 3813.72,
+    "backers": 4334,
     "deadline": 1797786338,
     "launchedAt": 1794330338,
     "staffPick": true,
@@ -286,10 +286,10 @@
      "ai",
      "voice"
     ],
-    "score": 0.6557,
+    "score": 0.6564,
     "coverRemote": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794479140&width=1024&sig=UyS8SPLXyzmBY%2F9PRysXGpHgxxhcWCnbmpytFMtf8j0%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1796240122-Tw2Td%2FkWsgCnJsKndSNj0Ei0sRtiyFj5hIBxqS4Xx5Q%3D/projects/5413240/video-1476329-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796240122-Tw2Td%2FkWsgCnJsKndSNj0Ei0sRtiyFj5hIBxqS4Xx5Q%3D/projects/5413240/video-1476329-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11519924,
@@ -307,9 +307,9 @@
       "price": 159.0,
       "title": "Early Bird: Ring + 3 months",
       "desc": "Save 51% | Early Bird → One Interface ring in your size, with its charging case and 3 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
-      "backers": 2040,
-      "limit": 2040,
-      "remaining": 0,
+      "backers": 2187,
+      "limit": 2190,
+      "remaining": 3,
       "eta": 1801440000,
       "shipping": "unrestricted"
      },
@@ -318,66 +318,66 @@
       "price": 249.0,
       "title": "Early Bird: Ring + HumanPods + 6 months",
       "desc": "Save 54% | Early Bird → One Interface ring with its charging case, HumanPods, and 6 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
-      "backers": 353,
-      "limit": 370,
-      "remaining": 17,
+      "backers": 376,
+      "limit": 390,
+      "remaining": 14,
       "eta": 1801440000,
       "shipping": "unrestricted"
      }
     ],
     "rewardsTotal": 13,
-    "tiersDate": "2026-12-02",
-    "tiersCarried": "2026-12-02",
+    "tiersDate": "2026-12-03",
+    "tiersCarried": "",
     "cues": [
      [
       0.0,
-      2.51,
-      "Natura，我们的使命是让你摆脱困境"
+      2.68,
+      "Natura 的使命是让您摆脱"
      ],
      [
-      2.51,
-      3.0,
-      "屏幕。"
+      2.68,
+      3.2,
+      "屏幕"
      ],
      [
-      3.0,
-      6.05,
-      "我们想把时间还给您"
+      3.2,
+      6.1,
+      "我们希望为您节省时间。"
      ],
      [
-      6.05,
+      6.1,
       7.0,
-      "接受它。"
+      "服用该药物。"
      ],
      [
       7.0,
       9.52,
-      "过去两年，我们一直在努力"
+      "过去两年里，我们一直在努力"
      ],
      [
       9.52,
       12.04,
-      "以一种全新的方式与人互动"
+      "一种全新的互动方式"
      ],
      [
       12.04,
       13.0,
-      "你的技术。"
+      "您的技术。"
      ],
      [
       13.0,
       15.73,
-      "今天，我很自豪能与大家分享"
+      "今天，我非常自豪地与大家分享"
      ],
      [
       15.73,
       16.0,
-      "你。"
+      "你"
      ],
      [
       16.0,
       20.54,
-      "这是界面。这是一枚戒指。你按"
+      "这是Interface。它是一个圆环。你按下"
      ],
      [
       20.54,
@@ -386,63 +386,63 @@
      ],
      [
       22.31,
-      24.99,
-      "它做了三件事。它记住的是"
+      25.02,
+      "它有三个功能。它会记住"
      ],
      [
-      24.99,
-      27.75,
-      "你，它适合你，而且看起来很漂亮"
+      25.02,
+      28.02,
+      "它适合你，它会为你着想，"
      ],
      [
-      27.75,
+      28.02,
       28.31,
-      "为了你。"
+      "你"
      ],
      [
       28.31,
-      30.57,
-      "抓住一闪即逝的想法、想法和"
+      30.55,
+      "捕捉稍纵即逝的思绪、想法和"
      ],
      [
-      30.57,
+      30.55,
       32.31,
-      "你总是会忘记的提醒。"
+      "您总是会忘记的提醒。"
      ],
      [
       32.31,
       35.31,
-      "提醒我午饭后给莉莉打电话。"
+      "提醒我午饭后给Lily打电话。"
      ],
      [
       35.31,
       37.57,
-      "按两下，它就会转录"
+      "按两下，即可转录"
      ],
      [
       37.57,
       39.31,
-      "会议长达两个小时。"
+      "时长不超过两小时的会议。"
      ],
      [
       39.31,
       41.31,
-      "上次会议我们决定了什么？"
+      "我们在上次会议上决定了什么？"
      ],
      [
       41.31,
       43.31,
-      "记住，这只是一个开始。"
+      "记住，这仅仅是个开始。"
      ],
      [
       43.31,
-      45.41,
-      "它适合你。按住按钮并"
+      45.44,
+      "它适合您。按住按钮，然后"
      ],
      [
-      45.41,
+      45.44,
       47.51,
-      "说话。你的话出现在任何地方"
+      "说话，您的言语就会出现在任何地方"
      ],
      [
       47.51,
@@ -457,232 +457,262 @@
      [
       51.31,
       52.31,
-      "让我知道你的想法。"
+      "请告诉我您的想法。"
      ],
      [
       52.31,
       54.6,
-      "但它更进一步。界面控制"
+      "但它不止于此。界面控件"
      ],
      [
       54.6,
       57.07,
-      "真正可以使用您的应用程序的代理"
+      "能够真正使用您的应用程序的代理"
      ],
      [
       57.07,
       57.31,
-      "你。"
+      "你"
      ],
      [
       57.31,
-      60.05,
-      "喜欢云、聊天 GPT、静音、本能，"
+      60.31,
+      "比如云、ChatGPT、静音、直觉以及"
      ],
      [
-      60.05,
+      60.31,
       61.31,
-      "和餐饮性质。"
+      "在自然中用餐。"
      ],
      [
       61.31,
       63.31,
-      "所以你只要说你需要什么就可以了。"
+      "所以，您只需说出您的需求。"
      ],
      [
       63.31,
       65.31,
-      "从泰国餐厅订购我们平常的食物。"
+      "从那家泰国餐厅点我们常点的菜。"
      ],
      [
       65.31,
       68.31,
-      "预订晚上 7 点普拉提。"
+      "预订晚上7点的普拉提课程。"
      ],
      [
       68.31,
       69.31,
-      "灯关了。"
+      "关灯"
      ],
      [
       69.31,
       72.82,
-      "你的手机，你的电脑，你的家，它"
+      "您的手机、您的电脑、您的家，它"
      ],
      [
       72.82,
       74.31,
-      "把事情做好。"
+      "完成事情"
      ],
      [
       74.31,
       76.31,
-      "当你留在现场时。"
+      "同时保持当下。"
      ],
      [
       76.31,
-      79.25,
-      "接口还注意什么"
+      79.27,
+      "界面还关注"
      ],
      [
-      79.25,
+      79.27,
+      80.31,
+      "才是最重要的。"
+     ],
+     [
+      80.31,
       81.31,
-      "最重要。你的健康。"
+      "你的健康？"
      ],
      [
       81.31,
       84.69,
-      "界面跟踪您的心脏、您的睡眠、"
+      "Interface可以跟踪您的心率、睡眠情况，"
      ],
      [
       84.69,
       87.91,
-      "你的压力，甚至你的生理年龄。"
+      "您的压力，甚至是您的生理年龄。"
      ],
      [
       87.91,
       89.91,
-      "刚刚吃了四片鳄梨吐司。"
+      "刚在Quartato吃了牛油果吐司。"
      ],
      [
       89.91,
+      90.91,
+      "卷发"
+     ],
+     [
+      90.91,
       92.91,
-      "卷发？ 10 次，30 磅。"
+      "10次，30磅。"
      ],
      [
       92.91,
       94.91,
-      "今天低于 400 卡路里。"
+      "今天摄入的热量少了400卡。"
      ],
      [
       94.91,
-      97.92,
-      "到六月你就会实现你的目标。恢复是"
+      96.91,
+      "您将在6月前实现目标。"
      ],
      [
-      97.92,
+      96.91,
       99.91,
-      "30%。今天放轻松。"
+      "恢复率为30%。今天放松一下。"
      ],
      [
       99.91,
       101.97,
-      "把它放在一起你就会看到是什么"
+      "把它们放在一起，你就会看到"
      ],
      [
       101.97,
       102.91,
-      "实际上在工作。"
+      "真的有效。"
      ],
      [
       102.91,
       104.93,
-      "当其他卡车司机观看时，界面"
+      "在其他卡车司机观看时，界面"
      ],
      [
       104.93,
       105.91,
-      "照顾你。"
+      "会照顾你。"
      ],
      [
       105.91,
-      108.21,
-      "所有这一切都生活在坚固的不锈钢中"
+      108.48,
+      "所有这些都蕴含在坚固的不锈钢中。"
      ],
      [
-      108.21,
-      110.63,
-      "钢。感觉像珠宝，但它"
+      108.48,
+      108.91,
+      "钢"
      ],
      [
-      110.63,
+      108.91,
+      111.48,
+      "感觉像珠宝，但其实是……"
+     ],
+     [
+      111.48,
       111.91,
-      "像工具一样塞满。"
+      "“器”"
      ],
      [
       111.91,
-      114.06,
-      "麦克风可以捕捉每一个字。"
+      113.91,
+      "一款捕捉每个字词的麦克风。"
      ],
      [
-      114.06,
-      116.39,
+      113.91,
+      116.36,
       "来自 Apple 信赖的制造商的传感器"
      ],
      [
-      116.39,
+      116.36,
       116.91,
-      "和吴普。"
+      "还有Woop。"
      ],
      [
       116.91,
-      119.51,
-      "完成后，一个微型电机会振动。这是"
+      118.91,
+      "完成后，一个小电机会振动。"
      ],
      [
-      119.51,
-      122.04,
-      "防水，可持续使用一周"
+      118.91,
+      121.64,
+      "它防水，可持续长达一周。"
      ],
      [
-      122.04,
+      121.64,
       122.91,
-      "单次充电。"
+      "一次充电。"
      ],
      [
       122.91,
       124.91,
-      "界面是围绕隐私构建的。"
+      "界面以隐私为核心。"
      ],
      [
       124.91,
-      127.3,
-      "它只在您按下它时才听"
+      126.91,
+      "只有在您按下时，它才会聆听。"
      ],
      [
-      127.3,
+      126.91,
       128.91,
-      "只保留你要求的内容。"
+      "它只会保留您要求它保留的内容。"
      ],
      [
       128.91,
-      132.6,
-      "你可以听到如此低的耳语，甚至听不到"
+      130.93,
+      "提醒我预订丹的生日晚餐"
      ],
      [
-      132.6,
+      130.93,
+      131.91,
+      "今天星期六。"
+     ],
+     [
+      131.91,
+      134.02,
+      "你甚至听不到"
+     ],
+     [
+      134.02,
       135.91,
-      "您旁边的人可以听到。"
+      "您旁边的人都能听到。"
      ],
      [
       135.91,
-      138.38,
-      "这是界面。你的想法，你的"
+      137.91,
+      "这是Interface。"
      ],
      [
-      138.38,
-      141.27,
-      "会议、您的代理人以及您的健康状况"
+      137.91,
+      140.46,
+      "您的想法、您的会议、您的经纪人以及"
      ],
      [
-      141.27,
+      140.46,
       141.91,
-      "一环。"
+      "您的健康尽在一枚戒指中。"
      ],
      [
       141.91,
-      144.16,
-      "预购现已开放，并且永远不会开放"
+      143.91,
+      "现已开放预订。"
      ],
      [
-      144.16,
-      145.91,
-      "成本与今天一样低。"
+      143.91,
+      146.24,
+      "而且价格永远不会像现在这么低。"
      ],
      [
-      145.91,
+      146.24,
+      146.91,
+      "今天也是如此。"
+     ],
+     [
+      146.91,
       148.91,
-      "我们迫不及待地想让您尝试一下。"
+      "我们迫不及待地想让您体验一下。"
      ]
     ],
     "vttLang": "zh",
@@ -690,27 +720,27 @@
      {
       "t": "p",
       "x": "*   [**No Subscription needed**](h:No-Subscription-needed)",
-      "z": "* [**无需订阅**](h:无需订阅)"
+      "z": "* [**无需订阅**](h:No-Subscription-needed)"
      },
      {
       "t": "p",
       "x": "*   [**How it works**](h:How-it-works)",
-      "z": "* [**工作原理**](h:工作原理)"
+      "z": "* [**运作方式**](h:How-it-works)"
      },
      {
       "t": "p",
       "x": "*   [**Health and sleep**](h:Health-and-sleep)",
-      "z": "* [**健康与睡眠**](h:健康与睡眠)"
+      "z": "* [**健康和睡眠**](h:Health-and-sleep)"
      },
      {
       "t": "p",
       "x": "*   [**Dictation and AI agents**](h:Dictation-and-AI-agents)",
-      "z": "* [**听写和人工智能代理**](h:听写和人工智能代理)"
+      "z": "* [**听写和 AI 代理**](h:Dictation-and-AI-agents)"
      },
      {
       "t": "p",
       "x": "*   [**Notes and meetings**](h:Notes-and-meetings)",
-      "z": "* [**笔记和会议**](h:笔记和会议)"
+      "z": "* [**笔记和会议**](h:Notes-and-meetings)"
      },
      {
       "t": "p",
@@ -720,37 +750,37 @@
      {
       "t": "p",
       "x": "*   [**Rewards**](h:Rewards)",
-      "z": "* [**奖励**](h:奖励)"
+      "z": "* [**奖励**](h:Rewards)"
      },
      {
       "t": "p",
       "x": "*   [**The ring**](h:The-ring)",
-      "z": "* [**戒指**](h:戒指)"
+      "z": "* [**戒指**](h:The-ring)"
      },
      {
       "t": "p",
       "x": "*   [**Privacy and NatureOS**](h:Privacy-and-NatureOS)",
-      "z": "* [**隐私和 NatureOS**](h:隐私和 NatureOS)"
+      "z": "* [**隐私和NatureOS**](h:Privacy-and-NatureOS)"
      },
      {
       "t": "p",
       "x": "*   [**Tech specs**](h:Tech-specs)",
-      "z": "* [**技术规格**](h:技术规格)"
+      "z": "* [**技术规格**](h:Tech-specs)"
      },
      {
       "t": "p",
       "x": "*   [**Timeline**](h:Timeline)",
-      "z": "* [**时间线**](h:时间线)"
+      "z": "* [**时间线**](h:Timeline)"
      },
      {
       "t": "p",
       "x": "*   [**Everything in one ring**](h:Everything-in-one-ring)",
-      "z": "* [**一切都在一个环中**](h:一切都在一个环中)"
+      "z": "* [**一环全包**](h:Everything-in-one-ring)"
      },
      {
       "t": "p",
       "x": "*   [**The team**](h:The-team)",
-      "z": "* [**团队**](h:团队)"
+      "z": "* [**团队**](h:The-team)"
      },
      {
       "t": "p",
@@ -777,7 +807,7 @@
      {
       "t": "p",
       "x": "Interface is a ring with one button: press it, talk, and your words become a note, a message or a request to your AI agents, without taking out your phone. It works with NatureOS on iPhone and Android, and with your Mac or Windows computer.",
-      "z": "界面是一个带有一个按钮的戒指：按下它，说话，你的话语就会变成一条笔记、一条消息或对你的人工智能代理的请求，而无需拿出你的手机。它可与 iPhone 和 Android 上的 NatureOS 以及 Mac 或 Windows 计算机配合使用。"
+      "z": "Interface 是一款带有一个按钮的戒指：按下按钮，说出您的话，这些话就会变成一条备忘、一条消息或对您的 AI 代理的请求，无需拿出手机。它可在iPhone和Android上与NatureOS配合使用，也可与您的Mac或Windows电脑配合使用。"
      },
      {
       "t": "img",
@@ -790,12 +820,12 @@
      {
       "t": "p",
       "x": "Without a Membership, Interface tracks your health and records your notes as audio. Every recording is sent automatically, as an audio file, to the AI you already use, through a webhook.",
-      "z": "如果没有会员资格，Interface 会跟踪您的健康状况并将您的笔记记录为音频。每个录音都会通过 Webhook 以音频文件的形式自动发送到您已经使用的 AI。"
+      "z": "如果没有会员资格，Interface 会跟踪您的健康状况，并将您的备注以音频形式记录下来。每段录音都会以音频文件的形式，通过Webhook自动发送到您已经在使用的AI。"
      },
      {
       "t": "p",
       "x": "Membership ($9/month) adds our built-in AI: fast and accurate transcripts in 90+ languages, meeting recaps, dictation into any app, insights on your health, and a ready-to-use infrastructure for connecting multiple AI agents to your Interface. 3 to 6 months are included with your reward. If you stop, your ring keeps working with your own AI via webhook, and everything you recorded and transcribed stays yours.",
-      "z": "会员资格（9 美元/月）增加了我们的内置人工智能：90 多种语言的快速准确的文字记录、会议回顾、对任何应用程序的听写、对您健康状况的见解以及用于将多个人工智能代理连接到您的界面的即用型基础设施。您的奖励包含 3 至 6 个月。如果您停止，您的戒指将继续通过 webhook 与您自己的 AI 配合工作，并且您记录和转录的所有内容都属于您。"
+      "z": "会员（$9/月）可使用我们的内置AI：90多种语言的快速准确转录、会议摘要、向任何应用听写、健康洞察，以及将多个AI代理连接到您的界面的即用型基础设施。您的奖励包含3至6个月的会员资格。如果您停止订阅，您的戒指将通过 Webhook 继续与您自己的 AI 配合工作，您录制和转录的所有内容都将归您所有。"
      },
      {
       "t": "img",
@@ -808,7 +838,7 @@
      {
       "t": "p",
       "x": "Whisper in a waiting room, or speak up at a concert. When it's very quiet or very loud, bring the ring close to your lips. The rest of the time, just talk with your hand wherever it is.",
-      "z": "在候诊室里窃窃私语，或者在音乐会上发言。当环境非常安静或非常吵闹时，将戒指靠近嘴唇。其余时间，无论手在哪里，都可以用手说话。"
+      "z": "在候诊室里低声说话，或在音乐会上大声说话。当环境非常安静或非常嘈杂时，请将助听器靠近嘴唇。在其他时候，无论您的手在哪里，都可以直接说话。"
      },
      {
       "t": "img",
@@ -841,37 +871,37 @@
      {
       "t": "p",
       "x": "Interface reads your heart rate, HRV, blood oxygen, sleep, skin temperature and activity, day and night. Log what you eat, your workouts, your supplements and how you feel, and your AI pairs it with your biometrics to give you insights made for you.",
-      "z": "界面可读取您白天和晚上的心率、HRV、血氧、睡眠、皮肤温度和活动。记录您的饮食、锻炼、补充品以及您的感受，您的人工智能将其与您的生物识别数据配对，为您提供量身定制的见解。"
+      "z": "Interface全天候读取您的心率、HRV、血氧、睡眠、体表温度和活动情况。记录您的饮食、锻炼、补充剂和感受，人工智能会将这些信息与您的生物特征数据相结合，为您提供量身定制的洞察分析。"
      },
      {
       "t": "p",
       "x": "Your agents use your apps for you. Ask, and the agent you chose does the work. Anything that matters waits for your approval, and in NatureOS you choose which apps each agent can use.",
-      "z": "您的代理为您使用您的应用程序。询问后，您选择的代理就会帮您完成这项工作。任何重要的事情都等待您的批准，在 NatureOS 中您可以选择每个代理可以使用哪些应用程序。"
+      "z": "您的代理为您使用您的应用程序。您只需提出要求，您选择的代理就会为您完成任务。所有重要事项均需等待您的批准，在NatureOS中，您可以选择每个代理可以使用哪些应用程序。"
      },
      {
       "t": "p",
       "x": "Catch a thought before it's gone. Dictate an idea, a reminder or a name, and find it later in NatureOS, or let your agents organize it for you.",
-      "z": "在一个想法消失之前抓住它。口述一个想法、一个提醒或一个名称，然后在 NatureOS 中找到它，或者让您的代理为您组织它。"
+      "z": "在念头消失之前捕捉它。口述一个想法、一个提醒或一个名字，稍后在NatureOS中找到它，或者让您的智能体为您整理。"
      },
      {
       "t": "p",
       "x": "Record a meeting and get the full transcript, who said what, and a recap with decisions and next steps. Later, just ask what you decided. The light on the ring shows when it's recording.",
-      "z": "记录会议并获取完整的记录、谁说了什么，以及决策和后续步骤的回顾。稍后，问问你的决定。录音时，环上的灯会显示。"
+      "z": "录制会议，获取完整文字记录，了解谁说了什么，以及包含决策和后续步骤的摘要。稍后，只需询问你们决定了什么。环形灯亮起时表示正在录制。"
      },
      {
       "t": "p",
       "x": "Talk to your agents through HumanPods while your phone stays in your pocket. Ask a question, start a task or hear an update. With Interface, press the ring and ask, and hear the reply in your HumanPods.",
-      "z": "当您的手机放在口袋里时，即可通过 HumanPods 与您的客服人员交谈。提出问题、开始任务或听取更新。通过 Interface，按响铃并询问，然后在 HumanPods 中听到答复。"
+      "z": "通过HumanPods与您的客服代表交谈，同时您的手机仍留在口袋中。提出问题、开始任务或听取最新消息。使用Interface，按下圆环并提问，即可在HumanPods中听到回复。"
      },
      {
       "t": "p",
       "x": "All of this lives in one ring of stainless steel, brushed, with polished edges, made to be worn every day.",
-      "z": "所有这些都集中在一枚不锈钢戒指上，经过拉丝处理，边缘抛光，适合每天佩戴。"
+      "z": "所有这一切都蕴含在一枚拉丝不锈钢戒指中，边缘经过抛光处理，适合日常佩戴。"
      },
      {
       "t": "p",
       "x": "Worn on your index finger, with the button facing your thumb. Waterproof.",
-      "z": "戴在食指上，按钮面向拇指。防水的。"
+      "z": "戴在食指上，按钮朝向拇指。防水。"
      }
     ]
    },
@@ -887,11 +917,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 634987.0,
-    "usdPledged": "634987.0",
+    "pledged": 643240.0,
+    "usdPledged": "643240.0",
     "goalUsd": 10000.0,
-    "percentFunded": 6349.87,
-    "backers": 3995,
+    "percentFunded": 6432.4,
+    "backers": 4043,
     "deadline": 1799244023,
     "launchedAt": 1794924023,
     "staffPick": true,
@@ -903,19 +933,19 @@
      "ai",
      "mechanical keyboard"
     ],
-    "score": 0.6327,
+    "score": 0.6332,
     "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1796279737-7Fte%2FIstVqqfLRB1Z1KM1FSXOQlyRJwVJ7luT76EoGE%3D/projects/5405349/video-1477659-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796279737-7Fte%2FIstVqqfLRB1Z1KM1FSXOQlyRJwVJ7luT76EoGE%3D/projects/5405349/video-1477659-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11498595,
       "price": 105.0,
       "title": "Returning Customer Exclusive",
       "desc": "An exclusive price for returning customers from our official website or Amazon. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 393,
+      "backers": 400,
       "limit": 3000,
-      "remaining": 2607,
+      "remaining": 2600,
       "eta": 1798761600,
       "shipping": "restricted"
      },
@@ -935,56 +965,56 @@
       "price": 115.0,
       "title": "Super Early Bird",
       "desc": "Get the Rainy 75 V2 at the Super Early Bird price. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 1572,
-      "limit": 1575,
+      "backers": 1689,
+      "limit": 1692,
       "remaining": 3,
       "eta": 1798761600,
       "shipping": "restricted"
      }
     ],
     "rewardsTotal": 16,
-    "tiersDate": "2026-12-02",
-    "tiersCarried": "2026-12-02",
+    "tiersDate": "2026-12-03",
+    "tiersCarried": "",
     "cues": [
      [
       0.0,
       3.0,
-      "历史记住了一部红色手机。"
+      "历史铭记着那部红色电话。"
      ],
      [
       5.2,
       6.2,
-      "一行。"
+      "一行"
      ],
      [
       7.0,
       9.0,
-      "华盛顿，飞往莫斯科。"
+      "华盛顿呼叫莫斯科。"
      ],
      [
       11.1,
       12.5,
-      "它的第一句话。"
+      "第一次说话"
      ],
      [
       13.7,
       15.3,
-      "每一个按键都被触动了。"
+      "按过每个键。"
      ],
      [
       17.18,
       20.18,
-      "在莫斯科的某个地方，有人回了信息。"
+      "莫斯科的某个地方，有人回复了消息。"
      ],
      [
       21.78,
       23.38,
-      "它从来都不是电话。"
+      "它从来都不是一部手机。"
      ],
      [
       24.38,
       27.79,
-      "那是一个键盘。"
+      "那是一块键盘。"
      ],
      [
       27.99,
@@ -994,7 +1024,7 @@
      [
       30.99,
       32.59,
-      "1969 年。"
+      "至"
      ],
      [
       32.79,
@@ -1004,17 +1034,17 @@
      [
       33.99,
       36.82,
-      "发动机点火前五秒，"
+      "在发动机点火前五秒，"
      ],
      [
       36.82,
       38.99,
-      "计算机请求许可。"
+      "电脑请求权限。"
      ],
      [
       39.99,
       41.99,
-      "没有用一句话来回答。"
+      "他一言不发。"
      ],
      [
       42.99,
@@ -1027,62 +1057,62 @@
      {
       "t": "p",
       "x": "*   [**Meet Rainy 75 V2**](h:Meet-Rainy-75-V2)",
-      "z": "* [**认识 Rainy 75 V2**](h:认识 Rainy-75-V2)"
+      "z": "* [**认识 Rainy 75 V2**](h:Meet-Rainy-75-V2)"
      },
      {
       "t": "p",
       "x": "*   [**What's New**](h:What-s-New)",
-      "z": "* [**新消息**](h:新消息)"
+      "z": "* [**最新动态**](h:What-s-New)"
      },
      {
       "t": "p",
       "x": "*   [**Battery, 8K & Low Front**](h:Battery-8K-Low-Front)",
-      "z": "* [**电池，8K 和低前置**](h:电池-8K-低前置)"
+      "z": "* [**电池、8K 和低前置摄像头**](h:Battery-8K-Low-Front)"
      },
      {
       "t": "p",
       "x": "*   [**Modules**](h:Modules)",
-      "z": "* [**模块**](h:模块)"
+      "z": "* [**模块**](h:Modules)"
      },
      {
       "t": "p",
       "x": "*   [**Design & Finish**](h:Design-Finish)",
-      "z": "* [**设计与完成**](h:设计-完成)"
+      "z": "* [**设计与饰面**](h:Design-Finish)"
      },
      {
       "t": "p",
       "x": "*   [**Reviews**](h:Reviews)",
-      "z": "* [**评论**](h:评论)"
+      "z": "* [**评价**](h:Reviews)"
      },
      {
       "t": "p",
       "x": "*   [**Shows & Meetups**](h:Shows-Meetups)",
-      "z": "* [**演出和聚会**](h:演出-聚会)"
+      "z": "* [**演出和见面会**](h:Shows-Meetups)"
      },
      {
       "t": "p",
       "x": "*   [**In Stores**](h:In-Stores)",
-      "z": "* [**店内**](h:店内)"
+      "z": "* [**实体店**](h:In-Stores)"
      },
      {
       "t": "p",
       "x": "*   [**Why This Price**](h:Why-This-Price)",
-      "z": "* [**为什么这个价格**](h:为什么这个价格)"
+      "z": "* [**为什么是这个价格**](h:Why-This-Price)"
      },
      {
       "t": "p",
       "x": "*   [**Shipping & Support**](h:Shipping-Support)",
-      "z": "* [**运输和支持**](h：运输-支持)"
+      "z": "* [**发货与支持**](h:Shipping-Support)"
      },
      {
       "t": "p",
       "x": "*   [**Quality & Warranty**](h:Quality-Warranty)",
-      "z": "* [**质量和保修**](h:质量-保修)"
+      "z": "* [**质量与质保**](h:Quality-Warranty)"
      },
      {
       "t": "p",
       "x": "*   [**Still $99**](h:Still-99)",
-      "z": "* [**仍为 99 美元**](h:仍为 99)"
+      "z": "* [**仍为 $99**](h:Still-99)"
      },
      {
       "t": "p",
@@ -1097,7 +1127,7 @@
      {
       "t": "p",
       "x": "*   [**Environmental commitments**](https://www.kickstarter.com/projects/keeb/environmental-commitments)",
-      "z": "* [**环境承诺**](https://www.kickstarter.com/projects/keeb/environmental-commitments)"
+      "z": "* [**环保承诺**](https://www.kickstarter.com/projects/keeb/environmental-commitments)"
      },
      {
       "t": "img",
@@ -1122,17 +1152,17 @@
      {
       "t": "p",
       "x": "Keyboards make you choose. A big battery means a thick case. Speed means charging every few days. Lights mean a higher price. You pick one and give up the other.",
-      "z": "键盘让您做出选择。大电池意味着厚外壳。速度意味着每隔几天充电一次。灯意味着更高的价格。你选择一个并放弃另一个。"
+      "z": "键盘让您做出选择。大电池意味着厚机身。速度意味着每隔几天就要充电。灯光意味着更高的价格。您只能二选一。"
      },
      {
       "t": "p",
       "x": "We spent two years refusing to pick. V2 carries 10,000 mAh and still sits 17.4 mm low at the front. It reports 8,000 times a second when you want speed, and runs up to 1,000 hours when you would rather forget the cable. Every key lights up, and the price still starts at $99.",
-      "z": "我们花了两年时间拒绝挑选。 V2 拥有 10,000 mAh 电池，正面高度仍为 17.4 毫米。当您需要速度时，它每秒报告 8,000 次；当您不想忘记电缆时，它可以运行长达 1,000 小时。每个按键都会亮起，起价仍为 99 美元。"
+      "z": "我们花了两年时间，拒绝做出选择。V2 搭载 10000 mAh 电池，前部厚度仍仅为 17.4 毫米。当您需要速度时，它每秒可报告 8000 次；当您不想使用充电线时，它最长可运行 1000 小时。每个按键都会亮起，起售价仍为 99 美元。"
      },
      {
       "t": "p",
       "x": "Big battery and low front. Fast and long-lived. Bright and $99. All of it, at once.",
-      "z": "大电池和低前端。快速且寿命长。明亮，99 美元。所有这一切，一次完成。"
+      "z": "大电池，低前脸。快速且持久。明亮，售价99美元。所有优点，一应俱全。"
      },
      {
       "t": "img",
@@ -1149,32 +1179,32 @@
      {
       "t": "p",
       "x": "First the sound. Two switch housings: Thock, deep and round; Clack, bright and short. Pick one, or both if you want.",
-      "z": "首先是声音。两个开关外壳：Thock、深型和圆形；噼啪声，明亮而短促。如果需要，请选择其中之一或两者。"
+      "z": "首先是声音。两种轴体外壳：Thock，声音低沉圆润；Clack，声音清脆短促。选择一种，或者如果您愿意，也可以两种都选。"
      },
      {
       "t": "p",
       "x": "Then the feel. Three gasket mounts, soft, even and firm, that swap without tools.",
-      "z": "然后是手感。三个垫圈安装座，柔软、均匀且坚固，无需工具即可更换。"
+      "z": "然后是手感。三个垫片支架，柔软、均匀且牢固，无需工具即可更换。"
      },
      {
       "t": "p",
       "x": "Under all of it, foams, rebuilt: six layers instead of five, so what reaches your ear is the key and nothing else. You will do this for years. Every keystroke should be one you look forward to.",
-      "z": "在所有这些之下，泡沫被重建：六层而不是五层，所以到达你耳朵的东西是关键，没有别的。你会这样做很多年。每一次击键都应该是您所期待的。"
+      "z": "在所有这些之下，是经过重新设计的泡沫：由五层变为六层，因此传到您耳朵里的只有按键声，别无其他。您将使用它很多年。每一次敲击键盘都应该让您充满期待。"
      },
      {
       "t": "p",
       "x": "Hear the sound test:",
-      "z": "试听声音测试："
+      "z": "听到声音"
      },
      {
       "t": "p",
       "x": "256 keyboards in one case.",
-      "z": "一台机箱内有 256 个键盘。"
+      "z": "一个包装箱中有256个键盘。"
      },
      {
       "t": "p",
       "x": "Three gasket mounts, six foam layers, two switches. That is 256 ways to build one keyboard, or 512 if you own both switches. One press opens the case, every switch is hot-swap, and nothing needs solder or a screwdriver. Finding your sound takes minutes, not a weekend.",
-      "z": "三个垫圈安装座、六个泡沫层、两个开关。也就是说，构建一款键盘有 256 种方法，如果您拥有两台开关，则有 512 种方法。按一下即可打开外壳，每个开关都是热插拔的，不需要焊接或螺丝刀。找到你的声音只需几分钟，而不是一个周末。"
+      "z": "三个垫片支架、六层泡棉、两个开关。这意味着有 256 种方式可以组装一个键盘，如果您同时拥有两种轴体，则有 512 种方式。一按即可打开外壳，每个轴体均可热插拔，无需焊接或使用螺丝刀。找到您的专属声音只需几分钟，而不是一个周末。"
      },
      {
       "t": "img",
@@ -1191,7 +1221,7 @@
      {
       "t": "p",
       "x": "Three gasket mounts. Swap them by hand.",
-      "z": "三个垫圈安装座。用手交换它们。"
+      "z": "三个垫片支架。用手更换。"
      },
      {
       "t": "img",
@@ -1200,7 +1230,7 @@
      {
       "t": "p",
       "x": "One press and the case is open. No screws, no tools.",
-      "z": "按一下，箱子就会打开。没有螺丝，没有工具。"
+      "z": "一按即可打开保护壳。无需螺丝，无需工具。"
      },
      {
       "t": "img",
@@ -1224,11 +1254,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 3000.0,
-    "pledged": 129365.0,
-    "usdPledged": "129365.0",
+    "pledged": 133536.0,
+    "usdPledged": "133536.0",
     "goalUsd": 3000.0,
-    "percentFunded": 4312.166666666667,
-    "backers": 779,
+    "percentFunded": 4451.2,
+    "backers": 804,
     "deadline": 1799283600,
     "launchedAt": 1796050980,
     "staffPick": true,
@@ -1237,10 +1267,10 @@
      "Technology 热门"
     ],
     "kwHits": [],
-    "score": 0.5912,
+    "score": 0.5924,
     "coverRemote": "https://i.kickstarter.com/assets/056/053/507/ec9e0011a42edd95de2098537d6fed57_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796038663&width=1024&sig=CItttsoqKiA4frMaPjX9vwol8aE%2BiElDgOp6rpkNXZc%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1796287055-fWkXDYpPIVhefsaUI7VFhWHYCMkqWA8y2r00ruLVkNU%3D/projects/5416797/video-1482193-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796287055-fWkXDYpPIVhefsaUI7VFhWHYCMkqWA8y2r00ruLVkNU%3D/projects/5416797/video-1482193-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11533011,
@@ -1258,7 +1288,7 @@
       "price": 134.0,
       "title": "BASE CAMP SET: Super Early Bird",
       "desc": "One cradle. Four lights. Put them wherever the dark is.\\nSplit them across the tent, the table, and the trail, switch them all on with one remote, then dock them back at the end of the night to recharge.\\n\\n▷ Save $115 (Retail Price = $249)\\n▷ 46% Off Super Early Bird",
-      "backers": 131,
+      "backers": 182,
       "limit": null,
       "remaining": null,
       "eta": 1803859200,
@@ -1269,156 +1299,151 @@
       "price": 249.0,
       "title": "TWIN CAMP PACK: Limited-Quantity Deal",
       "desc": "Two full sets for the retail price of one. Keep one in the car and one at home, or hand the second to the friend who always forgets the lantern.\\nEight lights in total, and only 100 of these to go around.\\n\\n▷ Save $249 (Retail Price = $498)\\n▷ 50% Off Limited-Quantity Deal",
-      "backers": 87,
+      "backers": 100,
       "limit": 100,
-      "remaining": 13,
+      "remaining": 0,
       "eta": 1803859200,
       "shipping": "unrestricted"
      }
     ],
     "rewardsTotal": 11,
-    "tiersDate": "2026-12-02",
-    "tiersCarried": "2026-12-02",
+    "tiersDate": "2026-12-03",
+    "tiersCarried": "",
     "cues": [
      [
-      0.56,
-      3.12,
-      "好的计划不应该在日落时结束。"
+      0.53,
+      3.53,
+      "美好的计划不应在日落时分戛然而止。"
      ],
      [
-      3.92,
-      6.85,
-      "认识立方体，四合一，分体转牛"
+      3.53,
+      6.77,
+      "认识一下Cube，一款四合一分体式餐桌"
      ],
      [
-      6.85,
-      7.48,
-      "灯笼。"
+      6.77,
+      7.53,
+      "灯笼"
      ],
      [
-      7.48,
-      9.97,
-      "有多种方式让您感觉宾至如归"
+      7.53,
+      10.02,
+      "让您宾至如归的多种方式"
      ],
      [
-      9.97,
-      10.48,
-      "外面。"
+      10.02,
+      10.53,
+      "出场"
      ],
      [
-      10.48,
-      16.29,
-      "点亮所有四个立方体。"
+      10.53,
+      16.7,
+      "用所有四个方块点亮。"
      ],
      [
-      17.73,
-      19.49,
-      "Take one where you need it."
+      17.7,
+      19.7,
+      "需要时拿一个。"
      ],
      [
-      19.49,
-      21.21,
-      "保持双手空闲。"
+      19.7,
+      21.7,
+      "让双手空闲下来。"
      ],
      [
-      22.29,
-      24.77,
-      "更少移动光线，更多获得"
+      21.7,
+      25.14,
+      "少移动灯光，多获得"
      ],
      [
-      24.77,
-      25.89,
-      "继续你的夜晚。"
+      25.14,
+      26.7,
+      "继续享受您的夜晚吧。"
      ],
      [
-      26.97,
-      30.17,
-      "Rainy campsites, dusty trails."
+      26.7,
+      29.7,
+      "下雨的露营地，尘土飞扬的小径。"
      ],
      [
-      30.17,
-      31.73,
-      "这是旅行的一部分。"
+      29.7,
+      31.7,
+      "这也是旅程的一部分。"
      ],
      [
-      32.05,
-      34.03,
-      "With a tough metal body and weather"
+      31.7,
+      34.7,
+      "凭借坚固的机身和耐候性，"
      ],
      [
-      34.03,
-      34.65,
-      "阻力，"
+      34.7,
+      36.7,
+      "Cube 旨在与您同行。"
      ],
      [
-      34.65,
-      36.53,
-      "Cube 就是为了出现而生的。"
+      36.7,
+      38.7,
+      "足够小巧，便于携带。"
      ],
      [
-      37.37,
-      39.33,
-      "足够紧凑，可以打包。"
+      38.7,
+      44.84,
+      "轻巧便携，可轻松夹在衣物上，让您畅行无阻。"
      ],
      [
-      39.33,
-      44.76,
-      "足够轻，可以夹住并继续移动。"
+      44.84,
+      46.84,
+      "将所有四个都卡入支架中。"
      ],
      [
-      44.76,
-      47.28,
-      "Snap all four into the cradle."
+      46.84,
+      48.84,
+      "一条线即可为所有设备充电。"
      ],
      [
-      47.28,
-      48.96,
-      "一个连接即可为所有设备充电。"
+      48.84,
+      51.84,
+      "用三脚架抬高灯。"
      ],
      [
-      49.96,
-      52.0,
-      "用三脚架举起灯光。"
+      51.84,
+      52.84,
+      "舒适自如。"
      ],
      [
-      52.0,
-      53.48,
-      "舒服点。"
+      52.84,
+      54.84,
+      "剩下的交给遥控器就行了。"
      ],
      [
-      53.48,
-      55.12,
-      "遥控器可以处理剩下的事情。"
+      54.84,
+      57.84,
+      "找到感觉合适的灯光。"
      ],
      [
-      56.0,
-      60.57,
-      "找到感觉合适的光线。"
+      57.84,
+      61.95,
+      "日落已至。"
      ],
      [
-      60.57,
-      62.49,
-      "太阳落山了。"
+      61.95,
+      63.95,
+      "您的计划不必如此。"
      ],
      [
-      62.49,
-      66.63,
-      "你的计划不必如此。"
+      63.95,
+      69.1,
+      "将灯光照向您需要的地方。"
      ],
      [
-      66.67,
-      68.31,
-      "将光线放在需要的地方。"
+      69.1,
+      71.1,
+      "再多待一会儿。"
      ],
      [
-      69.15,
-      70.91,
-      "并且停留的时间长一点。"
-     ],
-     [
-      70.91,
-      73.63,
-      "立方体、四合一、分体牛灯笼。"
+      71.1,
+      73.1,
+      "立方体四合一分体式灯笼。"
      ]
     ],
     "vttLang": "zh",
@@ -1434,7 +1459,7 @@
      {
       "t": "p",
       "x": "Introducing CUBE, the first lantern that splits into four cubes to light every corner of your space. It doesn’t just light up a room. It turns the whole room into one bright, shadow-free zone.",
-      "z": "隆重推出 CUBE，这是第一款可分成四个立方体的灯笼，可照亮空间的每个角落。它不只是照亮一个房间。它将整个房间变成一个明亮、无阴影的区域。"
+      "z": "隆重推出CUBE，这是首款可拆分为四个立方体的灯笼，能够照亮您空间的每个角落。它不仅仅是照亮一个房间。它能将整个房间变成一个明亮、无阴影的区域。"
      },
      {
       "t": "img",
@@ -1451,17 +1476,17 @@
      {
       "t": "p",
       "x": "Wherever you are, CUBE lights up the whole space. Skip packing multiple lanterns. Just snap off a cube and set it wherever you need light.",
-      "z": "无论您身在何处，CUBE 都会照亮整个空间。无需打包多个灯笼。只需折断一个立方体并将其放置在需要光线的地方即可。"
+      "z": "无论您身在何处，CUBE都能照亮整个空间。无需携带多盏灯具。只需取下一个灯块，将其放置在需要照明的任何地方。"
      },
      {
       "t": "p",
       "x": "At a backyard party, it covers both the grill and the table. On a dark job site, it lights your work from every side. In front of the camera, it brightens your face and the background. On a family hike, everyone carries their own.",
-      "z": "在后院聚会上，它会覆盖烤架和桌子。在黑暗的工作现场，它从各个侧面照亮您的工作。在镜头前，它可以照亮您的脸部和背景。 On a family hike, everyone carries their own."
+      "z": "在后院派对上，它既能照亮烧烤架，又能照亮餐桌。在光线昏暗的作业现场，它能从各个角度照亮您的工作。在镜头前，它能照亮您的面部和背景。在家庭徒步旅行中，每个人都携带自己的灯。"
      },
      {
       "t": "p",
       "x": "Whatever the situation, one CUBE lights up every side.",
-      "z": "无论情况如何，一个立方体都会照亮每一面。"
+      "z": "无论何种情况，一个CUBE都能照亮每一面。"
      },
      {
       "t": "img",
@@ -1482,7 +1507,7 @@
      {
       "t": "p",
       "x": "Docked in its cradle, CUBE is a single lantern. Pull the cubes out, and you have four lights. No need to pack extra lights. One CUBE covers the whole trip, and the whole space stays evenly lit.",
-      "z": "CUBE 停靠在其支架上，是一个单独的灯笼。把立方体拉出来，你就有了四个灯。无需携带额外的灯。一个立方体覆盖整个旅程，整个空间保持均匀照明。"
+      "z": "CUBE安放在底座上时，是一盏独立灯具。将方块拉出，您就有了四盏灯。无需携带额外的照明灯。一个CUBE就能满足整个旅程的照明需求，整个空间始终光线均匀。"
      },
      {
       "t": "img",
@@ -1495,7 +1520,7 @@
      {
       "t": "p",
       "x": "Most lights decide where the light goes. With CUBE, you do. Keep all four together for one strong light, or split them up and place each one where it matters. On the workbench, under the car, in a dark garage. Your space changes, and CUBE changes with it.",
-      "z": "大多数灯决定光的去向。 With CUBE, you do.将所有四个灯放在一起形成一束强光，或者将它们分开并将每个灯放在重要的位置。工作台上，汽车下面，黑暗的车库里。您的空间发生变化，CUBE 也会随之变化。"
+      "z": "大多数灯具都由其自身决定光线照射的方向。有了CUBE，由您来决定。将四盏灯放在一起，形成一束强光；或者将它们分开，分别放置在需要照明的地方。在工作台上、在车下、在黑暗的车库里。您的空间发生变化，CUBE也随之变化。"
      },
      {
       "t": "img",
@@ -1508,7 +1533,7 @@
      {
       "t": "p",
       "x": "Light from a single direction casts shadows behind your hands and tools. Place CUBEs on every side of your workspace and the shadows fade, so you can see clearly right down to your fingertips. Prepping ingredients at the campsite table, peering into an engine bay, or spreading out plans for a late-night project, you never have to stop to move the light.",
-      "z": "来自单一方向的光线会在您的手和工具后面投射阴影。将立方体放置在工作空间的每一侧，阴影就会消失，这样您就可以清楚地看到指尖。在露营地的桌子上准备食材、凝视发动机舱或制定深夜项目的计划，您永远不必停下来移动灯光。"
+      "z": "来自单一方向的光线会在您的手和工具后面投下阴影。将CUBE放置在工作空间的每一侧，阴影就会消失，让您能够清晰地看到指尖。无论是在露营地的餐桌上准备食材，还是探视发动机舱，或是摊开图纸进行深夜项目，您都不必停下来移动灯具。"
      },
      {
       "t": "img",
@@ -1517,77 +1542,77 @@
      {
       "t": "p",
       "x": "Serious power, on your terms. At full power, CUBE puts out up to 2,000 lumens. That's enough to flood a campsite, a garage, or a whole room during a blackout with clean, even light. Each cube puts out 500 lumens on its own, so you only use as much light as you need. Turn on one cube for a calm night in the tent, two for cooking or reading, and all four when you need to see everything around you. More cubes means more light, and you can change it any time.",
-      "z": "Serious power, on your terms. At full power, CUBE puts out up to 2,000 lumens.在停电期间，干净、均匀的光线足以淹没露营地、车库或整个房间。每个立方体单独发出 500 流明，因此您只需使用所需的光量。打开一个立方体可以在帐篷里度过一个平静的夜晚，两个立方体用于烹饪或阅读，当您需要查看周围的一切时打开四个立方体。更多的立方体意味着更多的光线，并且您可以随时更改它。"
+      "z": "强大亮度，随心所欲。在全功率下，CUBE的亮度可达2000流明。这足以在停电时为露营地、车库或整个房间提供明亮均匀的照明。每个CUBE灯单独可输出500流明，因此您只需使用所需的光线亮度。在帐篷里度过宁静的夜晚时，打开一个CUBE；烹饪或阅读时，打开两个CUBE；需要看清周围一切时，打开全部四个CUBE。CUBE越多，光线就越亮，您可以随时进行调整。"
      },
      {
       "t": "p",
       "x": "Unlike cheap LEDs that shine from tiny dots, CUBE uses COB LEDs, so the whole surface glows. The light spreads softly, so it’s easy on the eyes even up close. Call it luxury lighting for your campsite. Your tent never looked this classy.",
-      "z": "与从微小点发光的廉价 LED 不同，CUBE 使用 COB LED，因此整个表面都会发光。光线柔和地传播，因此即使近距离观察也不会感到不适。 Call it luxury lighting for your campsite. Your tent never looked this classy."
+      "z": "与从细小点状光源发光的廉价LED不同，CUBE采用COB LED，因此整个表面都会发光。光线柔和地扩散开来，因此即使近距离照射，也不会刺眼。不妨称之为露营地的奢华照明。您的帐篷从未如此高雅。"
      },
      {
       "t": "p",
       "x": "Each cube measures just 1.6 × 1.6 × 1.2 in (40 × 40 × 30 mm) and weighs only 1.5 oz (42 g). It fits in the palm of your hand. Slip it into your pocket or your backpack's side pocket, or mount it on your bike's handlebars. Even on a backpacking trip where every ounce counts, it won't weigh you down.",
-      "z": "每个立方体尺寸仅为 1.6 × 1.6 × 1.2 英寸（40 × 40 × 30 毫米），重量仅为 1.5 盎司（42 克）。它适合您的手掌。将其放入您的口袋或背包的侧袋中，或将其安装在自行车的车把上。即使在每一盎司都很重要的背包旅行中，它也不会令您感到沉重。"
+      "z": "Each cube measures just 1.6 × 1.6 × 1.2 in (40 × 40 × 30 mm) and weighs only 1.5 oz (42 g). It fits in the palm of your hand. Slip it into your pocket or your backpack's side pocket, or mount it on your bike's handlebars. Even on a backpacking trip where every ounce counts, it won't weigh you down."
      },
      {
       "t": "p",
       "x": "Snap on the included diffuser cover, and the light from all four cubes blends into one soft glow. At the dinner table or inside the tent, where you sit face to face, it fills the space with gentle light that never hurts your eyes.",
-      "z": "扣上附带的扩散器盖，来自所有四个立方体的光线混合成一种柔和的光芒。在餐桌上或帐篷内，当您面对面坐着时，它会充满柔和的光线，不会伤害您的眼睛。"
+      "z": "Snap on the included diffuser cover, and the light from all four cubes blends into one soft glow. At the dinner table or inside the tent, where you sit face to face, it fills the space with gentle light that never hurts your eyes."
      },
      {
       "t": "p",
       "x": "When a cube runs low, just dock it back in the cradle. Magnets snap it into place, and all four cubes charge at once. A single USB-C cable is all you need, and each cube shows its own charging status, so you can see at a glance which one needs more charge.",
-      "z": "当立方体电量不足时，只需将其放回底座即可。磁铁将其卡入到位，所有四个立方体立即充电。您只需要一根 USB-C 电缆，每个立方体都会显示自己的充电状态，因此您一目了然地知道哪个立方体需要更多电量。"
+      "z": "When a cube runs low, just dock it back in the cradle. Magnets snap it into place, and all four cubes charge at once. A single USB-C cable is all you need, and each cube shows its own charging status, so you can see at a glance which one needs more charge."
      },
      {
       "t": "p",
       "x": "With the Magnetic L-Bracket, sold as an add-on, you can attach the cradle to a car body or steel shelving for even more versatility. Your hands stay free while you work on repairs or get organized, and the light follows along.",
-      "z": "借助作为附加组件出售的磁性 L 型支架，您可以将支架固定在车身或钢架上，以实现更多功能。当您进行维修或整理时，您的双手将保持空闲，灯光也会随之而来。"
+      "z": "With the Magnetic L-Bracket, sold as an add-on, you can attach the cradle to a car body or steel shelving for even more versatility. Your hands stay free while you work on repairs or get organized, and the light follows along."
      },
      {
       "t": "p",
       "x": "The cradle handle has a notch for a strap or carabiner. Hang it from a tarp line, the tent ceiling, or a backpack loop to cast wide light from above.",
-      "z": "摇篮手柄上有一个用于挂带或登山扣的凹口。将其挂在防水布绳、帐篷天花板或背包环上，从上方投射宽广的光线。"
+      "z": "The cradle handle has a notch for a strap or carabiner. Hang it from a tarp line, the tent ceiling, or a backpack loop to cast wide light from above."
      },
      {
       "t": "p",
       "x": "Attach a tripod to the tripod mount on the back, and it becomes a stand light at any height and angle you want. Even when there's no room on the camp table, a tripod gives your light a place to stand.",
-      "z": "将三脚架安装到背面的三脚架上，它就可以成为您想要的任何高度和角度的立灯。即使露营桌上没有空间，三脚架也可以为您的灯提供站立的地方。"
+      "z": "Attach a tripod to the tripod mount on the back, and it becomes a stand light at any height and angle you want. Even when there's no room on the camp table, a tripod gives your light a place to stand."
      },
      {
       "t": "p",
       "x": "Even in the same tent on the same night, every spot needs a different light. Soft on the side where the kids are sleeping, bright at the table where the conversation keeps going. Set the brightness of each cube separately, and no one gets in anyone else's way. Instead of one light for everyone, everyone gets the light that suits them.",
-      "z": "即使在同一个夜晚在同一个帐篷里，每个地方都需要不同的灯光。孩子们睡觉的一侧柔软，谈话不断的桌子上明亮。单独设置每个立方体的亮度，不会妨碍其他人。不是每个人都拥有一盏灯，而是每个人都获得适合他们的灯。"
+      "z": "Even in the same tent on the same night, every spot needs a different light. Soft on the side where the kids are sleeping, bright at the table where the conversation keeps going. Set the brightness of each cube separately, and no one gets in anyone else's way. Instead of one light for everyone, everyone gets the light that suits them."
      },
      {
       "t": "p",
       "x": "Each cube has its own button on the back. Press once to change the light color, press and hold to adjust brightness. Every cube works on its own, so you can set the right light for every spot in seconds, even in the dark.",
-      "z": "每个立方体的背面都有自己的按钮。按一次可更改灯光颜色，按住可调节亮度。每个立方体都独立工作，因此即使在黑暗中，您也可以在几秒钟内为每个位置设置正确的灯光。"
+      "z": "Each cube has its own button on the back. Press once to change the light color, press and hold to adjust brightness. Every cube works on its own, so you can set the right light for every spot in seconds, even in the dark."
      },
      {
       "t": "p",
       "x": "CUBE offers three light colors plus a red emergency mode: warm 3000K, natural 4500K, and crisp 6000K. In an emergency, the red light helps others find you.",
-      "z": "CUBE 提供三种光色以及红色紧急模式：暖色 3000K、自然色 4500K 和清晰色 6000K。在紧急情况下，红灯可以帮助其他人找到您。"
+      "z": "CUBE offers three light colors plus a red emergency mode: warm 3000K, natural 4500K, and crisp 6000K. In an emergency, the red light helps others find you."
      },
      {
       "t": "p",
       "x": "Change the color, and the whole mood changes with it. Warm light makes food and faces look inviting at mealtime. Natural light feels easy when you’re relaxing or chatting. Crisp white light keeps things sharp when you’re working or filming.",
-      "z": "改变颜色，整个心情就会随之改变。温暖的光线让用餐时的食物和面孔看起来很诱人。当您放松或聊天时，自然光会让您感觉轻松自在。当您工作或拍摄时，清晰的白光可让事物保持清晰。"
+      "z": "Change the color, and the whole mood changes with it. Warm light makes food and faces look inviting at mealtime. Natural light feels easy when you’re relaxing or chatting. Crisp white light keeps things sharp when you’re working or filming."
      },
      {
       "t": "p",
       "x": "Each cube has a built-in 500 mAh battery and runs for up to 12 hours. Turn it on at sunset, and it's still glowing at sunrise. The campfire gave up hours ago.",
-      "z": "每个立方体均内置 500 mAh 电池，运行时间长达 12 小时。日落时打开它，日出时它仍然发光。篝火几小时前就熄灭了。"
+      "z": "Each cube has a built-in 500 mAh battery and runs for up to 12 hours. Turn it on at sunset, and it's still glowing at sunrise. The campfire gave up hours ago."
      },
      {
       "t": "p",
       "x": "It’s the moment no one wants to imagine: pulling over on a dark road. When it happens, switch the cubes to red emergency mode and place them one by one behind your car. The line of red lights helps other drivers see you sooner. A small light can be the one that keeps you safe.",
-      "z": "这是没有人愿意想象的时刻：在黑暗的道路上停车。当这种情况发生时，将立方体切换到红色紧急模式，并将它们一一放置在你的车后面。红灯线可以帮助其他司机更快地看到您。一盏小灯可以保证您的安全。"
+      "z": "It’s the moment no one wants to imagine: pulling over on a dark road. When it happens, switch the cubes to red emergency mode and place them one by one behind your car. The line of red lights helps other drivers see you sooner. A small light can be the one that keeps you safe."
      },
      {
       "t": "p",
       "x": "Each cube has a spring clip on the back. Tent poles, ropes, backpack straps, cap brims: if there's something to grab, it clamps on tight. No need to hold it or set it on the ground. The light stays right where you need it, and your hands can keep doing what they were doing.",
-      "z": "每个立方体的背面都有一个弹簧夹。帐篷杆、绳索、背包带、帽檐：如果有东西可以抓住，它就会紧紧夹住。无需握住它或将其放在地上。灯光停留在您需要的地方，您的双手可以继续做他们正在做的事情。"
+      "z": "Each cube has a spring clip on the back. Tent poles, ropes, backpack straps, cap brims: if there's something to grab, it clamps on tight. No need to hold it or set it on the ground. The light stays right where you need it, and your hands can keep doing what they were doing."
      }
     ]
    },
@@ -1603,11 +1628,11 @@
     "currency": "GBP",
     "currencySymbol": "£",
     "goal": 3000.0,
-    "pledged": 49369.0,
-    "usdPledged": "65815.06639153",
+    "pledged": 49295.0,
+    "usdPledged": "65716.41511415",
     "goalUsd": 3999.38,
-    "percentFunded": 1645.6333333333332,
-    "backers": 534,
+    "percentFunded": 1643.1666666666667,
+    "backers": 533,
     "deadline": 1796477439,
     "launchedAt": 1792585839,
     "staffPick": false,
@@ -1618,17 +1643,424 @@
      "ai",
      "voice"
     ],
-    "score": 0.5844,
+    "score": 0.5843,
     "coverRemote": "https://i.kickstarter.com/assets/055/710/069/dbe977e3e95319d8f81a1a0420c61066_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1793299262&width=1024&sig=ZqD23BdRfR9qYNw5HPVFC6QY%2BLk5OLtGrsxKzv9JTgE%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [],
-    "rewardsTotal": 0,
-    "tiersDate": "",
+    "videoMp4": "https://v2.kickstarter.com/1796233345-hcKbUIZ7wHLQzhjBa5Dcm5D6e4d1All2MDEh%2F%2FsK46Q%3D/projects/5399981/video-1472688-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796233345-hcKbUIZ7wHLQzhjBa5Dcm5D6e4d1All2MDEh%2F%2FsK46Q%3D/projects/5399981/video-1472688-hls_playlist.m3u8",
+    "rewards": [
+     {
+      "id": 11465139,
+      "price": 74.0,
+      "title": "Launch Special | TACO x1",
+      "desc": "⏰ First 12 Hours Only\\n\\n⚡️ 50% OFF｜$199 MSRP (save $100)\\n⚡️ Priority Free Shipping\\n⚡️ 12-Month Warranty\\n\\nNote: \\n-Shipping information will be collected in the fulfillment survey when the Kickstarter campaign ends.\\n\\n-Shipping fees will be collected through the fulfillment survey before delivery.",
+      "backers": 88,
+      "limit": null,
+      "remaining": null,
+      "eta": 1801440000,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11511000,
+      "price": 82.0,
+      "title": "Super Early Bird | TACO x1",
+      "desc": "⏰ First 72 Hours Only\\n\\n⚡️ 45% OFF｜$199 MSRP (save $90)\\n⚡️ 12-Month Warranty\\n\\nNote: \\n-Shipping information will be collected in the fulfillment survey when the Kickstarter campaign ends.\\n\\n-Shipping fees will be collected through the fulfillment survey before delivery.",
+      "backers": 238,
+      "limit": null,
+      "remaining": null,
+      "eta": 1801440000,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11465141,
+      "price": 82.0,
+      "title": "Super Early Bird | TACO x1",
+      "desc": "⏰ First 72 Hours Only\\n\\n⚡️ 45% OFF｜$199 MSRP (save $90)\\n⚡️ Priority Free Shipping\\n⚡️ 12-Month Warranty\\n\\nNote: \\n-Shipping information will be collected in the fulfillment survey when the Kickstarter campaign ends.\\n\\n-Shipping fees will be collected through the fulfillment survey before delivery.",
+      "backers": 106,
+      "limit": null,
+      "remaining": null,
+      "eta": 1801440000,
+      "shipping": "unrestricted"
+     }
+    ],
+    "rewardsTotal": 8,
+    "tiersDate": "2026-12-03",
     "tiersCarried": "",
-    "cues": [],
-    "vttLang": "",
-    "story": []
+    "cues": [
+     [
+      0.02,
+      3.02,
+      "A quick reply. A new idea."
+     ],
+     [
+      3.02,
+      5.02,
+      "A simple task."
+     ],
+     [
+      5.02,
+      8.02,
+      "Why does it take so much typing, clicking,"
+     ],
+     [
+      8.02,
+      9.02,
+      "and switching?"
+     ],
+     [
+      9.02,
+      11.02,
+      "Meet Taco."
+     ],
+     [
+      11.02,
+      13.18,
+      "A handheld dictation hardware that brings"
+     ],
+     [
+      13.18,
+      15.02,
+      "voice and control to your workflow."
+     ],
+     [
+      15.02,
+      18.83,
+      "The visual design needs to be finalized by"
+     ],
+     [
+      18.83,
+      19.65,
+      "Thursday."
+     ],
+     [
+      19.65,
+      22.65,
+      "Oh no, actually Wednesday."
+     ],
+     [
+      22.65,
+      25.65,
+      "Dictation in the palm of your hand."
+     ],
+     [
+      25.65,
+      27.78,
+      "Taco transcribes your speech live, cleans"
+     ],
+     [
+      27.78,
+      29.65,
+      "it up, and follows your corrections."
+     ],
+     [
+      29.65,
+      32.65,
+      "All done incredibly fast."
+     ],
+     [
+      32.65,
+      34.65,
+      "You know what's up, Mr. Grace?"
+     ],
+     [
+      34.65,
+      36.68,
+      "Ask me next Wednesday if she's available"
+     ],
+     [
+      36.68,
+      37.65,
+      "to any app for you."
+     ],
+     [
+      37.65,
+      39.41,
+      "No more hunting through apps or reaching"
+     ],
+     [
+      39.41,
+      40.65,
+      "for your keyboard and mouse."
+     ],
+     [
+      40.65,
+      42.65,
+      "Let Taco do everything for you."
+     ],
+     [
+      42.65,
+      45.65,
+      "Open apps, dictate message, and send."
+     ],
+     [
+      45.65,
+      53.14,
+      "This is not hand-drawn style at all. Try"
+     ],
+     [
+      53.14,
+      54.26,
+      "again."
+     ],
+     [
+      54.26,
+      56.26,
+      "Lean back and relax."
+     ],
+     [
+      56.26,
+      59.46,
+      "Dictate, send, delete, scroll, and switch"
+     ],
+     [
+      59.46,
+      61.26,
+      "apps all with one hand."
+     ],
+     [
+      61.26,
+      63.26,
+      "Still thinking it through?"
+     ],
+     [
+      63.26,
+      65.28,
+      "Build this page from Figma Design. Make a"
+     ],
+     [
+      65.28,
+      67.26,
+      "responsive and music existing component."
+     ],
+     [
+      67.26,
+      69.38,
+      "The built-in prompt engineer turns your"
+     ],
+     [
+      69.38,
+      71.55,
+      "messy thoughts into clear, structured AI"
+     ],
+     [
+      71.55,
+      72.26,
+      "instructions."
+     ],
+     [
+      72.26,
+      74.26,
+      "No more typing."
+     ],
+     [
+      74.26,
+      76.26,
+      "Easier control."
+     ],
+     [
+      76.26,
+      78.26,
+      "More room to think."
+     ],
+     [
+      78.26,
+      79.26,
+      "Taco."
+     ],
+     [
+      79.26,
+      81.26,
+      "Talk and control."
+     ]
+    ],
+    "vttLang": "en",
+    "story": [
+     {
+      "t": "p",
+      "x": "*   [**Meet TACO AI**](h:Meet-TACO-AI)",
+      "z": "* [**认识 TACO AI**](h:认识-TACO-AI)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**One-Handed Control, Replace your mouse**](h:One-Handed-Control-Replace-your-mouse)",
+      "z": "* [**单手控制，更换鼠标**](h:单手控制-更换鼠标)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**4x Faster Than Typing**](h:4x-Faster-Than-Typing)",
+      "z": "* [**比打字快 4 倍**](h:比打字快 4 倍)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Speak Naturally, Taco Polishes**](h:Speak-Naturally-Taco-Polishes)",
+      "z": "* [**自然地说话，Taco 抛光**](h:自然地说话-Taco 抛光)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**In Every App, on Every Device**](h:In-Every-App-on-Every-Device)",
+      "z": "* [**在每个应用程序中，在每个设备上**](h:在每个设备上的每个应用程序中)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Ergonomic Design**](h:Ergonomic-Design)",
+      "z": "* [**人体工程学设计**](h:人体工程学设计)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**See When it is Done**](h:See-When-it-is-Done)",
+      "z": "* [**查看何时完成**](h:查看何时完成)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Stay Local, Stay Vocal**](h:Stay-Local-Stay-Vocal)",
+      "z": "* [**保持本地化，保持声音**](h:保持本地化，保持声音)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**What's in the Box**](h:What-s-in-the-Box)",
+      "z": "* [**盒子里有什么**](h:盒子里有什么)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Rewards**](h:Rewards)",
+      "z": "* [**奖励**](h:奖励)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Timeline**](h:Timeline)",
+      "z": "* [**时间线**](h:时间线)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Connet with TACO AI**](h:Connet-with-TACO-AI)",
+      "z": "* [**与 TACO AI 连接**](h:Connet-with-TACO-AI)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Risks**](https://www.kickstarter.com/projects/taco-ai/risks-and-challenges)",
+      "z": "* [**风险**](https://www.kickstarter.com/projects/taco-ai/risks-and-challenges)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/taco-ai/use-of-ai)",
+      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/taco-ai/use-of-ai)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Environmental commitments**](https://www.kickstarter.com/projects/taco-ai/environmental-commitments)",
+      "z": "* [**环境承诺**](https://www.kickstarter.com/projects/taco-ai/environmental-commitments)"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/708/985/5946150060643ced81606e58a6388a3d_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793293850&width=680&sig=UGLmKNxMrZl64TrkRvfjDIsuRHSrSDxk4GAfgd2PWXU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/882/154/6b1e83943c6d4f8fb8ffec3b355fcb36_original.png?fit=scale-down&origin=ugc&q=100&v=1794567028&width=680&sig=hzjaiz5F%2BM5%2FMRIQY6Wncu5EDiXg0LSEx1lPicwnTes%3D"
+     },
+     {
+      "t": "p",
+      "x": "TACO AI is a handheld voice remote that turns talking into text and action. Hold it, speak, and your words are transcribed into polished text or a command our AI agent carries out for you.",
+      "z": "TACO AI is a handheld voice remote that turns talking into text and action. Hold it, speak, and your words are transcribed into polished text or a command our AI agent carries out for you."
+     },
+     {
+      "t": "p",
+      "x": "Use the tactile hardware buttons to submit or delete text, and the OLED touchscreen to move the pointer, scroll through a document, or switch apps. No typing, no hunting through menus.",
+      "z": "Use the tactile hardware buttons to submit or delete text, and the OLED touchscreen to move the pointer, scroll through a document, or switch apps. No typing, no hunting through menus."
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/882/164/e52b94409e9ee3380bce764608167460_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794567122&width=680&sig=KIUF9K8tvcwzg1rL0JFYrYuCoaxUJ1RlVJknp7eMet4%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/709/114/301d1eb7cb8ba37bf34aae3a49007b17_original.gif?fit=scale-down&origin=ugc&q=92&v=1793294494&width=680&sig=ANA2cmBFICtb8MwUiDxSieDXE3aMgU4Lyj7CRumq4g4%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/882/172/d3c20836bf4e5933ee084a13fb6457a9_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794567193&width=680&sig=sq1wOUHRxyfbRRb3vSWyoTB0kWF8CLeHrQ%2BG0QV%2BwUc%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/882/173/d7030ea4cc7bb0be2cdf4442ba8c62c5_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794567202&width=680&sig=w0gwn7dskibTM1Vv9o7WvCY9JG5VXfZ38Gev0RB850E%3D"
+     },
+     {
+      "t": "p",
+      "x": "With Taco in one hand, you can navigate by touch and put your voice to work: say what you want to write, or tell Taco what you want done. It’s a more natural way to interact with your devices.",
+      "z": "With Taco in one hand, you can navigate by touch and put your voice to work: say what you want to write, or tell Taco what you want done. It’s a more natural way to interact with your devices."
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/882/174/05f618246c7f08553436973c15700cd5_original.png?fit=scale-down&origin=ugc&q=100&v=1794567230&width=680&sig=0qn4I%2F3fuIZSlj1Uc2yUbwl4KcW%2BmyWT0WtL4cGPksw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/789/431/17f9e9f8e3aad79b51bae4da1ef571ac_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793889827&width=680&sig=qBFK%2BwKQYcqUbhq7u2myX%2BOUx1SFDxZustu%2BAZZIPVg%3D"
+     },
+     {
+      "t": "p",
+      "x": "Lean back and work on your terms. With Taco in hand, you can work more comfortably, stay in control, and get more done with fewer interruptions.",
+      "z": "Lean back and work on your terms. With Taco in hand, you can work more comfortably, stay in control, and get more done with fewer interruptions."
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/599/166/142783c6ebbdb5ac75ec67da88e77d11_original.webp?fit=scale-down&origin=ugc&q=92&v=1792569673&width=680&sig=kyn7n3ZZHtirGjwQvKve61yooxii2ynMNYdxB0hfAb0%3D"
+     },
+     {
+      "t": "p",
+      "x": "Get[20% Cash back](https://pixel-marketing.kickbooster.me/boost/taco-ai-the-natively-built-ai)on every [TACO A I](https://pixel-marketing.kickbooster.me/boost/taco-ai-the-natively-built-ai) pledge made through your referral link.",
+      "z": "Get[20% Cash back](https://pixel-marketing.kickbooster.me/boost/taco-ai-the-natively-built-ai)on every [TACO A I](https://pixel-marketing.kickbooster.me/boost/taco-ai-the-natively-built-ai) pledge made through your referral link."
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/734/891/1f39f6b6070dcfb417e1bf8e65e6baeb_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793530166&width=680&sig=YlV8%2B%2BYrmCAFeBHBpQIu3jt%2Fsw0MBSbbzlBs1zTsSGw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/789/216/67fba84ea17b23e77e3bb84ece7664df_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793888679&width=680&sig=b7jrIGZyQt9jZT6ncuvNRBLUSOWfE70uMnMwuqxsVYU%3D"
+     },
+     {
+      "t": "p",
+      "x": "Press and hold the Action Button, say what you need in a plain language, and let Taco’s AI agent do in seconds what might take you minutes or even hours - whether it’s opening an app, finding information, or drafting content.",
+      "z": "Press and hold the Action Button, say what you need in a plain language, and let Taco’s AI agent do in seconds what might take you minutes or even hours - whether it’s opening an app, finding information, or drafting content."
+     },
+     {
+      "t": "p",
+      "x": "Taco’s AI agent builds up a memory of you, so it gets better the more you use it. When it's unsure, it asks for clarification, and gets your permission before taking important actions.",
+      "z": "Taco’s AI agent builds up a memory of you, so it gets better the more you use it. When it's unsure, it asks for clarification, and gets your permission before taking important actions."
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/586/875/35a2f8bd425a94902862030e47b1552c_original.gif?fit=scale-down&origin=ugc&q=92&v=1792503558&width=680&sig=wXBF9nbSppykjeHgeZ6VEX8yAprtliZnyme8BmHAzpQ%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/789/254/2c823c76c5cf59f0e1ae342be34fd65f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793888830&width=680&sig=ca5i5QhYn8ffHRm4XV2FPCKLnOEgnshdITzO5ad37O8%3D"
+     },
+     {
+      "t": "p",
+      "x": "Tap on your recent apps on the TACO touchscreen to bring its window to the front. You can also customize the on-screen buttons for shortcuts you use often.",
+      "z": "Tap on your recent apps on the TACO touchscreen to bring its window to the front. You can also customize the on-screen buttons for shortcuts you use often."
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/586/885/c68ea924fc44ceb890059a98517582d6_original.gif?fit=scale-down&origin=ugc&q=92&v=1792503578&width=680&sig=9hZS7mKOfR9%2BglTKQbma0%2FkPasa1WdT4uUSqBh8k46Q%3D"
+     },
+     {
+      "t": "p",
+      "x": "Dictating emails, messages, documents, code, and AI prompts straight into the field you're working in. For anything longer than a few words, speaking it out loud beats typing character by character — on compatible desktop and mobile devices alike.",
+      "z": "Dictating emails, messages, documents, code, and AI prompts straight into the field you're working in. For anything longer than a few words, speaking it out loud beats typing character by character — on compatible desktop and mobile devices alike."
+     },
+     {
+      "t": "p",
+      "x": "Talk the way you actually think — trail off, circle back, correct yourself mid-sentence. TACO AI strips out the filler words and false starts and cleans up the self-corrections, so what lands on the page already reads like a first draft, not a transcript. A single tap on the Action Button directly sends or submits the text.",
+      "z": "Talk the way you actually think — trail off, circle back, correct yourself mid-sentence. TACO AI strips out the filler words and false starts and cleans up the self-corrections, so what lands on the page already reads like a first draft, not a transcript. A single tap on the Action Button directly sends or submits the text."
+     },
+     {
+      "t": "p",
+      "x": "TACO AI intelligently understands the context and shapes the wording and format to match - more formal for an email, shorter for a message, structured for meeting notes, direct for an AI prompt.",
+      "z": "TACO AI intelligently understands the context and shapes the wording and format to match - more formal for an email, shorter for a message, structured for meeting notes, direct for an AI prompt."
+     }
+    ]
    }
   ]
  },
