@@ -1,5 +1,1770 @@
 [
  {
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T15:39:34+07:00",
+  "source": "Kickstarter discover/advanced API + 项目详情页",
+  "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
+  "poolSize": 40,
+  "projects": [
+   {
+    "id": 368265392,
+    "name": "Flipper One — Open Linux Multi-tool",
+    "blurb": "Open Linux Multi-tool based on a powerful ARM processor. Network toolkit expandable with modules.",
+    "url": "https://www.kickstarter.com/projects/flipper-devices/flipper-one",
+    "category": "Gadgets",
+    "creator": "Flipper Devices Inc.",
+    "location": "Claymont, DE",
+    "country": "the United States",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "goal": 300000.0,
+    "pledged": 21162891.0,
+    "usdPledged": "21162891.0",
+    "goalUsd": 300000.0,
+    "percentFunded": 7054.297,
+    "backers": 34828,
+    "deadline": 1797523230,
+    "launchedAt": 1794931230,
+    "staffPick": true,
+    "sources": [
+     "Technology 热门"
+    ],
+    "kwHits": [],
+    "score": 0.7566,
+    "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [
+     {
+      "id": 11532338,
+      "price": 359.0,
+      "title": "Flipper One — Pre-order Special",
+      "desc": "Exclusive price for Pre-order coupon holders only\\n35% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 12488,
+      "limit": null,
+      "remaining": null,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498029,
+      "price": 399.0,
+      "title": "Flipper One — Kickstarter Special",
+      "desc": "Limited Kickstarter Special Price\\n25% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 7302,
+      "limit": 15000,
+      "remaining": 7698,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498062,
+      "price": 759.0,
+      "title": "Ultimate Bundle — F1 + 5G + SDR + LoRa",
+      "desc": "Limited Early Bird Price\\n35% Off Estimate Retail Price\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 8729,
+      "limit": null,
+      "remaining": null,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     }
+    ],
+    "rewardsTotal": 18,
+    "tiersDate": "2026-12-03",
+    "tiersCarried": "2026-12-03",
+    "cues": [],
+    "vttLang": "",
+    "story": [
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/902/255/99337c9b488ecc4bcd7d07b716b4056a_original.png?fit=scale-down&origin=ugc&q=92&v=1794775271&width=1360&sig=jHtMUndCvyiUt5gIDaWJoM49ylro3cpr1UD05Q%2BVK0M%3D"
+     },
+     {
+      "t": "p",
+      "x": "Flipper One runs on completely open-source Linux firmware with a mainline kernel. This means full compatibility with the latest kernel versions:",
+      "z": "Flipper One 运行在完全开源的 Linux 固件上，采用主线内核。这意味着与最新内核版本完全兼容："
+     },
+     {
+      "t": "p",
+      "x": "*   Mainline Linux kernel support — full support in upstream Linux kernel.",
+      "z": "* 主线 Linux 内核支持 — 在上游 Linux 内核中提供全面支持。"
+     },
+     {
+      "t": "p",
+      "x": "*   No binary blobs — no proprietary code or binaries in the boot process.",
+      "z": "* 无二进制 Blob — 启动过程中没有专有代码或二进制文件。"
+     },
+     {
+      "t": "p",
+      "x": "*   No vendor-locked BSP — free from outdated vendor board support packages.",
+      "z": "* 无供应商锁定 BSP — 无需使用过时的供应商板级支持包。"
+     },
+     {
+      "t": "p",
+      "x": "Our goal is to create a fully upstream-supported ARM computer that never becomes outdated, along with a well-documented platform giving the community maximum freedom to customize. To pull this off, we've [partnered with the Collabora team](https://www.collabora.com/news-and-blog/news-and-events/collabora-flipper-opening-up-the-rk3576.html), well-known contributors to the Linux kernel.",
+      "z": "我们的目标是打造一款完全由上游支持的 ARM 电脑，使其永远不会过时，同时提供一个文档齐全的平台，让社区享有最大的定制自由。为了实现这一目标，我们[与 Collabora 团队](https://www.collabora.com/news-and-blog/news-and-events/collabora-flipper-opening-up-the-rk3576.html)建立了合作关系，该团队是 Linux 内核的知名贡献者。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/911/480/9372a396ea4d5c60f05c052021cb6d50_original.png?fit=scale-down&origin=ugc&q=92&v=1794842482&width=1360&sig=A36jIviJJ2akw1NB2jc8GI62kYgwJ0NB7OEKqVNGKno%3D"
+     },
+     {
+      "t": "p",
+      "x": "*   Layer 0 (Zero) — Offline point-to-point access-control protocols: NFC, low-frequency RFID, Sub-1 GHz radio, Infrared, wired protocols like iButton, UART, SPI, I2C. Based on a low-power microcontroller.",
+      "z": "* 第0层（零层）— 离线点对点访问控制协议：NFC、低频RFID、Sub-1 GHz无线电、红外、有线协议（如iButton、UART、SPI、I2C）。基于低功耗微控制器。"
+     },
+     {
+      "t": "p",
+      "x": "*   Layer 1 (One) — Everything that's IP-connected: Wi-Fi, Ethernet, 5G, and satellite. It's all about networking, data transfer, and high-performance computing. An open Linux toolkit running on powerful hardware, enough computing power to handle SDR and local AI.",
+      "z": "* 第1层（一层）——所有通过IP连接的设备：Wi-Fi、以太网、5G和卫星。核心在于联网、数据传输和高性能计算。一个在强大硬件上运行的开放式Linux工具包，具备足够的算力来处理SDR和本地AI。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/987/264/c228665f0793c9caef7f02f1204a9b70_original.png?fit=scale-down&origin=ugc&q=92&v=1795457241&width=1360&sig=lC76q1PEDaS%2Fsx%2FHJBeew6jWBPCrD%2B5mCeMXCLlGAOg%3D"
+     },
+     {
+      "t": "p",
+      "x": "So they're not \"newer\" and \"older\" generations of the same product. Flipper One doesn't replace Flipper Zero — they're different categories of devices. Comparing them directly would be like comparing a hammer to a screwdriver.",
+      "z": "因此，它们并不是同一款产品的“更新”和“更旧”的代际产品。Flipper One 并不取代 Flipper Zero，它们属于不同类别的设备。直接比较它们就像拿锤子和螺丝刀作比较。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/902/061/980de2280d8e1e8f2296c7710af621fd_original.png?fit=scale-down&origin=ugc&q=92&v=1794773449&width=1360&sig=0iCfR7Fe5ubqCufZd9Fmhm4PKLl9vrxusBusKY5AsNI%3D"
+     },
+     {
+      "t": "p",
+      "x": "*   Low-power MCU (Raspberry Pi RP2350) — manages LCD display, buttons, power and controls system boot stages.",
+      "z": "* 低功耗 MCU（Raspberry Pi RP2350）— 管理液晶显示屏、按钮、电源并控制系统启动阶段。"
+     },
+     {
+      "t": "p",
+      "x": "*   High-performance CPU (Rockchip RK3576) — runs Linux kernel and user apps, and manages high-speed peripheral interfaces: Ethernet, Wi-Fi, PCIe, USB, HDMI, etc.",
+      "z": "* 高性能 CPU（Rockchip RK3576）——运行 Linux 内核和用户应用程序，并管理高速外围接口：以太网、Wi-Fi、PCIe、USB、HDMI 等。"
+     },
+     {
+      "t": "p",
+      "x": "The idea behind the [2-processor architecture](https://docs.flipper.net/one/mcu-firmware/architecture) is to make Flipper One a fully standalone device that remains operational even if the user completely breaks the Linux system. It allows to recover OS without needing an external computer or additional software.",
+      "z": "[双处理器架构](https://docs.flipper.net/one/mcu-firmware/architecture)的理念是，即使用户完全破坏了Linux系统，Flipper One也能作为一个完全独立的设备保持运行。它允许在不需要外部计算机或额外软件的情况下恢复操作系统。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/915/674/a30eb9086c681f47ece3e6996576f18b_original.png?fit=scale-down&origin=ugc&q=92&v=1794862501&width=1360&sig=IFfnAv6uAdS8c4c3j0ho8LpToRdqbIRBa2GAJFaeLDo%3D"
+     },
+     {
+      "t": "p",
+      "x": "Connect Flipper One to a laptop with a single USB-C cable to get SSH console access and charge the device at the same time. No extra adapters are needed for Linux console access or power — Flipper One can simultaneously emulate a USB network adapter, a serial (COM port), or disk device.![Image 8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)",
+      "z": "使用一根USB-C线缆将Flipper One连接到笔记本电脑，即可获得SSH控制台访问权限，并同时为设备充电。访问 Linux 控制台或供电无需额外的适配器——Flipper One 可以同时模拟 USB 网络适配器、串行（COM 端口）或磁盘设备！[图片 8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)"
+     },
+     {
+      "t": "p",
+      "x": "*   Power IN/OUT — the USB-C1 port supports 5–20 V Power Delivery and can charge Flipper One or power your laptop.",
+      "z": "* 电源输入/输出 — USB-C1 端口支持 5–20 V 电源传输，可为 Flipper One 充电或为您的笔记本电脑供电。"
+     },
+     {
+      "t": "p",
+      "x": "*   Device Emulation — the same port also emulates a USB network adapter, serial device, or disk drive. All at speeds of up to 5 Gbps.",
+      "z": "* 设备仿真 — 同一端口还可仿真 USB 网络适配器、串行设备或磁盘驱动器。所有速度均高达 5 Gbps。"
+     },
+     {
+      "t": "p",
+      "x": "Connect Flipper One to an external display using a single USB Type-C cable and get a full desktop experience. ![Image 9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=scale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)",
+      "z": "使用一根USB Type-C线缆将Flipper One连接到外接显示器，即可获得完整的桌面体验。！[图片 9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=scale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)"
+     },
+     {
+      "t": "p",
+      "x": "*   USB DisplayPort Alt Mode — video output at 4K@120Hz to an external display over a single USB-C cable.",
+      "z": "* USB DisplayPort Alt 模式 — 通过单根 USB-C 线缆以 4K@120Hz 的分辨率将视频输出到外接显示器。"
+     },
+     {
+      "t": "p",
+      "x": "*   USB Host + Charging — connect peripherals such as a keyboard and mouse through your monitor’s USB hub while charging Flipper One over the same cable.",
+      "z": "* USB 主机 + 充电 — 通过显示器的 USB 集线器连接键盘和鼠标等外围设备，同时通过同一根线缆为 Flipper One 充电。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/915/690/7612ccda161b085bf24c666608a2241f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794862528&width=1360&sig=tvdavX45lTwQLhI%2F81PTf9XGRb7UzBeozjtZFjTu7jo%3D"
+     },
+     {
+      "t": "p",
+      "x": "We wanted to make alternative firmware development for Flipper One easier. You can debug and perform a full system recovery through the same primary USB-C port (USB-C1). For most development tasks, you won't need a separate debugger.",
+      "z": "我们希望让Flipper One的替代固件开发变得更加容易。您可以通过同一个主USB-C端口（USB-C1）进行调试和执行完整系统恢复。对于大多数开发任务，您不需要单独的调试器。"
+     },
+     {
+      "t": "p",
+      "x": "Using the USB-C1 port, you can access the debug console & BOOTSEL mode for recovering the RP2350 MCU, and MaskROM mode for recovering the RK3576 CPU.",
+      "z": "使用 USB-C1 端口，您可以访问调试控制台和 BOOTSEL 模式以恢复 RP2350 MCU，以及 MaskROM 模式以恢复 RK3576 CPU。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/901/972/341f390c1a8ba3223e116fca20bf2bfc_original.png?fit=scale-down&origin=ugc&q=92&v=1794772827&width=1360&sig=jFoa1SGS2UeM9kAeM7nlXo5OpxMjEP6C%2BUgbDhRdbm4%3D"
+     },
+     {
+      "t": "p",
+      "x": "*   2× Gigabit Ethernet— two independent WAN/LAN ports, each running at 1 Gbps. Can be used for a transparent bridge, MitM sniffing, and more.",
+      "z": "* 2 个千兆以太网端口——两个独立的 WAN/LAN 端口，每个端口的运行速度均为 1 Gbps。可用于透明网桥、中间人攻击嗅探等。"
+     },
+     {
+      "t": "p",
+      "x": "*   Wi-Fi 6E— based on the MT7921AUN chipset with monitor mode support. Covers 2.4/5/6 GHz bands and can run as both a Wi-Fi Client (STA) and a Hotspot (AP).",
+      "z": "* Wi-Fi 6E— 基于 MT7921AUN 芯片组，支持监视模式。覆盖 2.4/5/6 GHz 频段，既可以作为 Wi-Fi 客户端 (STA) 运行，也可以作为热点 (AP) 运行。"
+     },
+     {
+      "t": "p",
+      "x": "*   Cellular modem— 5G or LTE modem via the M.2 expansion module, with support for external antennas. Accepts a physical Nano SIM (4FF) and eSIM.",
+      "z": "* 蜂窝调制解调器——通过 M.2 扩展模块实现的 5G 或 LTE 调制解调器，支持外置天线。支持物理 Nano SIM 卡 (4FF) 和 eSIM 卡。"
+     },
+     {
+      "t": "p",
+      "x": "*   USB Ethernet— up to 5 Gbps emulated over USB-C. Connect your laptop or smartphone via a USB cable to add an extra network interface. Works via USB CDC-NCM, so no drivers are required.",
+      "z": "* USB 以太网——通过 USB-C 模拟，速度高达 5 Gbps。通过 USB 线缆连接您的笔记本电脑或智能手机，即可添加额外的网络接口。通过 USB CDC-NCM 工作，因此无需驱动程序。"
+     },
+     {
+      "t": "p",
+      "x": "Out of the box, Flipper One can work as a gateway to any network, a multi-hotspot bridge, an inline Ethernet sniffer, a USB Wi-Fi/Ethernet adapter for a PC or phone.",
+      "z": "Flipper One 开箱即用，可作为任何网络的网关、多热点网桥、串联式以太网嗅探器、用于电脑或手机的 USB Wi-Fi/以太网适配器。"
+     },
+     {
+      "t": "p",
+      "x": "Analyze wired and wireless IP networks: discover active hosts, scan for open ports and services, detect network attacks and report anomalies. Flipper One comes with built-in apps for network analysis, mapping network topology, and detecting host misconfigurations.![Image 13](https://i.kickstarter.com/assets/055/901/978/c2894be981d98c00ee8d0a063b05ceb1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794772894&width=1360&sig=b8%2BQACZj70PNfVrKKT0uzYmMNTfFCY8OEM1kvDS5CGM%3D)It can also identify vulnerable and outdated services, act as a honeypot to detect network scanning activity, and save the results as exportable reports.",
+      "z": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/901/981/e9933d565eed1456387079c4b7480e32_original.png?fit=scale-down&origin=ugc&q=92&v=1794772918&width=1360&sig=sAAsgFnt5lqfzHEe6qLvDjFHhbrpG5eiyhhZ2uuaaW4%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/901/988/3a5dc5623f3902d1cf39a5838f1b954e_original.png?fit=scale-down&origin=ugc&q=92&v=1794772976&width=1360&sig=4f3ZFB3tpYpntQQ5inDk0YhsGBkQ9MLhbnwPQrINdDY%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/913/464/bd70b762861f1c416784cdc94cbafddc_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794852348&width=680&sig=9sAlCmmbz8GzI6X2uGN7SY12E32HLABNYD0NXKDDnN0%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/902/006/b504bda05a8841369f36fcbe2bf2cf3d_original.png?fit=scale-down&origin=ugc&q=92&v=1794773088&width=1360&sig=fp1LTMS%2Bw27uowCS%2FPLBWE4%2FRpzcvWxORcICa1Ml7hw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/911/964/c57d4460e6c683fac98935ae05197102_original.png?fit=scale-down&origin=ugc&q=92&v=1794845396&width=1360&sig=oQWsYSMJbbwLDs1l2VIfkPt2I4By9W5cuuCIA1RbY1Y%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/911/967/a64e6607fb5375c880cc623b4f9778e9_original.png?fit=scale-down&origin=ugc&q=92&v=1794845421&width=1360&sig=%2BXUCsqPSffEqa%2F8b7U5c9d6dx3s%2FakQVQ%2FhP%2BSR8afQ%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/902/072/cb069f204af3ad0b863eca2e387a6a49_original.png?fit=scale-down&origin=ugc&q=92&v=1794773580&width=1360&sig=2e2e9GxKM5tie8kda0U2OU0TP9x0r0YFPXLOIWQ9Ni0%3D"
+     }
+    ]
+   },
+   {
+    "id": 1114943611,
+    "name": "Interface Ring: Your Agents, Memory, Health and Sleep.",
+    "blurb": "Your AI agents on your finger. 24/7 Health & Sleep Tracking | Voice AI Agents | Record Ideas & Meetings | 7-Day Battery | IP68",
+    "url": "https://www.kickstarter.com/projects/rollingsquare/interface-ai-smart-ring-for-voice-notes-agents-and-health",
+    "category": "Wearables",
+    "creator": "Rolling Square | Natura Inc",
+    "location": "San Francisco, CA",
+    "country": "the United States",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "goal": 20000.0,
+    "pledged": 806117.0,
+    "usdPledged": "806117.0",
+    "goalUsd": 20000.0,
+    "percentFunded": 4030.585,
+    "backers": 4518,
+    "deadline": 1797786338,
+    "launchedAt": 1794330338,
+    "staffPick": true,
+    "sources": [
+     "Hardware 热门",
+     "Technology 热门"
+    ],
+    "kwHits": [
+     "ai",
+     "voice"
+    ],
+    "score": 0.6707,
+    "coverRemote": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794479140&width=1024&sig=UyS8SPLXyzmBY%2F9PRysXGpHgxxhcWCnbmpytFMtf8j0%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [
+     {
+      "id": 11519924,
+      "price": 99.0,
+      "title": "Founding Member: Ring + 3 months",
+      "desc": "Save 69% | Founding Member · Waitlist only, first 24 hours → One Interface ring in your size, with its charging case and 3 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
+      "backers": 1291,
+      "limit": 1350,
+      "remaining": 59,
+      "eta": 1798761600,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11519925,
+      "price": 159.0,
+      "title": "Early Bird: Ring + 3 months",
+      "desc": "Save 51% | Early Bird → One Interface ring in your size, with its charging case and 3 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
+      "backers": 2187,
+      "limit": 2190,
+      "remaining": 3,
+      "eta": 1801440000,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11519929,
+      "price": 249.0,
+      "title": "Early Bird: Ring + HumanPods + 6 months",
+      "desc": "Save 54% | Early Bird → One Interface ring with its charging case, HumanPods, and 6 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
+      "backers": 376,
+      "limit": 390,
+      "remaining": 14,
+      "eta": 1801440000,
+      "shipping": "unrestricted"
+     }
+    ],
+    "rewardsTotal": 13,
+    "tiersDate": "2026-12-03",
+    "tiersCarried": "2026-12-03",
+    "cues": [
+     [
+      0.0,
+      2.68,
+      "Natura 的使命是让您摆脱"
+     ],
+     [
+      2.68,
+      3.2,
+      "屏幕"
+     ],
+     [
+      3.2,
+      6.1,
+      "我们希望为您节省时间。"
+     ],
+     [
+      6.1,
+      7.0,
+      "服用该药物。"
+     ],
+     [
+      7.0,
+      9.52,
+      "过去两年里，我们一直在努力"
+     ],
+     [
+      9.52,
+      12.04,
+      "一种全新的互动方式"
+     ],
+     [
+      12.04,
+      13.0,
+      "您的技术。"
+     ],
+     [
+      13.0,
+      15.73,
+      "今天，我非常自豪地与大家分享"
+     ],
+     [
+      15.73,
+      16.0,
+      "你"
+     ],
+     [
+      16.0,
+      20.54,
+      "这是Interface。它是一个圆环。你按下"
+     ],
+     [
+      20.54,
+      22.31,
+      "它和你说话。"
+     ],
+     [
+      22.31,
+      25.02,
+      "它有三个功能。它会记住"
+     ],
+     [
+      25.02,
+      28.02,
+      "它适合你，它会为你着想，"
+     ],
+     [
+      28.02,
+      28.31,
+      "你"
+     ],
+     [
+      28.31,
+      30.55,
+      "捕捉稍纵即逝的思绪、想法和"
+     ],
+     [
+      30.55,
+      32.31,
+      "您总是会忘记的提醒。"
+     ],
+     [
+      32.31,
+      35.31,
+      "提醒我午饭后给Lily打电话。"
+     ],
+     [
+      35.31,
+      37.57,
+      "按两下，即可转录"
+     ],
+     [
+      37.57,
+      39.31,
+      "时长不超过两小时的会议。"
+     ],
+     [
+      39.31,
+      41.31,
+      "我们在上次会议上决定了什么？"
+     ],
+     [
+      41.31,
+      43.31,
+      "记住，这仅仅是个开始。"
+     ],
+     [
+      43.31,
+      45.44,
+      "它适合您。按住按钮，然后"
+     ],
+     [
+      45.44,
+      47.51,
+      "说话，您的言语就会出现在任何地方"
+     ],
+     [
+      47.51,
+      48.31,
+      "你在潜水。"
+     ],
+     [
+      48.31,
+      51.31,
+      "进行最终检查，然后部署。"
+     ],
+     [
+      51.31,
+      52.31,
+      "请告诉我您的想法。"
+     ],
+     [
+      52.31,
+      54.6,
+      "但它不止于此。界面控件"
+     ],
+     [
+      54.6,
+      57.07,
+      "能够真正使用您的应用程序的代理"
+     ],
+     [
+      57.07,
+      57.31,
+      "你"
+     ],
+     [
+      57.31,
+      60.31,
+      "比如云、ChatGPT、静音、直觉以及"
+     ],
+     [
+      60.31,
+      61.31,
+      "在自然中用餐。"
+     ],
+     [
+      61.31,
+      63.31,
+      "所以，您只需说出您的需求。"
+     ],
+     [
+      63.31,
+      65.31,
+      "从那家泰国餐厅点我们常点的菜。"
+     ],
+     [
+      65.31,
+      68.31,
+      "预订晚上7点的普拉提课程。"
+     ],
+     [
+      68.31,
+      69.31,
+      "关灯"
+     ],
+     [
+      69.31,
+      72.82,
+      "您的手机、您的电脑、您的家，它"
+     ],
+     [
+      72.82,
+      74.31,
+      "完成事情"
+     ],
+     [
+      74.31,
+      76.31,
+      "同时保持当下。"
+     ],
+     [
+      76.31,
+      79.27,
+      "界面还关注"
+     ],
+     [
+      79.27,
+      80.31,
+      "才是最重要的。"
+     ],
+     [
+      80.31,
+      81.31,
+      "你的健康？"
+     ],
+     [
+      81.31,
+      84.69,
+      "Interface可以跟踪您的心率、睡眠情况，"
+     ],
+     [
+      84.69,
+      87.91,
+      "您的压力，甚至是您的生理年龄。"
+     ],
+     [
+      87.91,
+      89.91,
+      "刚在Quartato吃了牛油果吐司。"
+     ],
+     [
+      89.91,
+      90.91,
+      "卷发"
+     ],
+     [
+      90.91,
+      92.91,
+      "10次，30磅。"
+     ],
+     [
+      92.91,
+      94.91,
+      "今天摄入的热量少了400卡。"
+     ],
+     [
+      94.91,
+      96.91,
+      "您将在6月前实现目标。"
+     ],
+     [
+      96.91,
+      99.91,
+      "恢复率为30%。今天放松一下。"
+     ],
+     [
+      99.91,
+      101.97,
+      "把它们放在一起，你就会看到"
+     ],
+     [
+      101.97,
+      102.91,
+      "真的有效。"
+     ],
+     [
+      102.91,
+      104.93,
+      "在其他卡车司机观看时，界面"
+     ],
+     [
+      104.93,
+      105.91,
+      "会照顾你。"
+     ],
+     [
+      105.91,
+      108.48,
+      "所有这些都蕴含在坚固的不锈钢中。"
+     ],
+     [
+      108.48,
+      108.91,
+      "钢"
+     ],
+     [
+      108.91,
+      111.48,
+      "感觉像珠宝，但其实是……"
+     ],
+     [
+      111.48,
+      111.91,
+      "“器”"
+     ],
+     [
+      111.91,
+      113.91,
+      "一款捕捉每个字词的麦克风。"
+     ],
+     [
+      113.91,
+      116.36,
+      "来自 Apple 信赖的制造商的传感器"
+     ],
+     [
+      116.36,
+      116.91,
+      "还有Woop。"
+     ],
+     [
+      116.91,
+      118.91,
+      "完成后，一个小电机会振动。"
+     ],
+     [
+      118.91,
+      121.64,
+      "它防水，可持续长达一周。"
+     ],
+     [
+      121.64,
+      122.91,
+      "一次充电。"
+     ],
+     [
+      122.91,
+      124.91,
+      "界面以隐私为核心。"
+     ],
+     [
+      124.91,
+      126.91,
+      "只有在您按下时，它才会聆听。"
+     ],
+     [
+      126.91,
+      128.91,
+      "它只会保留您要求它保留的内容。"
+     ],
+     [
+      128.91,
+      130.93,
+      "提醒我预订丹的生日晚餐"
+     ],
+     [
+      130.93,
+      131.91,
+      "今天星期六。"
+     ],
+     [
+      131.91,
+      134.02,
+      "你甚至听不到"
+     ],
+     [
+      134.02,
+      135.91,
+      "您旁边的人都能听到。"
+     ],
+     [
+      135.91,
+      137.91,
+      "这是Interface。"
+     ],
+     [
+      137.91,
+      140.46,
+      "您的想法、您的会议、您的经纪人以及"
+     ],
+     [
+      140.46,
+      141.91,
+      "您的健康尽在一枚戒指中。"
+     ],
+     [
+      141.91,
+      143.91,
+      "现已开放预订。"
+     ],
+     [
+      143.91,
+      146.24,
+      "而且价格永远不会像现在这么低。"
+     ],
+     [
+      146.24,
+      146.91,
+      "今天也是如此。"
+     ],
+     [
+      146.91,
+      148.91,
+      "我们迫不及待地想让您体验一下。"
+     ]
+    ],
+    "vttLang": "zh",
+    "story": [
+     {
+      "t": "p",
+      "x": "*   [**No Subscription needed**](h:No-Subscription-needed)",
+      "z": "* [**无需订阅**](h:No-Subscription-needed)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**How it works**](h:How-it-works)",
+      "z": "* [**运作方式**](h:How-it-works)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Health and sleep**](h:Health-and-sleep)",
+      "z": "* [**健康和睡眠**](h:Health-and-sleep)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Dictation and AI agents**](h:Dictation-and-AI-agents)",
+      "z": "* [**听写和 AI 代理**](h:Dictation-and-AI-agents)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Notes and meetings**](h:Notes-and-meetings)",
+      "z": "* [**笔记和会议**](h:Notes-and-meetings)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**HumanPods**](h:HumanPods)",
+      "z": "* [**HumanPods**](h:HumanPods)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Rewards**](h:Rewards)",
+      "z": "* [**奖励**](h:Rewards)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**The ring**](h:The-ring)",
+      "z": "* [**戒指**](h:The-ring)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Privacy and NatureOS**](h:Privacy-and-NatureOS)",
+      "z": "* [**隐私和NatureOS**](h:Privacy-and-NatureOS)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Tech specs**](h:Tech-specs)",
+      "z": "* [**技术规格**](h:Tech-specs)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Timeline**](h:Timeline)",
+      "z": "* [**时间线**](h:Timeline)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Everything in one ring**](h:Everything-in-one-ring)",
+      "z": "* [**一环全包**](h:Everything-in-one-ring)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**The team**](h:The-team)",
+      "z": "* [**团队**](h:The-team)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Risks**](https://www.kickstarter.com/projects/rollingsquare/risks-and-challenges)",
+      "z": "* [**风险**](https://www.kickstarter.com/projects/rollingsquare/risks-and-challenges)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/rollingsquare/use-of-ai)",
+      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/rollingsquare/use-of-ai)"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/843/434/173c4104421ec732eafca6759b9b27b9_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794312784&width=680&sig=2Ky84NlFasyKBCf55u17aSgQ1mIPSJbLm6M1FCJyqwY%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/850/346/0b2fea90bba61525789b5b3bb8974a7d_original.webp?fit=scale-down&origin=ugc&q=92&v=1794349993&width=680&sig=C7W6PVu8afRhwukvxBpuKMxhaqzgObhFLVzxOU%2F1juU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/661/a5ec2e68f07b8707373eeffb6180271c_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304235&width=680&sig=BrIdoilcabb3qc%2Fmydo12AJLUoJP2BUevSDz7CBkqR8%3D"
+     },
+     {
+      "t": "p",
+      "x": "Interface is a ring with one button: press it, talk, and your words become a note, a message or a request to your AI agents, without taking out your phone. It works with NatureOS on iPhone and Android, and with your Mac or Windows computer.",
+      "z": "Interface 是一款带有一个按钮的戒指：按下按钮，说出您的话，这些话就会变成一条备忘、一条消息或对您的 AI 代理的请求，无需拿出手机。它可在iPhone和Android上与NatureOS配合使用，也可与您的Mac或Windows电脑配合使用。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/660/51863f2e674d24135568588e88e71590_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304234&width=680&sig=00j3MBx1PlY3TWZfzWc35XiTF0p3cOF5QIy0KoUh%2BPg%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/894/304/714f8628042152bd0cd7fe2a3e4e3433_original.png?fit=scale-down&origin=ugc&q=100&v=1794684216&width=680&sig=G2vqn6gTkjo7sgSXM89YoFVL63fyQUmk4GO%2FypuBhko%3D"
+     },
+     {
+      "t": "p",
+      "x": "Without a Membership, Interface tracks your health and records your notes as audio. Every recording is sent automatically, as an audio file, to the AI you already use, through a webhook.",
+      "z": "如果没有会员资格，Interface 会跟踪您的健康状况，并将您的备注以音频形式记录下来。每段录音都会以音频文件的形式，通过Webhook自动发送到您已经在使用的AI。"
+     },
+     {
+      "t": "p",
+      "x": "Membership ($9/month) adds our built-in AI: fast and accurate transcripts in 90+ languages, meeting recaps, dictation into any app, insights on your health, and a ready-to-use infrastructure for connecting multiple AI agents to your Interface. 3 to 6 months are included with your reward. If you stop, your ring keeps working with your own AI via webhook, and everything you recorded and transcribed stays yours.",
+      "z": "会员（$9/月）可使用我们的内置AI：90多种语言的快速准确转录、会议摘要、向任何应用听写、健康洞察，以及将多个AI代理连接到您的界面的即用型基础设施。您的奖励包含3至6个月的会员资格。如果您停止订阅，您的戒指将通过 Webhook 继续与您自己的 AI 配合工作，您录制和转录的所有内容都将归您所有。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/666/7664499cc35f7e105c1dc3d2ea73b7af_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304259&width=680&sig=uK%2BdoFFSUPs72bbyjD3X88s7qy%2BkobhBZDBBVOtufPk%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/667/32db87ae8ee1ecab24a5f353ee0a345d_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794304259&width=680&sig=74ECCPqX3DrE2Wewf3%2BRCXcVokDoJS%2FAG50AQXM7L0M%3D"
+     },
+     {
+      "t": "p",
+      "x": "Whisper in a waiting room, or speak up at a concert. When it's very quiet or very loud, bring the ring close to your lips. The rest of the time, just talk with your hand wherever it is.",
+      "z": "在候诊室里低声说话，或在音乐会上大声说话。当环境非常安静或非常嘈杂时，请将助听器靠近嘴唇。在其他时候，无论您的手在哪里，都可以直接说话。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/670/c8a54660935cb75dcc61b9dba66e1eeb_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304260&width=680&sig=PIwgdQdDKuZFnFLEEQL5Ks4Jzb74qqIQ00Ha0dk3mn8%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/843/436/725d687d0242cdb3099b0cc215dcff6f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794312796&width=680&sig=BrCtQ%2BzDFWvwysS56fxY2FbjcWtkB7E8AcDIZN2vLiA%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/669/2e901e77fe6c4df6fbf5b9956ec12218_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304260&width=680&sig=78%2BKv5kALqXrKFI%2FriQUn4%2FhQyt0Btjrv8LIuoOAOPc%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/696/e207b30626b4ead41bb50dde8873228c_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304391&width=680&sig=GGROC639aFWYNX8%2BYk9NwZyZ7ny8wqgdpFnOLGAobqY%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/846/747/24939a532edfdc455ad1827eb5b5177f_original.webp?fit=scale-down&origin=ugc&q=92&v=1794329043&width=680&sig=gK3rcgP8YzWVTixEL5oLNkyWs6BB3fAMx9ytQEnWo5g%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/697/8a09801cea1bce4c8a224f4ed251e3c6_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794304391&width=680&sig=cB66h6wuTbVo1weeQ6HJ2ZmgG0DTNmZR3G3UK8h%2B2M8%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/841/698/3020633a58445054c28371416fc0aa09_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794304391&width=1360&sig=fut8Xw%2BTJ0GSsOfrv9Y2qFi%2FlwXAgy%2FlEwzvrmtGT24%3D"
+     },
+     {
+      "t": "p",
+      "x": "Interface reads your heart rate, HRV, blood oxygen, sleep, skin temperature and activity, day and night. Log what you eat, your workouts, your supplements and how you feel, and your AI pairs it with your biometrics to give you insights made for you.",
+      "z": "Interface全天候读取您的心率、HRV、血氧、睡眠、体表温度和活动情况。记录您的饮食、锻炼、补充剂和感受，人工智能会将这些信息与您的生物特征数据相结合，为您提供量身定制的洞察分析。"
+     },
+     {
+      "t": "p",
+      "x": "Your agents use your apps for you. Ask, and the agent you chose does the work. Anything that matters waits for your approval, and in NatureOS you choose which apps each agent can use.",
+      "z": "您的代理为您使用您的应用程序。您只需提出要求，您选择的代理就会为您完成任务。所有重要事项均需等待您的批准，在NatureOS中，您可以选择每个代理可以使用哪些应用程序。"
+     },
+     {
+      "t": "p",
+      "x": "Catch a thought before it's gone. Dictate an idea, a reminder or a name, and find it later in NatureOS, or let your agents organize it for you.",
+      "z": "在念头消失之前捕捉它。口述一个想法、一个提醒或一个名字，稍后在NatureOS中找到它，或者让您的智能体为您整理。"
+     },
+     {
+      "t": "p",
+      "x": "Record a meeting and get the full transcript, who said what, and a recap with decisions and next steps. Later, just ask what you decided. The light on the ring shows when it's recording.",
+      "z": "录制会议，获取完整文字记录，了解谁说了什么，以及包含决策和后续步骤的摘要。稍后，只需询问你们决定了什么。环形灯亮起时表示正在录制。"
+     },
+     {
+      "t": "p",
+      "x": "Talk to your agents through HumanPods while your phone stays in your pocket. Ask a question, start a task or hear an update. With Interface, press the ring and ask, and hear the reply in your HumanPods.",
+      "z": "通过HumanPods与您的客服代表交谈，同时您的手机仍留在口袋中。提出问题、开始任务或听取最新消息。使用Interface，按下圆环并提问，即可在HumanPods中听到回复。"
+     },
+     {
+      "t": "p",
+      "x": "All of this lives in one ring of stainless steel, brushed, with polished edges, made to be worn every day.",
+      "z": "所有这一切都蕴含在一枚拉丝不锈钢戒指中，边缘经过抛光处理，适合日常佩戴。"
+     },
+     {
+      "t": "p",
+      "x": "Worn on your index finger, with the button facing your thumb. Waterproof.",
+      "z": "戴在食指上，按钮朝向拇指。防水。"
+     }
+    ]
+   },
+   {
+    "id": 755420687,
+    "name": "AUKEY: Smart Battery Charger Station",
+    "blurb": "AA/AAA NiMH&Lithium | Polarity-Free Full Compatibility | Auto Charge&Store Smart Detection | 46-Battery Capacity",
+    "url": "https://www.kickstarter.com/projects/aukey/aukey-smart-battery-charger-station",
+    "category": "Gadgets",
+    "creator": "AUKEY",
+    "location": "Hong Kong, Hong Kong",
+    "country": "Hong Kong",
+    "currency": "HKD",
+    "currencySymbol": "$",
+    "goal": 78447.0,
+    "pledged": 969758.0,
+    "usdPledged": "123716.6344105",
+    "goalUsd": 10007.86,
+    "percentFunded": 1236.1951381187298,
+    "backers": 778,
+    "deadline": 1800194412,
+    "launchedAt": 1796306412,
+    "staffPick": false,
+    "sources": [
+     "Hardware 热门",
+     "Technology 热门"
+    ],
+    "kwHits": [
+     "smart"
+    ],
+    "score": 0.6704,
+    "coverRemote": "https://i.kickstarter.com/assets/056/091/326/0eaeb9bef9b43f96bd796fb2bfad790c_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796306458&width=1024&sig=SO%2FFTk71KvcQ5R9Ul7DazivxXp37g0uk4tp2FZjX2hI%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [
+     {
+      "id": 11562722,
+      "price": 1011.0,
+      "title": "AU-M1|Display Version|Solo Kit",
+      "desc": "Experience smarter battery management with the AUKEY Battery Charger Station AU-M1. Featuring an integrated display for real-time charging status, smart battery detection, automatic charging and storage, and additional charging ports for your everyday devices.\\n\\nGet yours at the exclusive Launch Special price of $129 (MSRP $190) — save 32%!",
+      "backers": 163,
+      "limit": null,
+      "remaining": null,
+      "eta": 1811808000,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11562729,
+      "price": 1089.0,
+      "title": "AU-M1|Display Version|Essential Bundle",
+      "desc": "Get started with smarter battery management. The AUKEY Battery Charger Station AU-M1 Essential Bundle features an integrated display for real-time charging status, additional charging ports, and 24 rechargeable batteries (12 AA + 12 AAA) — everything you need to power your everyday devices.\\n\\nGet yours at the exclusive Launch Special price of $139 (MSRP $210) — save 34%!",
+      "backers": 187,
+      "limit": null,
+      "remaining": null,
+      "eta": 1811808000,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11562736,
+      "price": 1246.0,
+      "title": "AU-M1|Display Version|Extended Bundle",
+      "desc": "Designed for households with higher battery demands, the AUKEY Battery Charger Station AU-M1 Extended Bundle combines real-time charging status monitoring, additional charging ports, and 48 rechargeable batteries (24 AA + 24 AAA). Keep your devices powered and spare batteries ready whenever you need them.\\n\\nGet yours at the exclusive Launch Special price of $159 (MSRP $276) — save 42%!",
+      "backers": 103,
+      "limit": null,
+      "remaining": null,
+      "eta": 1811808000,
+      "shipping": "restricted"
+     }
+    ],
+    "rewardsTotal": 17,
+    "tiersDate": "2026-12-04",
+    "tiersCarried": "2026-12-04",
+    "cues": [
+     [
+      0.0,
+      7.29,
+      "一堆旧电池，你永远也无法"
+     ],
+     [
+      7.29,
+      14.94,
+      "告知哪些已充电，哪些已没电。"
+     ],
+     [
+      14.94,
+      17.16,
+      "使用旧款充电器时，您总是需要同时使用两个充电器"
+     ],
+     [
+      17.16,
+      19.44,
+      "手，不停地交换，使"
+     ],
+     [
+      19.44,
+      25.23,
+      "麻烦。"
+     ],
+     [
+      25.23,
+      27.78,
+      "随着锂电池的堆积，您的苏打水"
+     ],
+     [
+      27.78,
+      29.93,
+      "充电器，麻烦不断加倍。"
+     ],
+     [
+      29.93,
+      31.93,
+      "是时候结束这场混乱了。"
+     ],
+     [
+      31.93,
+      36.01,
+      "Oki，智能电池充电器，充电站，正常工作"
+     ],
+     [
+      36.01,
+      40.0,
+      "所有品牌、所有车型、所有类型的"
+     ],
+     [
+      40.0,
+      40.97,
+      "进行操控。"
+     ],
+     [
+      40.97,
+      44.13,
+      "不再需要为不同的设备"
+     ],
+     [
+      44.13,
+      45.8,
+      "不同的电池。"
+     ],
+     [
+      45.8,
+      48.1,
+      "没有严格的品牌或极性限制，"
+     ],
+     [
+      48.1,
+      50.52,
+      "只需将它们放入对应的插槽即可"
+     ],
+     [
+      50.52,
+      51.04,
+      "根据"
+     ],
+     [
+      51.04,
+      53.52,
+      "到他们的模型中。"
+     ],
+     [
+      53.52,
+      56.18,
+      "它会自动识别、分类和"
+     ],
+     [
+      56.18,
+      58.71,
+      "将每个电池放入其充电器中"
+     ],
+     [
+      58.71,
+      59.32,
+      "位置。"
+     ],
+     [
+      59.32,
+      61.99,
+      "电池有故障，在一秒钟内检测到，并且"
+     ],
+     [
+      61.99,
+      64.47,
+      "即时被拒，全额入账"
+     ],
+     [
+      64.47,
+      64.72,
+      "快速"
+     ],
+     [
+      64.72,
+      67.06,
+      "长达三小时，使用已充电的电池"
+     ],
+     [
+      67.06,
+      69.39,
+      "自动存入存储空间"
+     ],
+     [
+      69.39,
+      69.64,
+      "箱子"
+     ],
+     [
+      69.64,
+      81.37,
+      "最多可传递46节电池，让您的桌面"
+     ],
+     [
+      81.37,
+      91.99,
+      "整洁，再也不用到处翻找电池了。"
+     ],
+     [
+      91.99,
+      94.76,
+      "操作简单，即使是孩子也能使用"
+     ],
+     [
+      94.76,
+      95.23,
+      "在数分钟内轻松迁移或克隆您的网站"
+     ],
+     [
+      95.23,
+      101.43,
+      "不小心掉入杂物，别担心，"
+     ],
+     [
+      101.43,
+      107.77,
+      "无需工具即可访问，即使"
+     ],
+     [
+      107.77,
+      108.83,
+      "堵塞"
+     ],
+     [
+      108.83,
+      114.1,
+      "轻巧便携，非常适合居家使用"
+     ],
+     [
+      114.1,
+      115.48,
+      "以及旅行。"
+     ],
+     [
+      115.48,
+      119.08,
+      "内置可伸缩Type-C线缆甚至"
+     ],
+     [
+      119.08,
+      122.08,
+      "在紧急情况下为您的手机充电。"
+     ],
+     [
+      122.08,
+      123.62,
+      "电池回收不仅仅是"
+     ],
+     [
+      123.62,
+      124.16,
+      "经济"
+     ],
+     [
+      124.44,
+      129.3,
+      "这是您对碳减排的贡献"
+     ],
+     [
+      129.3,
+      132.66,
+      "和环境保护。"
+     ],
+     [
+      132.66,
+      135.7,
+      "Oki，智能电池充电站。"
+     ],
+     [
+      135.7,
+      138.17,
+      "始终对每个电池进行清晰管理"
+     ],
+     [
+      138.17,
+      139.7,
+      "随时为您待命。"
+     ]
+    ],
+    "vttLang": "zh",
+    "story": [
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/091/326/0eaeb9bef9b43f96bd796fb2bfad790c_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796306458&width=1024&sig=SO%2FFTk71KvcQ5R9Ul7DazivxXp37g0uk4tp2FZjX2hI%3D"
+     },
+     {
+      "t": "p",
+      "x": "pledged of $10,013 pledged of $10,013 goal",
+      "z": "已认捐 $10,013 已认捐 $10,013 目标金额"
+     },
+     {
+      "t": "p",
+      "x": "44 days to go",
+      "z": "天数"
+     },
+     {
+      "t": "p",
+      "x": "AA/AAA NiMH&Lithium | Polarity-Free Full Compatibility | Auto Charge&Store Smart Detection | 46-Battery Capacity",
+      "z": "AA/AAA镍氢电池和锂电池 | 无极性全兼容 | 自动充电和储存智能检测 | 46节电池容量"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/506/914/28d044f6d74ac497e2d19ee9c053f219_original.png?anim=false&fit=cover&height=160&origin=ugc&q=92&v=1791950247&width=160&sig=Cw%2BDuqe3W1JNhYPgAOY9lxj6XbBgFIQs7JVbS2DOwl8%3D"
+     },
+     {
+      "t": "p",
+      "x": "First created•0 backed",
+      "z": "首次创建•0 人支持"
+     },
+     {
+      "t": "p",
+      "x": "AA/AAA NiMH&Lithium | Polarity-Free Full Compatibility | Auto Charge&Store Smart Detection | 46-Battery Capacity",
+      "z": "AA/AAA镍氢电池和锂电池 | 无极性全兼容 | 自动充电和储存智能检测 | 46节电池容量"
+     },
+     {
+      "t": "p",
+      "x": "pledged of $10,013 pledged of $10,013 goal",
+      "z": "已认捐 $10,013 已认捐 $10,013 目标金额"
+     },
+     {
+      "t": "p",
+      "x": "44 days to go",
+      "z": "天数"
+     },
+     {
+      "t": "p",
+      "x": "Kickstarter connects creators with backers to fund projects.",
+      "z": "Kickstarter 将创作者与支持者联系起来，为项目筹集资金。"
+     },
+     {
+      "t": "p",
+      "x": "Rewards aren’t guaranteed, but creators must regularly update backers.",
+      "z": "回报并非有保证，但创作者必须定期向支持者提供最新消息。"
+     },
+     {
+      "t": "p",
+      "x": "You’re only charged if the project meets its funding goal by the campaign deadline.",
+      "z": "只有在项目在活动截止日期前达到筹资目标时，您才会被收取费用。"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Launch Giveaway**](h:-Launch-Giveaway)",
+      "z": "* [**🔋上线赠礼**](h:-Launch-Giveaway)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Meet the Aukey Smart Battery Charger Station**](h:-Meet-the-Aukey-Smart-Battery-Charger-Station)",
+      "z": "* [**🔋了解Aukey智能电池充电站**](h:-Meet-the-Aukey-Smart-Battery-Charger-Station)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Why We Built This**](h:-Why-We-Built-This)",
+      "z": "* [**🔋我们为何打造此工具**](h:-Why-We-Built-This)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Feature at Glance**](h:-Feature-at-Glance)",
+      "z": "* [**🔋功能概览**](h:-Feature-at-Glance)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋KOL Review**](h:-KOL-Review)",
+      "z": "* [**🔋KOL 评价**](h:-KOL-Review)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋What's the Difference between Aukey Smart Charger Station & Traditional Ones?**](h:-What-s-the-Difference-between-Aukey-Smart-Charger-Station-Traditional-Ones-)",
+      "z": "* [**🔋Aukey智能充电站与传统充电站有何区别？**](h:-What-s-the-Difference-between-Aukey-Smart-Charger-Station-Traditional-Ones-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Polarity-free Charging**](h:-Polarity-free-Charging)",
+      "z": "* [**🔋无极性充电**](h:-Polarity-free-Charging)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Compatible Brands**](h:-Compatible-Brands)",
+      "z": "* [**🔋兼容品牌**](h:-Compatible-Brands)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Automatic Identification**](h:-Automatic-Identification)",
+      "z": "* [**🔋自动识别**](h:-Automatic-Identification)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Store Right After Fully Charged**](h:-Store-Right-After-Fully-Charged)",
+      "z": "* [**🔋充满电后立即存放**](h:-Store-Right-After-Fully-Charged)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Storage Capacity**](h:-Storage-Capacity)",
+      "z": "* [**🔋储存容量**](h:-Storage-Capacity)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Fast | Efficient | Reliable**](h:-Fast-Efficient-Reliable)",
+      "z": "* [**🔋快速 | 高效 | 可靠**](h:-Fast-Efficient-Reliable)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Design to be Repairable**](h:-Design-to-be-Repairable)",
+      "z": "* [**🔋易于维修的设计**](h:-Design-to-be-Repairable)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋Turn Aukey into a Handy Charging Hub**](h:-Turn-Aukey-into-a-Handy-Charging-Hub)",
+      "z": "* [**🔋将Aukey变成一个便捷的充电枢纽**](h:-Turn-Aukey-into-a-Handy-Charging-Hub)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋A Greener Choice to Reduce Waste**](h:-A-Greener-Choice-to-Reduce-Waste)",
+      "z": "* [**🔋更环保的选择，减少浪费**](h:-A-Greener-Choice-to-Reduce-Waste)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔋User Scenarios**](h:-User-Scenarios)",
+      "z": "* [**🔋用户场景**](h:-User-Scenarios)"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/512/5a87c6212679b57661c6b3671e671347_original.png?fit=scale-down&origin=ugc&q=100&v=1796129074&width=680&sig=GTk2pRCEXDB9rXb8RHOOY0L3CLHqJWpMzF3R9iPcg5I%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/515/9aba08c835b4c002f2641df20d0265a3_original.png?fit=scale-down&origin=ugc&q=100&v=1796129100&width=680&sig=dZ9h6ACw%2FCtQyl%2B%2FQR8IWDRld0s0EaDpK2ehHmKKSy8%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/519/37dd7ce9cda0c2b679b1f7f9f832d479_original.png?fit=scale-down&origin=ugc&q=100&v=1796129122&width=680&sig=eis2NWI1Ok%2FMkokXoxEYwgh4enEv4taWCHTpjiwYis8%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/522/d98413593674b7b10913303952edb786_original.gif?fit=scale-down&origin=ugc&q=92&v=1796129139&width=680&sig=%2BEts1hbYQChD%2BGVVjeI%2B0eCnvExzkPTUMqFFUfDv7V0%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/525/a422546201b78cdc025ff77b303fa7a1_original.png?fit=scale-down&origin=ugc&q=100&v=1796129164&width=680&sig=Gl88ycmOn4a0WZpC8Xi%2BaUIK17OjmK8sfSWojRHai1E%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/531/03482c6ab354584a2aaa9089234878e2_original.gif?fit=scale-down&origin=ugc&q=92&v=1796129204&width=680&sig=PJTIRMP21zfBp1b7fbZJNDnrmUrQWpnpZBDwCBMhQUI%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/535/8900ab9be64a68929362f330842c914f_original.png?fit=scale-down&origin=ugc&q=100&v=1796129225&width=680&sig=L%2BGt3X%2BYhjmhvA1kwVS4qdpZkqro6v63d%2FDZF%2BkKmWI%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/091/769/5e356fdc09cca7aaef0d4ca1cfa503db_original.png?fit=scale-down&origin=ugc&q=100&v=1796309374&width=680&sig=fhJ55WNdIaZ%2BQxRe%2FmgiVmM4jesOlZqFyuCz%2ByF2Soc%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/549/ad88d6d31b1f6fbb532a4b37a79143e8_original.png?fit=scale-down&origin=ugc&q=100&v=1796129301&width=680&sig=%2FBL07U1CBuJWQ6jYCq6Cvg0qV1CGdK%2Bzi5s%2Ff1M9%2FfU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/556/df415b19e22df4d5bfe4d92b60901b83_original.png?fit=scale-down&origin=ugc&q=100&v=1796129336&width=680&sig=aVE6H1IOXX7nfMiMNNq4CI3dKcwQFlvv4TtoOHxfjX8%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/075/028/f7f59f509ccdb0cb737798e81fb1bc00_original.gif?fit=scale-down&origin=ugc&q=92&v=1796178525&width=680&sig=dXvGOGdYv%2BKqzOcpW9iCUDVuH8hff%2BJqmpn8cZW2Q90%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/067/579/1ffb0c170460d7b72d0600bd39d107ab_original.png?fit=scale-down&origin=ugc&q=100&v=1796129478&width=680&sig=Ed5vsjRMGH%2FPeLSEVDZWZK5XY8JCMoq0qZsgwzQGfT0%3D"
+     }
+    ]
+   },
+   {
+    "id": 2110062810,
+    "name": "Rainy 75 V2: Redefining the $100 Mechanical Keyboard. Again.",
+    "blurb": "Best-sounding wireless mechanical keyboard for work & gaming: 10000 mAh battery, 17.4mm front height and 8kHz wired & wireless polling.",
+    "url": "https://www.kickstarter.com/projects/keeb/rainy75v2",
+    "category": "Hardware",
+    "creator": "Keeb Inc.",
+    "location": "Middletown, DE",
+    "country": "the United States",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "goal": 10000.0,
+    "pledged": 681987.0,
+    "usdPledged": "681987.0",
+    "goalUsd": 10000.0,
+    "percentFunded": 6819.87,
+    "backers": 4288,
+    "deadline": 1799244023,
+    "launchedAt": 1794924023,
+    "staffPick": true,
+    "sources": [
+     "Hardware 热门",
+     "Technology 热门"
+    ],
+    "kwHits": [
+     "ai",
+     "mechanical keyboard"
+    ],
+    "score": 0.6541,
+    "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [
+     {
+      "id": 11498595,
+      "price": 105.0,
+      "title": "Returning Customer Exclusive",
+      "desc": "An exclusive price for returning customers from our official website or Amazon. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
+      "backers": 400,
+      "limit": 3000,
+      "remaining": 2600,
+      "eta": 1798761600,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498605,
+      "price": 108.0,
+      "title": "12-Hour Launch Special",
+      "desc": "Launch pricing for the first 12 hours of the Rainy 75 V2 campaign. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
+      "backers": 1439,
+      "limit": 2000,
+      "remaining": 561,
+      "eta": 1798761600,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498621,
+      "price": 115.0,
+      "title": "Super Early Bird",
+      "desc": "Get the Rainy 75 V2 at the Super Early Bird price. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
+      "backers": 1689,
+      "limit": 1692,
+      "remaining": 3,
+      "eta": 1798761600,
+      "shipping": "restricted"
+     }
+    ],
+    "rewardsTotal": 16,
+    "tiersDate": "2026-12-03",
+    "tiersCarried": "2026-12-03",
+    "cues": [
+     [
+      0.0,
+      3.0,
+      "历史铭记着那部红色电话。"
+     ],
+     [
+      5.2,
+      6.2,
+      "一行"
+     ],
+     [
+      7.0,
+      9.0,
+      "华盛顿呼叫莫斯科。"
+     ],
+     [
+      11.1,
+      12.5,
+      "第一次说话"
+     ],
+     [
+      13.7,
+      15.3,
+      "按过每个键。"
+     ],
+     [
+      17.18,
+      20.18,
+      "莫斯科的某个地方，有人回复了消息。"
+     ],
+     [
+      21.78,
+      23.38,
+      "它从来都不是一部手机。"
+     ],
+     [
+      24.38,
+      27.79,
+      "那是一块键盘。"
+     ],
+     [
+      27.99,
+      30.39,
+      "每个人都记得第一步。"
+     ],
+     [
+      30.99,
+      32.59,
+      "至"
+     ],
+     [
+      32.79,
+      33.99,
+      "月球轨道。"
+     ],
+     [
+      33.99,
+      36.82,
+      "在发动机点火前五秒，"
+     ],
+     [
+      36.82,
+      38.99,
+      "电脑请求权限。"
+     ],
+     [
+      39.99,
+      41.99,
+      "他一言不发。"
+     ],
+     [
+      42.99,
+      44.99,
+      "答案是一把钥匙。"
+     ]
+    ],
+    "vttLang": "zh",
+    "story": [
+     {
+      "t": "p",
+      "x": "*   [**Meet Rainy 75 V2**](h:Meet-Rainy-75-V2)",
+      "z": "* [**认识 Rainy 75 V2**](h:Meet-Rainy-75-V2)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**What's New**](h:What-s-New)",
+      "z": "* [**最新动态**](h:What-s-New)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Battery, 8K & Low Front**](h:Battery-8K-Low-Front)",
+      "z": "* [**电池、8K 和低前置摄像头**](h:Battery-8K-Low-Front)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Modules**](h:Modules)",
+      "z": "* [**模块**](h:Modules)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Design & Finish**](h:Design-Finish)",
+      "z": "* [**设计与饰面**](h:Design-Finish)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Reviews**](h:Reviews)",
+      "z": "* [**评价**](h:Reviews)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Shows & Meetups**](h:Shows-Meetups)",
+      "z": "* [**演出和见面会**](h:Shows-Meetups)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**In Stores**](h:In-Stores)",
+      "z": "* [**实体店**](h:In-Stores)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Why This Price**](h:Why-This-Price)",
+      "z": "* [**为什么是这个价格**](h:Why-This-Price)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Shipping & Support**](h:Shipping-Support)",
+      "z": "* [**发货与支持**](h:Shipping-Support)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Quality & Warranty**](h:Quality-Warranty)",
+      "z": "* [**质量与质保**](h:Quality-Warranty)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Still $99**](h:Still-99)",
+      "z": "* [**仍为 $99**](h:Still-99)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Risks**](https://www.kickstarter.com/projects/keeb/risks-and-challenges)",
+      "z": "* [**风险**](https://www.kickstarter.com/projects/keeb/risks-and-challenges)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/keeb/use-of-ai)",
+      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/keeb/use-of-ai)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Environmental commitments**](https://www.kickstarter.com/projects/keeb/environmental-commitments)",
+      "z": "* [**环保承诺**](https://www.kickstarter.com/projects/keeb/environmental-commitments)"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/920/409/cddbd730535e9ca90123597e174d4083_original.png?fit=scale-down&origin=ugc&q=100&v=1794894364&width=680&sig=MFSJHhP%2FpyUtPRSBGCTK7aCuPUwXE%2FTIiEKXzcnQu4A%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/829/398/93bcb1cceb6af9a3429b9eaf1c0b0b84_original.png?fit=scale-down&origin=ugc&q=100&v=1794226191&width=680&sig=LpLnyd2C82RqV2y0cVwqwzsqw%2FGPcqw7YwZ0KFW%2BGnE%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/926/261/4fb44fd718cf8d6e6699152c50e7e815_original.png?fit=scale-down&origin=ugc&q=100&v=1794928244&width=680&sig=Kd8xrASD1VdchTOTIZmZy7I8%2FvrciCSn%2BmLthJI8jGU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/920/473/62fa23f78eaa15eac81a0ff00d6994c6_original.png?fit=scale-down&origin=ugc&q=100&v=1794894711&width=680&sig=VVCGN%2BQJhAq%2BE1o8NEMNHkCKWlFztKksxkZkWPDzE%2B8%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/869/977/3af6b80337d91ef22a1f02f12d54fb3b_original.png?fit=scale-down&origin=ugc&q=100&v=1794480472&width=680&sig=un9KQkbpc2NKL%2BAsIgY90wIEYqKe28E4frx%2F2wYPK%2B4%3D"
+     },
+     {
+      "t": "p",
+      "x": "Keyboards make you choose. A big battery means a thick case. Speed means charging every few days. Lights mean a higher price. You pick one and give up the other.",
+      "z": "键盘让您做出选择。大电池意味着厚机身。速度意味着每隔几天就要充电。灯光意味着更高的价格。您只能二选一。"
+     },
+     {
+      "t": "p",
+      "x": "We spent two years refusing to pick. V2 carries 10,000 mAh and still sits 17.4 mm low at the front. It reports 8,000 times a second when you want speed, and runs up to 1,000 hours when you would rather forget the cable. Every key lights up, and the price still starts at $99.",
+      "z": "我们花了两年时间，拒绝做出选择。V2 搭载 10000 mAh 电池，前部厚度仍仅为 17.4 毫米。当您需要速度时，它每秒可报告 8000 次；当您不想使用充电线时，它最长可运行 1000 小时。每个按键都会亮起，起售价仍为 99 美元。"
+     },
+     {
+      "t": "p",
+      "x": "Big battery and low front. Fast and long-lived. Bright and $99. All of it, at once.",
+      "z": "大电池，低前脸。快速且持久。明亮，售价99美元。所有优点，一应俱全。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/926/457/db6b2dd499cfbc5c27fb6667dc993ec9_original.png?fit=scale-down&origin=ugc&q=100&v=1794929399&width=680&sig=RLOw2HeklODH5CbpVI5E6a2a4P4BWwm4EwFSKfVDWUw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/925/642/58aba813f7a2fc7b7c53e3a5484bb8ff_original.png?fit=scale-down&origin=ugc&q=100&v=1794925629&width=680&sig=aJw5%2B5YkSYzArh5YAonPVyzChkbbZRREKFRkt4JAaUI%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/907/789/6c53d24e7a6da4cedee7616e10426ee0_original.gif?fit=scale-down&origin=ugc&q=92&v=1794821113&width=680&sig=4NgICU5Ww3aNnbns0%2BxTpYk7dFw4B2H9aXt1fPiJ4ok%3D"
+     },
+     {
+      "t": "p",
+      "x": "First the sound. Two switch housings: Thock, deep and round; Clack, bright and short. Pick one, or both if you want.",
+      "z": "首先是声音。两种轴体外壳：Thock，声音低沉圆润；Clack，声音清脆短促。选择一种，或者如果您愿意，也可以两种都选。"
+     },
+     {
+      "t": "p",
+      "x": "Then the feel. Three gasket mounts, soft, even and firm, that swap without tools.",
+      "z": "然后是手感。三个垫片支架，柔软、均匀且牢固，无需工具即可更换。"
+     },
+     {
+      "t": "p",
+      "x": "Under all of it, foams, rebuilt: six layers instead of five, so what reaches your ear is the key and nothing else. You will do this for years. Every keystroke should be one you look forward to.",
+      "z": "在所有这些之下，是经过重新设计的泡沫：由五层变为六层，因此传到您耳朵里的只有按键声，别无其他。您将使用它很多年。每一次敲击键盘都应该让您充满期待。"
+     },
+     {
+      "t": "p",
+      "x": "Hear the sound test:",
+      "z": "听到声音"
+     },
+     {
+      "t": "p",
+      "x": "256 keyboards in one case.",
+      "z": "一个包装箱中有256个键盘。"
+     },
+     {
+      "t": "p",
+      "x": "Three gasket mounts, six foam layers, two switches. That is 256 ways to build one keyboard, or 512 if you own both switches. One press opens the case, every switch is hot-swap, and nothing needs solder or a screwdriver. Finding your sound takes minutes, not a weekend.",
+      "z": "三个垫片支架、六层泡棉、两个开关。这意味着有 256 种方式可以组装一个键盘，如果您同时拥有两种轴体，则有 512 种方式。一按即可打开外壳，每个轴体均可热插拔，无需焊接或使用螺丝刀。找到您的专属声音只需几分钟，而不是一个周末。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/923/671/4f1ca43e42125ff5eecb080f9ec2bf12_original.gif?fit=scale-down&origin=ugc&q=92&v=1794915021&width=680&sig=wRKP5F7avuTu8h5VZP0clnl86X%2FKTbMKAoV2zPQKhXw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/830/283/d92461ac2e040f7fb90979de788aba67_original.png?fit=scale-down&origin=ugc&q=100&v=1794230783&width=680&sig=PnZY%2FQgTwJ0sZb8Vh5ctFM4omntKgy%2B8aWdm6YR8eow%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/923/586/7594ffae521bfcb286480411338db21b_original.gif?fit=scale-down&origin=ugc&q=92&v=1794914648&width=680&sig=bww1eOwi9Rvu79iaQAOXpFk9UB%2FBo3gKzVW0f9MmN0E%3D"
+     },
+     {
+      "t": "p",
+      "x": "Three gasket mounts. Swap them by hand.",
+      "z": "三个垫片支架。用手更换。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/925/324/c468d1d1f918f88d36117db79e2882f2_original.gif?fit=scale-down&origin=ugc&q=92&v=1794923854&width=680&sig=QOhOa7Y%2Fpb7e8ItVRbeDy0SQyDozvIJbmbfjJYspxGI%3D"
+     },
+     {
+      "t": "p",
+      "x": "One press and the case is open. No screws, no tools.",
+      "z": "一按即可打开保护壳。无需螺丝，无需工具。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/925/649/e1b8ce62feb4ad554f9d03cc5db7cfd1_original.png?fit=scale-down&origin=ugc&q=100&v=1794925650&width=680&sig=mApNfTuq%2B%2FNZ523x%2FFh5zmNvxb5bCjjsZL890Wi8dcw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/923/589/6d12196d0567033984472c0359e3cc4e_original.gif?fit=scale-down&origin=ugc&q=92&v=1794914665&width=680&sig=XnL6JRdFVavLbcL4Dr75leT%2FwVvjjeV7hg2CZmsn6%2Bg%3D"
+     }
+    ]
+   },
+   {
+    "id": 1773680302,
+    "name": "Beelink ME Pro: Modular AI NAS With Upgradeable Performance",
+    "blurb": "Drawer-Style Core Module | Up to 86 TOPS | Local AI Deployment | Media Workspace | Quiet 24/7 Cooling | Up to 136TB | 50% Less Space",
+    "url": "https://www.kickstarter.com/projects/1086667996/beelink-me-pro-nas",
+    "category": "Hardware",
+    "creator": "Beelink",
+    "location": "St. Petersburg, FL",
+    "country": "the United States",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "goal": 10000.0,
+    "pledged": 1257452.0,
+    "usdPledged": "1257452.0",
+    "goalUsd": 10000.0,
+    "percentFunded": 12574.52,
+    "backers": 1634,
+    "deadline": 1796482808,
+    "launchedAt": 1793890808,
+    "staffPick": true,
+    "sources": [
+     "Hardware 热门"
+    ],
+    "kwHits": [
+     "ai",
+     "nas"
+    ],
+    "score": 0.629,
+    "coverRemote": "https://i.kickstarter.com/assets/056/100/534/593337f1dbb5ef1f961c205875701975_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796393905&width=1024&sig=tDpqGGUdVrsTMoa60LuzHV9sDdu1yrgnFRehShVy5dA%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [],
+    "rewardsTotal": 0,
+    "tiersDate": "",
+    "tiersCarried": "",
+    "cues": [],
+    "vttLang": "",
+    "story": []
+   }
+  ]
+ },
+ {
   "date": "2026-12-04",
   "generatedAt": "2026-12-04T08:38:15+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
@@ -11240,1462 +13005,6 @@
       108.88,
       111.88,
       "X Jimmy Aura 3 Series."
-     ]
-    ],
-    "vttLang": "zh",
-    "story": [
-     {
-      "t": "img",
-      "u": "https://www.kickstarter.com/favicon.ico"
-     },
-     {
-      "t": "p",
-      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-      "z": "本网站使用安全服务来防范恶意机器人。在网站验证您不是机器人时，会显示此页面。"
-     }
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T15:38:49+07:00",
-  "source": "Kickstarter discover/advanced API + 项目详情页",
-  "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
-  "poolSize": 40,
-  "projects": [
-   {
-    "id": 368265392,
-    "name": "Flipper One — Open Linux Multi-tool",
-    "blurb": "Open Linux Multi-tool based on a powerful ARM processor. Network toolkit expandable with modules.",
-    "url": "https://www.kickstarter.com/projects/flipper-devices/flipper-one",
-    "category": "Gadgets",
-    "creator": "Flipper Devices Inc.",
-    "location": "Claymont, DE",
-    "country": "the United States",
-    "currency": "USD",
-    "currencySymbol": "$",
-    "goal": 300000.0,
-    "pledged": 17986974.0,
-    "usdPledged": "17986974.0",
-    "goalUsd": 300000.0,
-    "percentFunded": 5995.658,
-    "backers": 32860,
-    "deadline": 1797523230,
-    "launchedAt": 1794931230,
-    "staffPick": true,
-    "sources": [
-     "Technology 热门"
-    ],
-    "kwHits": [],
-    "score": 0.7525,
-    "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [
-     {
-      "id": 11532338,
-      "price": 359.0,
-      "title": "Flipper One — Pre-order Special",
-      "desc": "Exclusive price for Pre-order coupon holders only\\n35% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 12270,
-      "limit": null,
-      "remaining": null,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498029,
-      "price": 399.0,
-      "title": "Flipper One — Kickstarter Special",
-      "desc": "Limited Kickstarter Special Price\\n25% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 6863,
-      "limit": 15000,
-      "remaining": 8137,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498062,
-      "price": 759.0,
-      "title": "Ultimate Bundle — F1 + 5G + SDR + LoRa",
-      "desc": "Limited Early Bird Price\\n35% Off Estimate Retail Price\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 8004,
-      "limit": null,
-      "remaining": null,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     }
-    ],
-    "rewardsTotal": 16,
-    "tiersDate": "2026-11-28",
-    "tiersCarried": "",
-    "cues": [],
-    "vttLang": "",
-    "story": [
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/902/255/99337c9b488ecc4bcd7d07b716b4056a_original.png?fit=scale-down&origin=ugc&q=92&v=1794775271&width=1360&sig=jHtMUndCvyiUt5gIDaWJoM49ylro3cpr1UD05Q%2BVK0M%3D"
-     },
-     {
-      "t": "p",
-      "x": "Flipper One runs on completely open-source Linux firmware with a mainline kernel. This means full compatibility with the latest kernel versions:",
-      "z": "Flipper One 运行于完全开源的 Linux 固件上，采用主线内核。这意味着与最新内核版本完全兼容："
-     },
-     {
-      "t": "p",
-      "x": "*   Mainline Linux kernel support — full support in upstream Linux kernel.",
-      "z": "* 主线 Linux 内核支持 — 在上游 Linux 内核中提供全面支持。"
-     },
-     {
-      "t": "p",
-      "x": "*   No binary blobs — no proprietary code or binaries in the boot process.",
-      "z": "* 无二进制大对象 — 启动过程中没有专有代码或二进制文件。"
-     },
-     {
-      "t": "p",
-      "x": "*   No vendor-locked BSP — free from outdated vendor board support packages.",
-      "z": "* 无供应商锁定 BSP — 无需使用过时的供应商板级支持包。"
-     },
-     {
-      "t": "p",
-      "x": "Our goal is to create a fully upstream-supported ARM computer that never becomes outdated, along with a well-documented platform giving the community maximum freedom to customize. To pull this off, we've [partnered with the Collabora team](https://www.collabora.com/news-and-blog/news-and-events/collabora-flipper-opening-up-the-rk3576.html), well-known contributors to the Linux kernel.",
-      "z": "我们的目标是打造一款完全由上游支持的 ARM 电脑，它永远不会过时，同时提供一个文档齐全的平台，让社区享有最大的定制自由。为了实现这一目标，我们[与 Collabora 团队](https://www.collabora.com/news-and-blog/news-and-events/collabora-flipper-opening-up-the-rk3576.html)建立了合作关系，该团队是 Linux 内核的知名贡献者。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/911/480/9372a396ea4d5c60f05c052021cb6d50_original.png?fit=scale-down&origin=ugc&q=92&v=1794842482&width=1360&sig=A36jIviJJ2akw1NB2jc8GI62kYgwJ0NB7OEKqVNGKno%3D"
-     },
-     {
-      "t": "p",
-      "x": "*   Layer 0 (Zero) — Offline point-to-point access-control protocols: NFC, low-frequency RFID, Sub-1 GHz radio, Infrared, wired protocols like iButton, UART, SPI, I2C. Based on a low-power microcontroller.",
-      "z": "* 第0层（零层）— 离线点对点访问控制协议：NFC、低频RFID、Sub-1 GHz无线电、红外、有线协议（如iButton、UART、SPI、I2C）。基于低功耗微控制器。"
-     },
-     {
-      "t": "p",
-      "x": "*   Layer 1 (One) — Everything that's IP-connected: Wi-Fi, Ethernet, 5G, and satellite. It's all about networking, data transfer, and high-performance computing. An open Linux toolkit running on powerful hardware, enough computing power to handle SDR and local AI.",
-      "z": "*第1层（一层）——所有通过IP连接的设备：Wi-Fi、以太网、5G和卫星。核心在于联网、数据传输和高性能计算。一个在强大硬件上运行的开放式Linux工具包，具有足够的算力来处理SDR和本地AI。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/987/264/c228665f0793c9caef7f02f1204a9b70_original.png?fit=scale-down&origin=ugc&q=92&v=1795457241&width=1360&sig=lC76q1PEDaS%2Fsx%2FHJBeew6jWBPCrD%2B5mCeMXCLlGAOg%3D"
-     },
-     {
-      "t": "p",
-      "x": "So they're not \"newer\" and \"older\" generations of the same product. Flipper One doesn't replace Flipper Zero — they're different categories of devices. Comparing them directly would be like comparing a hammer to a screwdriver.",
-      "z": "因此，它们并不是同一款产品的“更新”和“更旧”的代次。Flipper One 并不取代 Flipper Zero，它们属于不同类别的设备。直接比较它们就像拿锤子和螺丝刀作比较。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/902/061/980de2280d8e1e8f2296c7710af621fd_original.png?fit=scale-down&origin=ugc&q=92&v=1794773449&width=1360&sig=0iCfR7Fe5ubqCufZd9Fmhm4PKLl9vrxusBusKY5AsNI%3D"
-     },
-     {
-      "t": "p",
-      "x": "*   Low-power MCU (Raspberry Pi RP2350) — manages LCD display, buttons, power and controls system boot stages.",
-      "z": "* 低功耗 MCU（Raspberry Pi RP2350）——管理液晶屏、按钮、电源并控制系统启动阶段。"
-     },
-     {
-      "t": "p",
-      "x": "*   High-performance CPU (Rockchip RK3576) — runs Linux kernel and user apps, and manages high-speed peripheral interfaces: Ethernet, Wi-Fi, PCIe, USB, HDMI, etc.",
-      "z": "* 高性能 CPU（Rockchip RK3576）——运行 Linux 内核和用户应用程序，并管理高速外设接口：以太网、Wi-Fi、PCIe、USB、HDMI 等。"
-     },
-     {
-      "t": "p",
-      "x": "The idea behind the [2-processor architecture](https://docs.flipper.net/one/mcu-firmware/architecture) is to make Flipper One a fully standalone device that remains operational even if the user completely breaks the Linux system. It allows to recover OS without needing an external computer or additional software.",
-      "z": "[双处理器架构](https://docs.flipper.net/one/mcu-firmware/architecture)背后的理念是，让Flipper One成为一款完全独立的设备，即使用户彻底破坏了Linux系统，它也能保持正常运行。它允许在不需要外接电脑或额外软件的情况下恢复操作系统。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/915/674/a30eb9086c681f47ece3e6996576f18b_original.png?fit=scale-down&origin=ugc&q=92&v=1794862501&width=1360&sig=IFfnAv6uAdS8c4c3j0ho8LpToRdqbIRBa2GAJFaeLDo%3D"
-     },
-     {
-      "t": "p",
-      "x": "Connect Flipper One to a laptop with a single USB-C cable to get SSH console access and charge the device at the same time. No extra adapters are needed for Linux console access or power — Flipper One can simultaneously emulate a USB network adapter, a serial (COM port), or disk device.![Image 8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)",
-      "z": "使用一根 USB-C 线缆将 Flipper One 连接到笔记本电脑，即可获得 SSH 控制台访问权限，同时还能为设备充电。访问Linux控制台或供电无需额外的适配器——Flipper One可以同时模拟USB网络适配器、串行（COM端口）或磁盘设备！[图片 8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)"
-     },
-     {
-      "t": "p",
-      "x": "*   Power IN/OUT — the USB-C1 port supports 5–20 V Power Delivery and can charge Flipper One or power your laptop.",
-      "z": "* 电源输入/输出 — USB-C1 端口支持 5–20 V 电源传输，可为 Flipper One 充电或为您的笔记本电脑供电。"
-     },
-     {
-      "t": "p",
-      "x": "*   Device Emulation — the same port also emulates a USB network adapter, serial device, or disk drive. All at speeds of up to 5 Gbps.",
-      "z": "* 设备仿真 — 同一个端口还可以仿真 USB 网络适配器、串行设备或磁盘驱动器。所有速度均高达 5 Gbps。"
-     },
-     {
-      "t": "p",
-      "x": "Connect Flipper One to an external display using a single USB Type-C cable and get a full desktop experience. ![Image 9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=scale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)",
-      "z": "使用一根USB Type-C线缆将Flipper One连接到外接显示器，即可获得完整的桌面体验。！[图片 9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=scale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)"
-     },
-     {
-      "t": "p",
-      "x": "*   USB DisplayPort Alt Mode — video output at 4K@120Hz to an external display over a single USB-C cable.",
-      "z": "* USB DisplayPort Alt 模式 — 通过单根 USB-C 线缆以 4K@120Hz 的分辨率将视频输出到外接显示器。"
-     },
-     {
-      "t": "p",
-      "x": "*   USB Host + Charging — connect peripherals such as a keyboard and mouse through your monitor’s USB hub while charging Flipper One over the same cable.",
-      "z": "* USB主机 + 充电 — 通过显示器的USB集线器连接键盘和鼠标等外围设备，同时通过同一根线缆为Flipper One充电。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/915/690/7612ccda161b085bf24c666608a2241f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794862528&width=1360&sig=tvdavX45lTwQLhI%2F81PTf9XGRb7UzBeozjtZFjTu7jo%3D"
-     },
-     {
-      "t": "p",
-      "x": "We wanted to make alternative firmware development for Flipper One easier. You can debug and perform a full system recovery through the same primary USB-C port (USB-C1). For most development tasks, you won't need a separate debugger.",
-      "z": "我们希望让Flipper One的替代固件开发变得更加容易。您可以通过同一个主USB-C端口（USB-C1）进行调试和执行完整系统恢复。对于大多数开发任务，您不需要单独的调试器。"
-     },
-     {
-      "t": "p",
-      "x": "Using the USB-C1 port, you can access the debug console & BOOTSEL mode for recovering the RP2350 MCU, and MaskROM mode for recovering the RK3576 CPU.",
-      "z": "使用 USB-C1 端口，您可以访问调试控制台和 BOOTSEL 模式以恢复 RP2350 MCU，以及 MaskROM 模式以恢复 RK3576 CPU。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/901/972/341f390c1a8ba3223e116fca20bf2bfc_original.png?fit=scale-down&origin=ugc&q=92&v=1794772827&width=1360&sig=jFoa1SGS2UeM9kAeM7nlXo5OpxMjEP6C%2BUgbDhRdbm4%3D"
-     },
-     {
-      "t": "p",
-      "x": "*   2× Gigabit Ethernet— two independent WAN/LAN ports, each running at 1 Gbps. Can be used for a transparent bridge, MitM sniffing, and more.",
-      "z": "* 2 个千兆以太网端口——两个独立的 WAN/LAN 端口，每个端口的运行速度均为 1 Gbps。可用于透明网桥、中间人攻击 (MitM) 嗅探等。"
-     },
-     {
-      "t": "p",
-      "x": "*   Wi-Fi 6E— based on the MT7921AUN chipset with monitor mode support. Covers 2.4/5/6 GHz bands and can run as both a Wi-Fi Client (STA) and a Hotspot (AP).",
-      "z": "* Wi-Fi 6E— 基于 MT7921AUN 芯片组，支持监视模式。覆盖 2.4/5/6 GHz 频段，既可作为 Wi-Fi 客户端 (STA)，也可作为热点 (AP)。"
-     },
-     {
-      "t": "p",
-      "x": "*   Cellular modem— 5G or LTE modem via the M.2 expansion module, with support for external antennas. Accepts a physical Nano SIM (4FF) and eSIM.",
-      "z": "* 蜂窝调制解调器— 通过 M.2 扩展模块实现的 5G 或 LTE 调制解调器，支持外置天线。支持物理 Nano SIM 卡 (4FF) 和 eSIM 卡。"
-     },
-     {
-      "t": "p",
-      "x": "*   USB Ethernet— up to 5 Gbps emulated over USB-C. Connect your laptop or smartphone via a USB cable to add an extra network interface. Works via USB CDC-NCM, so no drivers are required.",
-      "z": "* USB 以太网——通过 USB-C 模拟，速度高达 5 Gbps。通过 USB 线缆连接笔记本电脑或智能手机，即可添加额外的网络接口。通过 USB CDC-NCM 工作，因此无需驱动程序。"
-     },
-     {
-      "t": "p",
-      "x": "Out of the box, Flipper One can work as a gateway to any network, a multi-hotspot bridge, an inline Ethernet sniffer, a USB Wi-Fi/Ethernet adapter for a PC or phone.",
-      "z": "Flipper One 开箱即用，可作为任何网络的网关、多热点桥接器、串联式以太网嗅探器、用于电脑或手机的 USB Wi-Fi/以太网适配器。"
-     },
-     {
-      "t": "p",
-      "x": "Analyze wired and wireless IP networks: discover active hosts, scan for open ports and services, detect network attacks and report anomalies. Flipper One comes with built-in apps for network analysis, mapping network topology, and detecting host misconfigurations.![Image 13](https://i.kickstarter.com/assets/055/901/978/c2894be981d98c00ee8d0a063b05ceb1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794772894&width=1360&sig=b8%2BQACZj70PNfVrKKT0uzYmMNTfFCY8OEM1kvDS5CGM%3D)It can also identify vulnerable and outdated services, act as a honeypot to detect network scanning activity, and save the results as exportable reports.",
-      "z": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/901/981/e9933d565eed1456387079c4b7480e32_original.png?fit=scale-down&origin=ugc&q=92&v=1794772918&width=1360&sig=sAAsgFnt5lqfzHEe6qLvDjFHhbrpG5eiyhhZ2uuaaW4%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/901/988/3a5dc5623f3902d1cf39a5838f1b954e_original.png?fit=scale-down&origin=ugc&q=92&v=1794772976&width=1360&sig=4f3ZFB3tpYpntQQ5inDk0YhsGBkQ9MLhbnwPQrINdDY%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/913/464/bd70b762861f1c416784cdc94cbafddc_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794852348&width=680&sig=9sAlCmmbz8GzI6X2uGN7SY12E32HLABNYD0NXKDDnN0%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/902/006/b504bda05a8841369f36fcbe2bf2cf3d_original.png?fit=scale-down&origin=ugc&q=92&v=1794773088&width=1360&sig=fp1LTMS%2Bw27uowCS%2FPLBWE4%2FRpzcvWxORcICa1Ml7hw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/911/964/c57d4460e6c683fac98935ae05197102_original.png?fit=scale-down&origin=ugc&q=92&v=1794845396&width=1360&sig=oQWsYSMJbbwLDs1l2VIfkPt2I4By9W5cuuCIA1RbY1Y%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/911/967/a64e6607fb5375c880cc623b4f9778e9_original.png?fit=scale-down&origin=ugc&q=92&v=1794845421&width=1360&sig=%2BXUCsqPSffEqa%2F8b7U5c9d6dx3s%2FakQVQ%2FhP%2BSR8afQ%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/902/072/cb069f204af3ad0b863eca2e387a6a49_original.png?fit=scale-down&origin=ugc&q=92&v=1794773580&width=1360&sig=2e2e9GxKM5tie8kda0U2OU0TP9x0r0YFPXLOIWQ9Ni0%3D"
-     }
-    ]
-   },
-   {
-    "id": 1114943611,
-    "name": "Interface Ring: Your Agents, Memory, Health and Sleep.",
-    "blurb": "Your AI agents on your finger. 24/7 Health & Sleep Tracking | Voice AI Agents | Record Ideas & Meetings | 7-Day Battery | IP68",
-    "url": "https://www.kickstarter.com/projects/rollingsquare/interface-ai-smart-ring-for-voice-notes-agents-and-health",
-    "category": "Wearables",
-    "creator": "Rolling Square | Natura Inc",
-    "location": "San Francisco, CA",
-    "country": "the United States",
-    "currency": "USD",
-    "currencySymbol": "$",
-    "goal": 20000.0,
-    "pledged": 656519.0,
-    "usdPledged": "656519.0",
-    "goalUsd": 20000.0,
-    "percentFunded": 3282.595,
-    "backers": 3816,
-    "deadline": 1797786338,
-    "launchedAt": 1794330338,
-    "staffPick": true,
-    "sources": [
-     "Hardware 热门",
-     "Technology 热门"
-    ],
-    "kwHits": [
-     "ai",
-     "voice"
-    ],
-    "score": 0.6637,
-    "coverRemote": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794479140&width=1024&sig=UyS8SPLXyzmBY%2F9PRysXGpHgxxhcWCnbmpytFMtf8j0%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [
-     {
-      "id": 11519924,
-      "price": 99.0,
-      "title": "Founding Member: Ring + 3 months",
-      "desc": "Save 69% | Founding Member · Waitlist only, first 24 hours → One Interface ring in your size, with its charging case and 3 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
-      "backers": 1295,
-      "limit": 1350,
-      "remaining": 55,
-      "eta": 1798761600,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11519925,
-      "price": 159.0,
-      "title": "Early Bird: Ring + 3 months",
-      "desc": "Save 51% | Early Bird → One Interface ring in your size, with its charging case and 3 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
-      "backers": 1772,
-      "limit": 1800,
-      "remaining": 28,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11519929,
-      "price": 249.0,
-      "title": "Early Bird: Ring + HumanPods + 6 months",
-      "desc": "Save 54% | Early Bird → One Interface ring with its charging case, HumanPods, and 6 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
-      "backers": 314,
-      "limit": 330,
-      "remaining": 16,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     }
-    ],
-    "rewardsTotal": 13,
-    "tiersDate": "2026-11-28",
-    "tiersCarried": "",
-    "cues": [
-     [
-      0.0,
-      2.68,
-      "Natura 的使命是让您摆脱"
-     ],
-     [
-      2.68,
-      3.2,
-      "屏幕"
-     ],
-     [
-      3.2,
-      6.1,
-      "我们希望为您节省时间。"
-     ],
-     [
-      6.1,
-      7.0,
-      "服用该药物。"
-     ],
-     [
-      7.0,
-      9.52,
-      "过去两年里，我们一直在努力"
-     ],
-     [
-      9.52,
-      12.04,
-      "一种全新的互动方式"
-     ],
-     [
-      12.04,
-      13.0,
-      "您的技术。"
-     ],
-     [
-      13.0,
-      15.73,
-      "今天，我非常自豪地与大家分享"
-     ],
-     [
-      15.73,
-      16.0,
-      "你"
-     ],
-     [
-      16.0,
-      20.54,
-      "这是Interface。它是一个圆环。你按下"
-     ],
-     [
-      20.54,
-      22.31,
-      "它和你说话。"
-     ],
-     [
-      22.31,
-      25.02,
-      "它有三个功能。它会记住"
-     ],
-     [
-      25.02,
-      28.02,
-      "它适合你，它会为你着想，"
-     ],
-     [
-      28.02,
-      28.31,
-      "你"
-     ],
-     [
-      28.31,
-      30.55,
-      "捕捉稍纵即逝的思绪、想法和"
-     ],
-     [
-      30.55,
-      32.31,
-      "您总是会忘记的提醒。"
-     ],
-     [
-      32.31,
-      35.31,
-      "提醒我午饭后给Lily打电话。"
-     ],
-     [
-      35.31,
-      37.57,
-      "按两下，即可转录"
-     ],
-     [
-      37.57,
-      39.31,
-      "时长不超过两小时的会议。"
-     ],
-     [
-      39.31,
-      41.31,
-      "我们在上次会议上决定了什么？"
-     ],
-     [
-      41.31,
-      43.31,
-      "记住，这仅仅是个开始。"
-     ],
-     [
-      43.31,
-      45.44,
-      "它适合您。按住按钮，然后"
-     ],
-     [
-      45.44,
-      47.51,
-      "说话，您的言语就会出现在任何地方"
-     ],
-     [
-      47.51,
-      48.31,
-      "你在潜水。"
-     ],
-     [
-      48.31,
-      51.31,
-      "进行最后检查，然后部署。"
-     ],
-     [
-      51.31,
-      52.31,
-      "请告诉我您的想法。"
-     ],
-     [
-      52.31,
-      54.6,
-      "但它还能做得更多。界面控件"
-     ],
-     [
-      54.6,
-      57.07,
-      "能够真正使用您的应用程序的代理"
-     ],
-     [
-      57.07,
-      57.31,
-      "你"
-     ],
-     [
-      57.31,
-      60.31,
-      "比如云、ChatGPT、静音、直觉以及"
-     ],
-     [
-      60.31,
-      61.31,
-      "在自然中用餐。"
-     ],
-     [
-      61.31,
-      63.31,
-      "所以，您只需说出您的需求。"
-     ],
-     [
-      63.31,
-      65.31,
-      "从那家泰国餐厅点我们常点的菜。"
-     ],
-     [
-      65.31,
-      68.31,
-      "预订晚上7点的普拉提课。"
-     ],
-     [
-      68.31,
-      69.31,
-      "关灯"
-     ],
-     [
-      69.31,
-      72.82,
-      "您的手机、您的电脑、您的家，它"
-     ],
-     [
-      72.82,
-      74.31,
-      "完成事情"
-     ],
-     [
-      74.31,
-      76.31,
-      "同时保持当下。"
-     ],
-     [
-      76.31,
-      79.27,
-      "Interface还关注"
-     ],
-     [
-      79.27,
-      80.31,
-      "最重要。"
-     ],
-     [
-      80.31,
-      81.31,
-      "你的健康？"
-     ],
-     [
-      81.31,
-      84.69,
-      "Interface可以跟踪您的心率、睡眠情况，"
-     ],
-     [
-      84.69,
-      87.91,
-      "您的压力，甚至是您的生理年龄。"
-     ],
-     [
-      87.91,
-      89.91,
-      "刚才在一家小餐馆吃了牛油果吐司。"
-     ],
-     [
-      89.91,
-      90.91,
-      "卷发"
-     ],
-     [
-      90.91,
-      92.91,
-      "10次，30磅。"
-     ],
-     [
-      92.91,
-      94.91,
-      "今天摄入的热量少了400卡。"
-     ],
-     [
-      94.91,
-      96.91,
-      "您将在6月前实现目标。"
-     ],
-     [
-      96.91,
-      99.91,
-      "恢复率为30%。今天放松一下。"
-     ],
-     [
-      99.91,
-      101.97,
-      "把这些信息综合起来，你就会看到"
-     ],
-     [
-      101.97,
-      102.91,
-      "真的有效。"
-     ],
-     [
-      102.91,
-      104.93,
-      "在其他卡车司机观看时，界面"
-     ],
-     [
-      104.93,
-      105.91,
-      "会照顾您。"
-     ],
-     [
-      105.91,
-      108.48,
-      "所有这些都采用坚固的不锈钢材质"
-     ],
-     [
-      108.48,
-      108.91,
-      "钢"
-     ],
-     [
-      108.91,
-      111.48,
-      "感觉像珠宝，但其实是……"
-     ],
-     [
-      111.48,
-      111.91,
-      "“器”"
-     ],
-     [
-      111.91,
-      113.91,
-      "一款捕捉每个字词的麦克风。"
-     ],
-     [
-      113.91,
-      116.36,
-      "来自 Apple 信赖的制造商的传感器"
-     ],
-     [
-      116.36,
-      116.91,
-      "还有Woop。"
-     ],
-     [
-      116.91,
-      118.91,
-      "完成后，一个小电机会振动。"
-     ],
-     [
-      118.91,
-      121.64,
-      "它防水，而且可持续长达一周。"
-     ],
-     [
-      121.64,
-      122.91,
-      "一次充电。"
-     ],
-     [
-      122.91,
-      124.91,
-      "界面以隐私为核心。"
-     ],
-     [
-      124.91,
-      126.91,
-      "只有当您按下它时，它才会聆听。"
-     ],
-     [
-      126.91,
-      128.91,
-      "它只会保留您要求保留的内容。"
-     ],
-     [
-      128.91,
-      130.93,
-      "提醒我预订丹的生日晚餐"
-     ],
-     [
-      130.93,
-      131.91,
-      "今天周六。"
-     ],
-     [
-      131.91,
-      134.02,
-      "你甚至听不到"
-     ],
-     [
-      134.02,
-      135.91,
-      "您旁边的人都能听到。"
-     ],
-     [
-      135.91,
-      137.91,
-      "这是Interface。"
-     ],
-     [
-      137.91,
-      140.46,
-      "您的想法、您的会议、您的代理人和"
-     ],
-     [
-      140.46,
-      141.91,
-      "您的健康尽在一枚戒指中。"
-     ],
-     [
-      141.91,
-      143.91,
-      "现已开放预订。"
-     ],
-     [
-      143.91,
-      146.24,
-      "而且价格永远不会像现在这样低。"
-     ],
-     [
-      146.24,
-      146.91,
-      "今天也是如此。"
-     ],
-     [
-      146.91,
-      148.91,
-      "我们迫不及待地想让您体验一下。"
-     ]
-    ],
-    "vttLang": "zh",
-    "story": [
-     {
-      "t": "img",
-      "u": "https://www.kickstarter.com/favicon.ico"
-     },
-     {
-      "t": "p",
-      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-      "z": "本网站使用安全服务来防范恶意机器人。在网站验证您不是机器人时，会显示此页面。"
-     }
-    ]
-   },
-   {
-    "id": 2110062810,
-    "name": "Rainy 75 V2: Redefining the $100 Mechanical Keyboard. Again.",
-    "blurb": "Best-sounding wireless mechanical keyboard for work & gaming: 10000 mAh battery, 17.4mm front height and 8kHz wired & wireless polling.",
-    "url": "https://www.kickstarter.com/projects/keeb/rainy75v2",
-    "category": "Hardware",
-    "creator": "Keeb Inc.",
-    "location": "Middletown, DE",
-    "country": "the United States",
-    "currency": "USD",
-    "currencySymbol": "$",
-    "goal": 10000.0,
-    "pledged": 533364.0,
-    "usdPledged": "533364.0",
-    "goalUsd": 10000.0,
-    "percentFunded": 5333.639999999999,
-    "backers": 3365,
-    "deadline": 1799244023,
-    "launchedAt": 1794924023,
-    "staffPick": true,
-    "sources": [
-     "Hardware 热门",
-     "Technology 热门"
-    ],
-    "kwHits": [
-     "ai",
-     "mechanical keyboard"
-    ],
-    "score": 0.645,
-    "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [
-     {
-      "id": 11498595,
-      "price": 105.0,
-      "title": "Returning Customer Exclusive",
-      "desc": "An exclusive price for returning customers from our official website or Amazon. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 374,
-      "limit": 3000,
-      "remaining": 2626,
-      "eta": 1798761600,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498605,
-      "price": 108.0,
-      "title": "12-Hour Launch Special",
-      "desc": "Launch pricing for the first 12 hours of the Rainy 75 V2 campaign. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 1450,
-      "limit": 2000,
-      "remaining": 550,
-      "eta": 1798761600,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498621,
-      "price": 115.0,
-      "title": "Super Early Bird",
-      "desc": "Get the Rainy 75 V2 at the Super Early Bird price. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 973,
-      "limit": 1020,
-      "remaining": 47,
-      "eta": 1798761600,
-      "shipping": "restricted"
-     }
-    ],
-    "rewardsTotal": 16,
-    "tiersDate": "2026-11-28",
-    "tiersCarried": "",
-    "cues": [
-     [
-      0.0,
-      3.0,
-      "历史铭记着一部红色电话。"
-     ],
-     [
-      5.2,
-      6.2,
-      "一行"
-     ],
-     [
-      7.0,
-      9.0,
-      "华盛顿呼叫莫斯科。"
-     ],
-     [
-      11.1,
-      12.5,
-      "第一次说话"
-     ],
-     [
-      13.7,
-      15.3,
-      "按过每个键。"
-     ],
-     [
-      17.18,
-      20.18,
-      "莫斯科的某个地方，有人回复了消息。"
-     ],
-     [
-      21.78,
-      23.38,
-      "它从来都不是一部手机。"
-     ],
-     [
-      24.38,
-      27.79,
-      "那是一块键盘。"
-     ],
-     [
-      27.99,
-      30.39,
-      "每个人都记得第一步。"
-     ],
-     [
-      30.99,
-      32.59,
-      "至"
-     ],
-     [
-      32.79,
-      33.99,
-      "月球轨道。"
-     ],
-     [
-      33.99,
-      36.82,
-      "在发动机点火前五秒，"
-     ],
-     [
-      36.82,
-      38.99,
-      "电脑请求权限。"
-     ],
-     [
-      39.99,
-      41.99,
-      "他一言不发。"
-     ],
-     [
-      42.99,
-      44.99,
-      "答案是一把钥匙。"
-     ]
-    ],
-    "vttLang": "zh",
-    "story": [
-     {
-      "t": "img",
-      "u": "https://www.kickstarter.com/favicon.ico"
-     },
-     {
-      "t": "p",
-      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-      "z": "本网站使用安全服务来防范恶意机器人。在网站验证您不是机器人时，会显示此页面。"
-     }
-    ]
-   },
-   {
-    "id": 1668593440,
-    "name": "Flic Cue: The AI Voice Button that keeps your phone away",
-    "blurb": "Push-to-talk, reinvented for AI. What you say lands in your list, calendar, inbox or AI agent. Wear it or mount it. No need to charge.",
-    "url": "https://www.kickstarter.com/projects/shortcutlabs/flic-cue",
-    "category": "Wearables",
-    "creator": "Shortcut Labs",
-    "location": "Stockholm, Sweden",
-    "country": "the United States",
-    "currency": "USD",
-    "currencySymbol": "$",
-    "goal": 10000.0,
-    "pledged": 232271.0,
-    "usdPledged": "232271.0",
-    "goalUsd": 10000.0,
-    "percentFunded": 2322.71,
-    "backers": 1847,
-    "deadline": 1796479162,
-    "launchedAt": 1793887162,
-    "staffPick": true,
-    "sources": [
-     "AI 关键词"
-    ],
-    "kwHits": [
-     "ai",
-     "voice"
-    ],
-    "score": 0.5893,
-    "coverRemote": "https://i.kickstarter.com/assets/055/883/871/80adb09f803a9521768699b466255e16_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794580560&width=1024&sig=JZgKyxrjuW%2FofgwXVzj%2BQ2uzibvU6V4Um0d9iDlxSPc%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [
-     {
-      "id": 11497576,
-      "price": 69.0,
-      "title": "Single Cue",
-      "desc": "One Flic Cue. Choose your colors after the campaign.",
-      "backers": 562,
-      "limit": null,
-      "remaining": null,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11497627,
-      "price": 109.0,
-      "title": "Double Cue Early Bird",
-      "desc": "Two Flic Cue. Early Bird price. $129 after the Early Bird. Choose your colors after the campaign.",
-      "backers": 245,
-      "limit": 245,
-      "remaining": 0,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11497633,
-      "price": 149.0,
-      "title": "Triple Cue Early Bird",
-      "desc": "Three Flic Cue. Early Bird price. Choose your colors after the campaign.",
-      "backers": 386,
-      "limit": 390,
-      "remaining": 4,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     }
-    ],
-    "rewardsTotal": 27,
-    "tiersDate": "2026-11-28",
-    "tiersCarried": "",
-    "cues": [
-     [
-      15.57,
-      18.01,
-      "让我们一起打造一些东西。"
-     ],
-     [
-      18.01,
-      22.9,
-      "让我能够与客服代表沟通的工具"
-     ],
-     [
-      22.9,
-      25.9,
-      "无需坐在电脑前"
-     ],
-     [
-      25.9,
-      33.62,
-      "无需使用我的手机。"
-     ],
-     [
-      33.62,
-      36.53,
-      "它更具无线性，因此我们应该有"
-     ],
-     [
-      36.53,
-      39.09,
-      "搭配不同的配饰"
-     ],
-     [
-      39.09,
-      42.62,
-      "戴在手腕上、挂在脖子上、戴在"
-     ],
-     [
-      42.62,
-      43.09,
-      "两侧"
-     ],
-     [
-      43.09,
-      47.4,
-      "这样我们就能在您需要时随时为您提供帮助"
-     ],
-     [
-      47.4,
-      51.42,
-      "用于更简单的提醒，例如添加"
-     ],
-     [
-      51.42,
-      54.96,
-      "将某样东西添加到我的购物清单。"
-     ],
-     [
-      55.96,
-      58.54,
-      "但同时，也要处理他人的任务"
-     ],
-     [
-      58.54,
-      59.96,
-      "更强大的代理。"
-     ],
-     [
-      59.96,
-      62.1,
-      "而且显然应该适用于任何情况。"
-     ],
-     [
-      62.1,
-      62.96,
-      "它用什么。"
-     ],
-     [
-      62.96,
-      63.96,
-      "像我一样。"
-     ],
-     [
-      63.96,
-      68.13,
-      "至少在你不想的时候应该这样。"
-     ],
-     [
-      68.13,
-      68.74,
-      "它。"
-     ],
-     [
-      68.74,
-      71.29,
-      "麦克风仅在您握住"
-     ],
-     [
-      71.29,
-      71.74,
-      "按钮."
-     ],
-     [
-      71.74,
-      80.01,
-      "您不应该一直给它充电。"
-     ],
-     [
-      80.01,
-      81.07,
-      "时间。"
-     ],
-     [
-      81.07,
-      83.07,
-      "我在想，亲爱的，更好的生活。"
-     ],
-     [
-      83.07,
-      94.61,
-      "是的，你没听错。"
-     ],
-     [
-      94.61,
-      96.94,
-      "应该有一个我可以查看所有内容的应用程序。"
-     ],
-     [
-      96.94,
-      98.61,
-      "我的任务、笔记和提醒。"
-     ],
-     [
-      99.61,
-      102.18,
-      "我的意思是，一款真正好用、实用的产品。"
-     ],
-     [
-      102.18,
-      102.61,
-      "它自己的"
-     ],
-     [
-      102.61,
-      105.34,
-      "但也让连接到其他设备变得更加容易"
-     ],
-     [
-      105.34,
-      106.61,
-      "代理商和服务"
-     ],
-     [
-      106.61,
-      108.61,
-      "或者你能够想到的几乎所有东西。"
-     ],
-     [
-      108.61,
-      113.72,
-      "甚至让您能够自行构建应用程序"
-     ],
-     [
-      113.72,
-      114.62,
-      "来支付。"
-     ],
-     [
-      114.62,
-      117.62,
-      "我们应该怎样称呼你？"
-     ],
-     [
-      117.62,
-      121.79,
-      "弹你一下。"
-     ],
-     [
-      121.79,
-      123.79,
-      "弹你一下。"
-     ],
-     [
-      123.79,
-      124.79,
-      "是的"
-     ],
-     [
-      124.79,
-      126.79,
-      "是的，我喜欢你的插件"
-     ],
-     [
-      126.79,
-      127.79,
-      "好的。"
-     ],
-     [
-      127.79,
-      129.79,
-      "让我们实施这个计划。"
-     ]
-    ],
-    "vttLang": "zh",
-    "story": [
-     {
-      "t": "img",
-      "u": "https://www.kickstarter.com/favicon.ico"
-     },
-     {
-      "t": "p",
-      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-      "z": "本网站使用安全服务来防范恶意机器人。在网站验证您不是机器人时，会显示此页面。"
-     }
-    ]
-   },
-   {
-    "id": 123755884,
-    "name": "MAX ESPRESSO: Champion-Guided 3-in-1 Portable Coffee Machine",
-    "blurb": "Champion-Guided |51mm Commercial Basket |Capsules & Fresh Grounds | 24-Bar Pump | Stable 92°C | Self-Heating | Full Accessory Kit",
-    "url": "https://www.kickstarter.com/projects/flextail/max-espresso-champion-guided-3-in-1-portable-coffee-machine",
-    "category": "Product Design",
-    "creator": "tommylee",
-    "location": "Irvine, CA",
-    "country": "the United States",
-    "currency": "USD",
-    "currencySymbol": "$",
-    "goal": 10000.0,
-    "pledged": 112965.0,
-    "usdPledged": "112965.0",
-    "goalUsd": 10000.0,
-    "percentFunded": 1129.65,
-    "backers": 767,
-    "deadline": 1798030076,
-    "launchedAt": 1795438076,
-    "staffPick": true,
-    "sources": [
-     "Hardware 热门"
-    ],
-    "kwHits": [],
-    "score": 0.5885,
-    "coverRemote": "https://i.kickstarter.com/assets/056/006/320/608e939c1664bfba3ac752492914e346_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795583186&width=1024&sig=xYOZLxj6xXKMoh4W4RybmwgLy7zSNyWizr0pg%2FGav2I%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [
-     {
-      "id": 11548711,
-      "price": 98.0,
-      "title": "VIP Exclusive/Max Espresso",
-      "desc": "Max Espresso ×1",
-      "backers": 145,
-      "limit": null,
-      "remaining": null,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11548744,
-      "price": 109.0,
-      "title": "3-Day Launch Special—  MAX ESPRESSO",
-      "desc": "MAX ESPRESSO ×1.",
-      "backers": 380,
-      "limit": null,
-      "remaining": null,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11548746,
-      "price": 219.0,
-      "title": "3-Day Launch Special— Coffee Master Set",
-      "desc": "MAX ESPRESSO ×1 + MAX GRINDER ×1",
-      "backers": 129,
-      "limit": null,
-      "remaining": null,
-      "eta": 1801440000,
-      "shipping": "unrestricted"
-     }
-    ],
-    "rewardsTotal": 20,
-    "tiersDate": "2026-11-28",
-    "tiersCarried": "",
-    "cues": [
-     [
-      0.0,
-      4.72,
-      "调制一杯咖啡师水准的意式浓缩咖啡绝非易事。"
-     ],
-     [
-      4.72,
-      9.89,
-      "这需要一整柜的装备和多年的时间"
-     ],
-     [
-      9.89,
-      11.44,
-      "实践。"
-     ],
-     [
-      11.44,
-      15.28,
-      "现在，请认识一下Maxispresso。"
-     ],
-     [
-      15.28,
-      18.16,
-      "一台机器支持51毫米"
-     ],
-     [
-      18.16,
-      21.36,
-      "专业篮、NS胶囊和DG"
-     ],
-     [
-      21.36,
-      22.08,
-      "胶囊。"
-     ],
-     [
-      22.08,
-      24.31,
-      "其紧凑的650毫升机身将自清洁功能与"
-     ],
-     [
-      24.31,
-      26.48,
-      "加热、高压萃取和"
-     ],
-     [
-      26.48,
-      27.56,
-      "独立电池"
-     ],
-     [
-      27.56,
-      29.72,
-      "击倒和突破能力。"
-     ],
-     [
-      29.72,
-      31.16,
-      "还有现磨咖啡？"
-     ],
-     [
-      31.16,
-      37.18,
-      "与研磨机配套使用，实现完全的移动性"
-     ],
-     [
-      37.18,
-      39.04,
-      "咖啡器具。"
-     ],
-     [
-      39.04,
-      42.0,
-      "按下开始。"
-     ],
-     [
-      42.0,
-      45.15,
-      "使用 24 巴的泵，92 摄氏度"
-     ],
-     [
-      45.15,
-      47.97,
-      "水，以及一个51毫米的滤碗，"
-     ],
-     [
-      47.97,
-      48.88,
-      "Maxispresso"
-     ],
-     [
-      48.88,
-      51.48,
-      "均匀浸润咖啡粉床。"
-     ],
-     [
-      51.48,
-      53.97,
-      "一次提取，即可取出双份"
-     ],
-     [
-      53.97,
-      56.52,
-      "浓缩咖啡，带有厚厚一层咖啡油脂和"
-     ],
-     [
-      56.52,
-      57.08,
-      "全身"
-     ],
-     [
-      57.08,
-      59.08,
-      "给调味"
-     ],
-     [
-      59.08,
-      61.32,
-      "这值得冠军的认可。"
-     ],
-     [
-      61.32,
-      65.42,
-      "您需要一杯更快、更浓郁的咖啡，"
-     ],
-     [
-      65.42,
-      67.22,
-      "并按自己的方式冲泡。"
-     ],
-     [
-      67.22,
-      71.57,
-      "模块化设计，采用颜色编码，完整组件"
-     ],
-     [
-      71.57,
-      75.29,
-      "易于找到，也易于收纳。"
-     ],
-     [
-      75.29,
-      78.21,
-      "就在您离开时所在的位置，随时为您准备就绪"
-     ],
-     [
-      78.21,
-      78.81,
-      "我要"
-     ],
-     [
-      78.81,
-      82.11,
-      "在酒店、在路上或在休息站"
-     ],
-     [
-      82.11,
-      85.34,
-      "在山间，重现冠军的"
-     ],
-     [
-      85.34,
-      85.97,
-      "浓咖啡"
-     ],
-     [
-      85.97,
-      87.97,
-      "無論你在哪裡。"
-     ],
-     [
-      87.97,
-      90.78,
-      "更多值得探索的地方，从"
-     ],
-     [
-      90.78,
-      94.49,
-      "到白雪皑皑的丰富雪道。"
-     ],
-     [
-      94.49,
-      98.24,
-      "无论您接下来要去哪里，Maxispresso都会陪您左右"
-     ],
-     [
-      98.24,
-      99.13,
-      "从我开始"
-     ],
-     [
-      99.13,
-      102.51,
-      "Maxispresso，极致享受，引领潮流"
-     ],
-     [
-      102.51,
-      103.61,
-      "每个场景。"
      ]
     ],
     "vttLang": "zh",
