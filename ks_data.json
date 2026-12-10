@@ -1,11 +1,561 @@
 [
  {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T19:30:49+07:00",
+  "generatedAt": "2026-12-10T21:57:56+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
   "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
-  "poolSize": 41,
+  "poolSize": 40,
   "projects": [
+   {
+    "id": 1381563550,
+    "name": "SnowPod: Real Metal 3D Printing on Your Desktop",
+    "blurb": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
+    "url": "https://www.kickstarter.com/projects/snowx/snowpod-real-metal-3d-printing-on-your-desktop",
+    "category": "3D Printing",
+    "creator": "SnowX",
+    "location": "Hong Kong, Hong Kong",
+    "country": "Hong Kong",
+    "currency": "HKD",
+    "currencySymbol": "$",
+    "goal": 784491.0,
+    "pledged": 68942544.0,
+    "usdPledged": "8799764.2678704",
+    "goalUsd": 100131.73,
+    "percentFunded": 8788.188009805084,
+    "backers": 1411,
+    "deadline": 1800630009,
+    "launchedAt": 1796742009,
+    "staffPick": true,
+    "sources": [
+     "Technology 热门"
+    ],
+    "kwHits": [
+     "3d print"
+    ],
+    "score": 0.7183,
+    "coverRemote": "https://i.kickstarter.com/assets/056/134/152/69209b9df9749e257cd834d055ad0f9f_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796742665&width=1024&sig=b6InJTvCgXiS0MN8fJ7T%2B5IbwS%2BaAzVddPHFND4KYf8%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [
+     {
+      "id": 11573241,
+      "price": 41511.0,
+      "title": "Launch Special | SnowPod Standard Kit",
+      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n\\n📦 Includes: 1 × SnowPod + 1 × Accessories Kit\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n✅ Enclosed Powder Handling & Powder Recovery\\n✅ Easy-Removal Supports\\n✅ SnowPath Slicing Software Included\\n\\nℹ️ ",
+      "backers": 48,
+      "limit": 500,
+      "remaining": 452,
+      "eta": 1814400000,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11573244,
+      "price": 46211.0,
+      "title": "Launch Special | SnowPod+NitroPod Kit",
+      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n📦 Includes: 1 × SnowPod + 1 × NitroPod + 1 × Accessories Kit\\n\\nPair SnowPod with its matching nitrogen generator for a streamlined desktop metal printing setup.\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n",
+      "backers": 1255,
+      "limit": 2000,
+      "remaining": 745,
+      "eta": 1814400000,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11573277,
+      "price": 92422.0,
+      "title": "Launch Special | SnowPod+NitroPod Kit x2",
+      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n📦 Includes: 2 × SnowPod + 2 × NitroPod + 2 × Accessories Kit\\n\\nPair SnowPod with its matching nitrogen generator for a streamlined desktop metal printing setup.\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n",
+      "backers": 21,
+      "limit": 200,
+      "remaining": 179,
+      "eta": 1814400000,
+      "shipping": "unrestricted"
+     }
+    ],
+    "rewardsTotal": 12,
+    "tiersDate": "2026-12-10",
+    "tiersCarried": "",
+    "cues": [
+     [
+      2.19,
+      5.55,
+      "每个伟大的想法都始于一个"
+     ],
+     [
+      5.55,
+      6.19,
+      "素描。"
+     ],
+     [
+      6.19,
+      11.46,
+      "看看我说了什么！"
+     ],
+     [
+      11.46,
+      13.77,
+      "但并非所有这些都变成了现实"
+     ],
+     [
+      13.77,
+      14.46,
+      "那一刻。"
+     ],
+     [
+      14.46,
+      16.46,
+      "爸爸，我们能成功吗？"
+     ],
+     [
+      16.46,
+      20.46,
+      "嗯，有些零件是不可能制造的。"
+     ],
+     [
+      20.46,
+      22.46,
+      "但现在呢？"
+     ],
+     [
+      22.46,
+      23.46,
+      "我想我们可以。"
+     ],
+     [
+      23.46,
+      25.46,
+      "斯诺帕。"
+     ],
+     [
+      25.46,
+      28.98,
+      "将金属3D打印带给每个人"
+     ],
+     [
+      28.98,
+      29.46,
+      "生活。"
+     ],
+     [
+      29.46,
+      32.82,
+      "将您最大胆的想法变成真正的金属"
+     ],
+     [
+      32.82,
+      34.46,
+      "只需轻轻一按即可零件。"
+     ],
+     [
+      34.46,
+      58.96,
+      "精确捕捉每一个精细纹理"
+     ],
+     [
+      58.96,
+      69.03,
+      "从开始到结束的封闭式粉末管理"
+     ],
+     [
+      69.03,
+      70.54,
+      "完成"
+     ],
+     [
+      70.54,
+      79.22,
+      "无忧创造。"
+     ],
+     [
+      79.22,
+      82.22,
+      "每一次打印都是实时监控。"
+     ],
+     [
+      82.22,
+      91.11,
+      "从主动通知到安全转移，无忧无虑"
+     ],
+     [
+      91.11,
+      95.13,
+      "每一步免费。"
+     ],
+     [
+      95.13,
+      98.89,
+      "支撑结构不再是"
+     ],
+     [
+      98.89,
+      99.89,
+      "头痛。"
+     ],
+     [
+      99.89,
+      102.79,
+      "每个细节都以微米级清晰捕捉"
+     ],
+     [
+      102.79,
+      103.89,
+      "水平精度。"
+     ],
+     [
+      103.89,
+      112.06,
+      "你想象的每一个大胆的想法都不再是"
+     ],
+     [
+      112.06,
+      118.4,
+      "局限于纸上或你的头脑。"
+     ],
+     [
+      118.4,
+      132.43,
+      "创造没有极限。"
+     ],
+     [
+      132.43,
+      137.41,
+      "想法汇聚在一起。"
+     ],
+     [
+      137.41,
+      140.41,
+      "创作者交流、分享和成长的地方。"
+     ],
+     [
+      140.41,
+      145.41,
+      "每一个实现的梦想都在这里找到了自己的位置。"
+     ],
+     [
+      145.41,
+      148.41,
+      "有些人将激情转化为创作。"
+     ],
+     [
+      148.41,
+      151.41,
+      "其他人则将创作变成了职业。"
+     ],
+     [
+      151.41,
+      153.96,
+      "当你的创作开始被人看到并"
+     ],
+     [
+      153.96,
+      154.41,
+      "重视,"
+     ],
+     [
+      154.41,
+      156.41,
+      "效率成为真正的问题。"
+     ],
+     [
+      156.41,
+      160.23,
+      "问题，不再是了。"
+     ],
+     [
+      160.23,
+      163.23,
+      "从定制到批量生产。"
+     ],
+     [
+      163.23,
+      177.3,
+      "单一工作室可以轻松应对这一切。"
+     ],
+     [
+      177.3,
+      191.86,
+      "人工智能检测使每一次打印都保持在正轨上。"
+     ],
+     [
+      191.86,
+      198.11,
+      "最大限度地发挥材料的价值。"
+     ],
+     [
+      198.11,
+      201.11,
+      "回收、再利用、绝不浪费。"
+     ],
+     [
+      201.11,
+      214.06,
+      "太完美了。"
+     ],
+     [
+      214.06,
+      216.44,
+      "当交付变得简单，创造"
+     ],
+     [
+      216.44,
+      217.06,
+      "速度加快。"
+     ],
+     [
+      217.06,
+      224.43,
+      "您可以准备好零件。"
+     ],
+     [
+      224.43,
+      228.43,
+      "嗯，CNC太贵了。"
+     ],
+     [
+      228.43,
+      231.43,
+      "所以我仍在寻找解决方案。"
+     ],
+     [
+      231.43,
+      234.43,
+      "嘿伙计们，我找到办法了。"
+     ],
+     [
+      234.43,
+      237.43,
+      "稳定、高效、可靠。"
+     ],
+     [
+      237.43,
+      246.74,
+      "未来，就在这里诞生。"
+     ],
+     [
+      246.74,
+      252.78,
+      "小空间，无限创作。"
+     ],
+     [
+      252.78,
+      255.78,
+      "从现在开始，未来会更快。"
+     ],
+     [
+      255.78,
+      258.34,
+      "它创造的不仅仅是金属制品，"
+     ],
+     [
+      258.34,
+      261.41,
+      "惊喜、喜悦和什么的定义"
+     ],
+     [
+      261.41,
+      261.78,
+      "接下来。"
+     ],
+     [
+      261.78,
+      267.78,
+      "借助 Snowpod，我们可以了解更多并让"
+     ],
+     [
+      267.78,
+      268.59,
+      "更多。"
+     ]
+    ],
+    "vttLang": "zh",
+    "story": [
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/134/152/69209b9df9749e257cd834d055ad0f9f_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796742665&width=1024&sig=b6InJTvCgXiS0MN8fJ7T%2B5IbwS%2BaAzVddPHFND4KYf8%3D"
+     },
+     {
+      "t": "p",
+      "x": "pledged of $100,202 pledged of $100,202 goal",
+      "z": "认捐 100,202 美元 认捐 100,202 美元目标"
+     },
+     {
+      "t": "p",
+      "x": "43 days to go",
+      "z": "还剩 43 天"
+     },
+     {
+      "t": "p",
+      "x": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
+      "z": "SLM/LPBF技术| 40μm 精细激光点 |粉末安全设计 |轻松移除支持 |可重复使用的粉末系统|进口。片。打印。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/196/717/8f82d4c24fa261972ddbe71ac30fc73d_original.jpg?anim=false&fit=cover&height=160&origin=ugc&q=92&v=1789917070&width=160&sig=C6PE%2FbjgWNGF2T3ZKFXWTz1e8VUnvf%2FYWMobrRwDqeA%3D"
+     },
+     {
+      "t": "p",
+      "x": "First created•0 backed",
+      "z": "首次创建•0 支持"
+     },
+     {
+      "t": "p",
+      "x": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
+      "z": "SLM/LPBF技术| 40μm 精细激光点 |粉末安全设计 |轻松移除支持 |可重复使用的粉末系统|进口。片。打印。"
+     },
+     {
+      "t": "p",
+      "x": "pledged of $100,202 pledged of $100,202 goal",
+      "z": "认捐 100,202 美元 认捐 100,202 美元目标"
+     },
+     {
+      "t": "p",
+      "x": "43 days to go",
+      "z": "还剩 43 天"
+     },
+     {
+      "t": "p",
+      "x": "Kickstarter connects creators with backers to fund projects.",
+      "z": "Kickstarter 将创作者与支持者联系起来，为项目提供资金。"
+     },
+     {
+      "t": "p",
+      "x": "Rewards aren’t guaranteed, but creators must regularly update backers.",
+      "z": "奖励无法保证，但创作者必须定期更新支持者。"
+     },
+     {
+      "t": "p",
+      "x": "You’re only charged if the project meets its funding goal by the campaign deadline.",
+      "z": "仅当项目在活动截止日期前达到其融资目标时，您才需要付费。"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔍 Meet SnowPod**](h:-Meet-SnowPod)",
+      "z": "* [**🔍 认识 SnowPod**](h:-认识 SnowPod)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**📖 Why SnowPod**](h:-Why-SnowPod)",
+      "z": "* [**📖 为什么选择 SnowPod**](h:-Why-SnowPod)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**💍 What SnowPod Can Print**](h:-What-SnowPod-Can-Print)",
+      "z": "* [**💍 SnowPod 可以打印什么**](h:-SnowPod-Can-Print)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**📢 KOL Reviews**](h:-KOL-Reviews)",
+      "z": "* [**📢 KOL 评论**](h:-KOL-评论)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**📒 As Seen On**](h:-As-Seen-On)",
+      "z": "* [**📒 如所见**](h:-如所见)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**⭐ What We've Printed for Our Friends**](h:-What-We-ve-Printed-for-Our-Friends)",
+      "z": "* [**⭐ 我们为朋友打印的内容**](h:-我们为朋友打印的内容)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🌏 Global Exhibition Highlights**](h:-Global-Exhibition-Highlights)",
+      "z": "* [**🌏 全球展会亮点**](h:-全球-展会-亮点)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**👍🏻 Metal Parts Shouldn't Be This Hard**](h:-Metal-Parts-Shouldn-t-Be-This-Hard)",
+      "z": "* [**👍🏻金属零件不应该这么硬**](h:-金属零件不应该这么硬)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🪡 Precision & Details**](h:-Precision-Details)",
+      "z": "* [**🪡精度和细节**](h:-精度-细节)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**📚 Lab Test Results**](h:-Lab-Test-Results)",
+      "z": "* [**📚 实验室测试结果**](h:-实验室测试结果)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🗜️ Built for Production**](h:-Built-for-Production)",
+      "z": "* [**🗜️ 为生产而建**](h:-为生产而建)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🤩 Real Parts. Real Data.**](h:-Real-Parts-Real-Data-)",
+      "z": "* [**🤩 真实零件。真实数据。**](h:-真实零件-真实数据-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**⛑️ Clean & Worry-Free Workflow**](h:-Clean-Worry-Free-Workflow)",
+      "z": "* [**⛑️ 清洁无忧工作流程**](h:-清洁无忧工作流程)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**✅ Easy to Use**](h:-Easy-to-Use)",
+      "z": "* [**✅ 易于使用**](h:-易于使用)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**🔘 Product Specs**](h:-Product-Specs)",
+      "z": "* [**🔘 产品规格**](h:-产品规格)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**▶️ Test Demos**](h:-Test-Demos)",
+      "z": "* [**▶️ 测试演示**](h:-测试演示)"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/091/186/a2cb3ef68b49b9759edc451bde50eef5_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796305669&width=680&sig=cQAogUKUmyVVgHlBfxMlc%2FAcWhkFY5rEtHQeh0VfPdk%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/091/188/cf17ca7f511696ee1424c46a1c41e9d9_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796305673&width=680&sig=TngxfXWR%2BP%2B3C4GhqMDC79b2DqNsuYeOLGjXYM4VmSU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/132/881/8bfd88f892f95edc35bd037eaceec936_original.png?fit=scale-down&origin=ugc&q=100&v=1796733932&width=680&sig=eLKs4qYFi8gPyj8u%2BHWKzAqB6G0pNGnAiUxMthWOC6I%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/038/399/2129606db372bf691fa23d081f0ad68a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869483&width=680&sig=TB9RI%2F8tLrqaUvI%2FpASOX2rHnX7YoZW9o1sMgGRpc78%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/120/270/5a4695a992efb8731daa0935ce4bad25_original.png?fit=scale-down&origin=ugc&q=100&v=1796640316&width=680&sig=LAK1Lwd%2B5o6U4O%2FtVunyk3%2BLbB1YxLkiwMhFcuEwQDQ%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/038/393/eda8262fa8e095bf85489e05e2590d4a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869423&width=680&sig=F%2FODK10pI0rILni7kolZgUW5%2B3vVzS1UDD7okBM2iAE%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/038/401/28ba451ff97a1820b32a823611f933d1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869519&width=680&sig=lTaoLrIb5qH7AmtwcRiMBg5xXkFqseYf7wACHPU0PT0%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/086/300/57dbe51463913c62f8504950a469da70_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796266398&width=680&sig=xuu8EuSUWVt8TjYw2iHUq4hj6HRXG6X57Ep0FpGL0BI%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/038/439/efa85f025e257807416653f5c59b3e89_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869976&width=680&sig=0%2FdnJ5%2Bm0j29xCsRyh3zDaPVmzuyhs3eX4dOM%2FLgKPs%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/100/949/9a51a692779435d78e317aadad22043f_original.gif?fit=scale-down&origin=ugc&q=92&v=1796397867&width=680&sig=lo%2FhezQnHRmCdtgnibxXOr%2Fy7IjTJQ0Kaxn21QpLLc0%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/038/450/dd4451ecbeb19bc248137aec58470bbc_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795870127&width=680&sig=aclO%2BipGzh0oGp6894rgZjqR27IbdQH0DU7xXEmsGHk%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/038/445/f9b95556d7df2fb5ba5a5f3af73cfa7c_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795870071&width=680&sig=vgjo77fndfZxNVTi4XzcADgLqPAHqUsctgXrev%2Fyjxc%3D"
+     }
+    ]
+   },
    {
     "id": 1114943611,
     "name": "Interface Ring: Your Agents, Memory, Health and Sleep.",
@@ -18,11 +568,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 20000.0,
-    "pledged": 968739.0,
-    "usdPledged": "968739.0",
+    "pledged": 971813.0,
+    "usdPledged": "971813.0",
     "goalUsd": 20000.0,
-    "percentFunded": 4843.695000000001,
-    "backers": 5316,
+    "percentFunded": 4859.065,
+    "backers": 5332,
     "deadline": 1797786338,
     "launchedAt": 1794330338,
     "staffPick": true,
@@ -34,10 +584,10 @@
      "ai",
      "voice"
     ],
-    "score": 0.7396,
+    "score": 0.6981,
     "coverRemote": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794479140&width=1024&sig=UyS8SPLXyzmBY%2F9PRysXGpHgxxhcWCnbmpytFMtf8j0%3D",
-    "videoMp4": "https://v2.kickstarter.com/1796860808-2m7%2FKicLkxQZhmKDRX0ZRhfz6xtywldPSizHdwGNi0A%3D/projects/5413240/video-1476329-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1796860808-2m7%2FKicLkxQZhmKDRX0ZRhfz6xtywldPSizHdwGNi0A%3D/projects/5413240/video-1476329-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11519924,
@@ -624,556 +1174,6 @@
     ]
    },
    {
-    "id": 1381563550,
-    "name": "SnowPod: Real Metal 3D Printing on Your Desktop",
-    "blurb": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
-    "url": "https://www.kickstarter.com/projects/snowx/snowpod-real-metal-3d-printing-on-your-desktop",
-    "category": "3D Printing",
-    "creator": "SnowX",
-    "location": "Hong Kong, Hong Kong",
-    "country": "Hong Kong",
-    "currency": "HKD",
-    "currencySymbol": "$",
-    "goal": 784491.0,
-    "pledged": 67064405.0,
-    "usdPledged": "8560040.2962355",
-    "goalUsd": 100131.73,
-    "percentFunded": 8548.779399636198,
-    "backers": 1377,
-    "deadline": 1800630009,
-    "launchedAt": 1796742009,
-    "staffPick": true,
-    "sources": [
-     "Technology 热门"
-    ],
-    "kwHits": [
-     "3d print"
-    ],
-    "score": 0.7174,
-    "coverRemote": "https://i.kickstarter.com/assets/056/134/152/69209b9df9749e257cd834d055ad0f9f_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796742665&width=1024&sig=b6InJTvCgXiS0MN8fJ7T%2B5IbwS%2BaAzVddPHFND4KYf8%3D",
-    "videoMp4": "https://v2.kickstarter.com/1796905818-iOC%2BcUzz7HX%2Fedl2T5jP7eAdtN0PFTTzH%2FN%2BOgDfwQQ%3D/projects/5365610/video-1483067-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1796905818-iOC%2BcUzz7HX%2Fedl2T5jP7eAdtN0PFTTzH%2FN%2BOgDfwQQ%3D/projects/5365610/video-1483067-hls_playlist.m3u8",
-    "rewards": [
-     {
-      "id": 11573241,
-      "price": 41511.0,
-      "title": "Launch Special | SnowPod Standard Kit",
-      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n\\n📦 Includes: 1 × SnowPod + 1 × Accessories Kit\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n✅ Enclosed Powder Handling & Powder Recovery\\n✅ Easy-Removal Supports\\n✅ SnowPath Slicing Software Included\\n\\nℹ️ ",
-      "backers": 48,
-      "limit": 500,
-      "remaining": 452,
-      "eta": 1814400000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11573244,
-      "price": 46211.0,
-      "title": "Launch Special | SnowPod+NitroPod Kit",
-      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n📦 Includes: 1 × SnowPod + 1 × NitroPod + 1 × Accessories Kit\\n\\nPair SnowPod with its matching nitrogen generator for a streamlined desktop metal printing setup.\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n",
-      "backers": 1255,
-      "limit": 2000,
-      "remaining": 745,
-      "eta": 1814400000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11573277,
-      "price": 92422.0,
-      "title": "Launch Special | SnowPod+NitroPod Kit x2",
-      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n📦 Includes: 2 × SnowPod + 2 × NitroPod + 2 × Accessories Kit\\n\\nPair SnowPod with its matching nitrogen generator for a streamlined desktop metal printing setup.\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n",
-      "backers": 21,
-      "limit": 200,
-      "remaining": 179,
-      "eta": 1814400000,
-      "shipping": "unrestricted"
-     }
-    ],
-    "rewardsTotal": 12,
-    "tiersDate": "2026-12-10",
-    "tiersCarried": "",
-    "cues": [
-     [
-      2.19,
-      5.55,
-      "每个伟大的想法都始于一个"
-     ],
-     [
-      5.55,
-      6.19,
-      "素描。"
-     ],
-     [
-      6.19,
-      11.46,
-      "看看我说了什么！"
-     ],
-     [
-      11.46,
-      13.77,
-      "但并非所有这些都变成了现实"
-     ],
-     [
-      13.77,
-      14.46,
-      "那一刻。"
-     ],
-     [
-      14.46,
-      16.46,
-      "爸爸，我们能成功吗？"
-     ],
-     [
-      16.46,
-      20.46,
-      "嗯，有些零件是不可能制造的。"
-     ],
-     [
-      20.46,
-      22.46,
-      "但现在呢？"
-     ],
-     [
-      22.46,
-      23.46,
-      "我想我们可以。"
-     ],
-     [
-      23.46,
-      25.46,
-      "斯诺帕。"
-     ],
-     [
-      25.46,
-      28.98,
-      "将金属3D打印带给每个人"
-     ],
-     [
-      28.98,
-      29.46,
-      "生活。"
-     ],
-     [
-      29.46,
-      32.82,
-      "将您最大胆的想法变成真正的金属"
-     ],
-     [
-      32.82,
-      34.46,
-      "只需轻轻一按即可零件。"
-     ],
-     [
-      34.46,
-      58.96,
-      "精确捕捉每一个精细纹理"
-     ],
-     [
-      58.96,
-      69.03,
-      "从开始到结束的封闭式粉末管理"
-     ],
-     [
-      69.03,
-      70.54,
-      "完成"
-     ],
-     [
-      70.54,
-      79.22,
-      "无忧创造。"
-     ],
-     [
-      79.22,
-      82.22,
-      "每一次打印都是实时监控。"
-     ],
-     [
-      82.22,
-      91.11,
-      "从主动通知到安全转移，无忧无虑"
-     ],
-     [
-      91.11,
-      95.13,
-      "每一步免费。"
-     ],
-     [
-      95.13,
-      98.89,
-      "支撑结构不再是"
-     ],
-     [
-      98.89,
-      99.89,
-      "头痛。"
-     ],
-     [
-      99.89,
-      102.79,
-      "每个细节都以微米级清晰捕捉"
-     ],
-     [
-      102.79,
-      103.89,
-      "水平精度。"
-     ],
-     [
-      103.89,
-      112.06,
-      "你想象的每一个大胆的想法都不再是"
-     ],
-     [
-      112.06,
-      118.4,
-      "局限于纸上或你的头脑。"
-     ],
-     [
-      118.4,
-      132.43,
-      "创造没有极限。"
-     ],
-     [
-      132.43,
-      137.41,
-      "想法汇聚在一起。"
-     ],
-     [
-      137.41,
-      140.41,
-      "创作者交流、分享和成长的地方。"
-     ],
-     [
-      140.41,
-      145.41,
-      "每一个实现的梦想都在这里找到了自己的位置。"
-     ],
-     [
-      145.41,
-      148.41,
-      "有些人将激情转化为创作。"
-     ],
-     [
-      148.41,
-      151.41,
-      "其他人则将创作变成了职业。"
-     ],
-     [
-      151.41,
-      153.96,
-      "当你的创作开始被人看到并"
-     ],
-     [
-      153.96,
-      154.41,
-      "重视,"
-     ],
-     [
-      154.41,
-      156.41,
-      "效率成为真正的问题。"
-     ],
-     [
-      156.41,
-      160.23,
-      "问题，不再是了。"
-     ],
-     [
-      160.23,
-      163.23,
-      "从定制到批量生产。"
-     ],
-     [
-      163.23,
-      177.3,
-      "单一工作室可以轻松应对这一切。"
-     ],
-     [
-      177.3,
-      191.86,
-      "人工智能检测使每一次打印都保持在正轨上。"
-     ],
-     [
-      191.86,
-      198.11,
-      "最大限度地发挥材料的价值。"
-     ],
-     [
-      198.11,
-      201.11,
-      "回收、再利用、绝不浪费。"
-     ],
-     [
-      201.11,
-      214.06,
-      "太完美了。"
-     ],
-     [
-      214.06,
-      216.44,
-      "当交付变得简单，创造"
-     ],
-     [
-      216.44,
-      217.06,
-      "速度加快。"
-     ],
-     [
-      217.06,
-      224.43,
-      "您可以准备好零件。"
-     ],
-     [
-      224.43,
-      228.43,
-      "嗯，CNC太贵了。"
-     ],
-     [
-      228.43,
-      231.43,
-      "所以我仍在寻找解决方案。"
-     ],
-     [
-      231.43,
-      234.43,
-      "嘿伙计们，我找到办法了。"
-     ],
-     [
-      234.43,
-      237.43,
-      "稳定、高效、可靠。"
-     ],
-     [
-      237.43,
-      246.74,
-      "未来，就在这里诞生。"
-     ],
-     [
-      246.74,
-      252.78,
-      "小空间，无限创作。"
-     ],
-     [
-      252.78,
-      255.78,
-      "从现在开始，未来会更快。"
-     ],
-     [
-      255.78,
-      258.34,
-      "它创造的不仅仅是金属制品，"
-     ],
-     [
-      258.34,
-      261.41,
-      "惊喜、喜悦和什么的定义"
-     ],
-     [
-      261.41,
-      261.78,
-      "接下来。"
-     ],
-     [
-      261.78,
-      267.78,
-      "借助 Snowpod，我们可以了解更多并让"
-     ],
-     [
-      267.78,
-      268.59,
-      "更多。"
-     ]
-    ],
-    "vttLang": "zh",
-    "story": [
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/134/152/69209b9df9749e257cd834d055ad0f9f_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796742665&width=1024&sig=b6InJTvCgXiS0MN8fJ7T%2B5IbwS%2BaAzVddPHFND4KYf8%3D"
-     },
-     {
-      "t": "p",
-      "x": "pledged of $100,202 pledged of $100,202 goal",
-      "z": "认捐 100,202 美元 认捐 100,202 美元目标"
-     },
-     {
-      "t": "p",
-      "x": "43 days to go",
-      "z": "还剩 43 天"
-     },
-     {
-      "t": "p",
-      "x": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
-      "z": "SLM/LPBF技术| 40μm 精细激光点 |粉末安全设计 |轻松移除支持 |可重复使用的粉末系统|进口。片。打印。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/196/717/8f82d4c24fa261972ddbe71ac30fc73d_original.jpg?anim=false&fit=cover&height=160&origin=ugc&q=92&v=1789917070&width=160&sig=C6PE%2FbjgWNGF2T3ZKFXWTz1e8VUnvf%2FYWMobrRwDqeA%3D"
-     },
-     {
-      "t": "p",
-      "x": "First created•0 backed",
-      "z": "首次创建•0 支持"
-     },
-     {
-      "t": "p",
-      "x": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
-      "z": "SLM/LPBF技术| 40μm 精细激光点 |粉末安全设计 |轻松移除支持 |可重复使用的粉末系统|进口。片。打印。"
-     },
-     {
-      "t": "p",
-      "x": "pledged of $100,202 pledged of $100,202 goal",
-      "z": "认捐 100,202 美元 认捐 100,202 美元目标"
-     },
-     {
-      "t": "p",
-      "x": "43 days to go",
-      "z": "还剩 43 天"
-     },
-     {
-      "t": "p",
-      "x": "Kickstarter connects creators with backers to fund projects.",
-      "z": "Kickstarter 将创作者与支持者联系起来，为项目提供资金。"
-     },
-     {
-      "t": "p",
-      "x": "Rewards aren’t guaranteed, but creators must regularly update backers.",
-      "z": "奖励无法保证，但创作者必须定期更新支持者。"
-     },
-     {
-      "t": "p",
-      "x": "You’re only charged if the project meets its funding goal by the campaign deadline.",
-      "z": "仅当项目在活动截止日期前达到其融资目标时，您才需要付费。"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🔍 Meet SnowPod**](h:-Meet-SnowPod)",
-      "z": "* [**🔍 认识 SnowPod**](h:-认识 SnowPod)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**📖 Why SnowPod**](h:-Why-SnowPod)",
-      "z": "* [**📖 为什么选择 SnowPod**](h:-Why-SnowPod)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**💍 What SnowPod Can Print**](h:-What-SnowPod-Can-Print)",
-      "z": "* [**💍 SnowPod 可以打印什么**](h:-SnowPod-Can-Print)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**📢 KOL Reviews**](h:-KOL-Reviews)",
-      "z": "* [**📢 KOL 评论**](h:-KOL-评论)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**📒 As Seen On**](h:-As-Seen-On)",
-      "z": "* [**📒 如所见**](h:-如所见)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**⭐ What We've Printed for Our Friends**](h:-What-We-ve-Printed-for-Our-Friends)",
-      "z": "* [**⭐ 我们为朋友打印的内容**](h:-我们为朋友打印的内容)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🌏 Global Exhibition Highlights**](h:-Global-Exhibition-Highlights)",
-      "z": "* [**🌏 全球展会亮点**](h:-全球-展会-亮点)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**👍🏻 Metal Parts Shouldn't Be This Hard**](h:-Metal-Parts-Shouldn-t-Be-This-Hard)",
-      "z": "* [**👍🏻金属零件不应该这么硬**](h:-金属零件不应该这么硬)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🪡 Precision & Details**](h:-Precision-Details)",
-      "z": "* [**🪡精度和细节**](h:-精度-细节)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**📚 Lab Test Results**](h:-Lab-Test-Results)",
-      "z": "* [**📚 实验室测试结果**](h:-实验室测试结果)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🗜️ Built for Production**](h:-Built-for-Production)",
-      "z": "* [**🗜️ 为生产而建**](h:-为生产而建)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🤩 Real Parts. Real Data.**](h:-Real-Parts-Real-Data-)",
-      "z": "* [**🤩 真实零件。真实数据。**](h:-真实零件-真实数据-)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**⛑️ Clean & Worry-Free Workflow**](h:-Clean-Worry-Free-Workflow)",
-      "z": "* [**⛑️ 清洁无忧工作流程**](h:-清洁无忧工作流程)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**✅ Easy to Use**](h:-Easy-to-Use)",
-      "z": "* [**✅ 易于使用**](h:-易于使用)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🔘 Product Specs**](h:-Product-Specs)",
-      "z": "* [**🔘 产品规格**](h:-产品规格)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**▶️ Test Demos**](h:-Test-Demos)",
-      "z": "* [**▶️ 测试演示**](h:-测试演示)"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/091/186/a2cb3ef68b49b9759edc451bde50eef5_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796305669&width=680&sig=cQAogUKUmyVVgHlBfxMlc%2FAcWhkFY5rEtHQeh0VfPdk%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/091/188/cf17ca7f511696ee1424c46a1c41e9d9_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796305673&width=680&sig=TngxfXWR%2BP%2B3C4GhqMDC79b2DqNsuYeOLGjXYM4VmSU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/132/881/8bfd88f892f95edc35bd037eaceec936_original.png?fit=scale-down&origin=ugc&q=100&v=1796733932&width=680&sig=eLKs4qYFi8gPyj8u%2BHWKzAqB6G0pNGnAiUxMthWOC6I%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/399/2129606db372bf691fa23d081f0ad68a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869483&width=680&sig=TB9RI%2F8tLrqaUvI%2FpASOX2rHnX7YoZW9o1sMgGRpc78%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/120/270/5a4695a992efb8731daa0935ce4bad25_original.png?fit=scale-down&origin=ugc&q=100&v=1796640316&width=680&sig=LAK1Lwd%2B5o6U4O%2FtVunyk3%2BLbB1YxLkiwMhFcuEwQDQ%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/393/eda8262fa8e095bf85489e05e2590d4a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869423&width=680&sig=F%2FODK10pI0rILni7kolZgUW5%2B3vVzS1UDD7okBM2iAE%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/401/28ba451ff97a1820b32a823611f933d1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869519&width=680&sig=lTaoLrIb5qH7AmtwcRiMBg5xXkFqseYf7wACHPU0PT0%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/086/300/57dbe51463913c62f8504950a469da70_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796266398&width=680&sig=xuu8EuSUWVt8TjYw2iHUq4hj6HRXG6X57Ep0FpGL0BI%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/439/efa85f025e257807416653f5c59b3e89_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869976&width=680&sig=0%2FdnJ5%2Bm0j29xCsRyh3zDaPVmzuyhs3eX4dOM%2FLgKPs%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/100/949/9a51a692779435d78e317aadad22043f_original.gif?fit=scale-down&origin=ugc&q=92&v=1796397867&width=680&sig=lo%2FhezQnHRmCdtgnibxXOr%2Fy7IjTJQ0Kaxn21QpLLc0%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/450/dd4451ecbeb19bc248137aec58470bbc_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795870127&width=680&sig=aclO%2BipGzh0oGp6894rgZjqR27IbdQH0DU7xXEmsGHk%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/445/f9b95556d7df2fb5ba5a5f3af73cfa7c_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795870071&width=680&sig=vgjo77fndfZxNVTi4XzcADgLqPAHqUsctgXrev%2Fyjxc%3D"
-     }
-    ]
-   },
-   {
     "id": 2110062810,
     "name": "Rainy 75 V2: Redefining the $100 Mechanical Keyboard. Again.",
     "blurb": "Best-sounding wireless mechanical keyboard for work & gaming: 10000 mAh battery, 17.4mm front height and 8kHz wired & wireless polling.",
@@ -1185,11 +1185,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 756759.0,
-    "usdPledged": "756759.0",
+    "pledged": 758252.0,
+    "usdPledged": "758252.0",
     "goalUsd": 10000.0,
-    "percentFunded": 7567.59,
-    "backers": 4747,
+    "percentFunded": 7582.5199999999995,
+    "backers": 4756,
     "deadline": 1799244023,
     "launchedAt": 1794924023,
     "staffPick": true,
@@ -1202,8 +1202,8 @@
     ],
     "score": 0.6358,
     "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": "https://v2.kickstarter.com/1796886333-Alx%2Btc%2BSqmPitZpZj2KzpXgJrP9AKfmT36Zko7DW5pw%3D/projects/5405349/video-1477659-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1796886333-Alx%2Btc%2BSqmPitZpZj2KzpXgJrP9AKfmT36Zko7DW5pw%3D/projects/5405349/video-1477659-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11498595,
@@ -1521,11 +1521,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 300000.0,
-    "pledged": 22198395.0,
-    "usdPledged": "22198395.0",
+    "pledged": 22227866.0,
+    "usdPledged": "22227866.0",
     "goalUsd": 300000.0,
-    "percentFunded": 7399.464999999999,
-    "backers": 35924,
+    "percentFunded": 7409.288666666667,
+    "backers": 35958,
     "deadline": 1797523230,
     "launchedAt": 1794931230,
     "staffPick": true,
@@ -1533,10 +1533,10 @@
      "Technology 热门"
     ],
     "kwHits": [],
-    "score": 0.633,
+    "score": 0.6331,
     "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
-    "videoMp4": "https://v2.kickstarter.com/1796902287-WGIGIZbfMRTZZBV6fJD5VMtd2VCf4ZULEEAGapzOR9o%3D/projects/5339535/video-1477755-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1796902287-WGIGIZbfMRTZZBV6fJD5VMtd2VCf4ZULEEAGapzOR9o%3D/projects/5339535/video-1477755-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11532338,
@@ -1762,781 +1762,407 @@
     ]
    },
    {
-    "id": 861326818,
-    "name": "KidNet",
-    "blurb": "The offline mini-internet built just for kids",
-    "url": "https://www.kickstarter.com/projects/mykidnet/kidnet",
-    "category": "Hardware",
-    "creator": "Noah Simmons",
-    "location": "Bristol, VA",
+    "id": 1357202223,
+    "name": "NanoDock — The Wireless Auto-Backup for Your Home.",
+    "blurb": "Auto-Backup Starts the Moment You Walk In｜No Cables. No Cloud. No Subscription Fees.｜AI-Powered Search｜Photos, Videos, Contacts & More",
+    "url": "https://www.kickstarter.com/projects/nanodock/nanodock-the-wireless-auto-backup-for-your-home",
+    "category": "Product Design",
+    "creator": "NANODOCK",
+    "location": "Greeley, CO",
     "country": "the United States",
     "currency": "USD",
     "currencySymbol": "$",
-    "goal": 50000.0,
-    "pledged": 361230.0,
-    "usdPledged": "361230.0",
-    "goalUsd": 50000.0,
-    "percentFunded": 722.4599999999999,
-    "backers": 1230,
-    "deadline": 1800630011,
-    "launchedAt": 1796742011,
-    "staffPick": true,
+    "goal": 5000.0,
+    "pledged": 100753.0,
+    "usdPledged": "100753.0",
+    "goalUsd": 5000.0,
+    "percentFunded": 2015.0600000000002,
+    "backers": 942,
+    "deadline": 1798286776,
+    "launchedAt": 1795694776,
+    "staffPick": false,
     "sources": [
-     "Hardware 热门",
-     "Technology 热门"
+     "Hardware 热门"
     ],
-    "kwHits": [],
-    "score": 0.6185,
-    "coverRemote": "https://i.kickstarter.com/assets/056/080/633/a1d408290365deee472bcacc5d185ce7_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796221468&width=1024&sig=ks00Rt6eUM6sUXyA7pKedpoCd%2F40%2FKxmkAP6%2BAdvD5E%3D",
-    "videoMp4": "https://v2.kickstarter.com/1796828418-4ULYF3Gtl0tgO5LCZTBIhBD0auydbKo7idokcDyTFxU%3D/projects/5373353/video-1482357-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1796828418-4ULYF3Gtl0tgO5LCZTBIhBD0auydbKo7idokcDyTFxU%3D/projects/5373353/video-1482357-hls_playlist.m3u8",
+    "kwHits": [
+     "ai"
+    ],
+    "score": 0.6254,
+    "coverRemote": "https://i.kickstarter.com/assets/055/995/575/82c68f11ff415e5e015715806745468b_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795514365&width=1024&sig=SILVU5sbkIkej5JOHFMJPPclQChn3vkD6Mm6IBunFvA%3D",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
-      "id": 11566997,
-      "price": 269.0,
-      "title": "VIP Day 1",
-      "desc": "Available exclusively to confirmed VIPs until Wednesday, December 9, at 9:59 AM EST. VIP registration closed December 8 at 2:59 AM EST.\\n\\nShipping and applicable taxes will be collected closer to fulfillment. Any customs fees and import duties are the backer’s responsibility.",
-      "backers": 909,
-      "limit": null,
-      "remaining": null,
-      "eta": 1809129600,
-      "shipping": "restricted"
+      "id": 11474668,
+      "price": 79.0,
+      "title": "NanoDock 05-Super Early Bird",
+      "desc": "Super Early Bird: US$79\\n\\n✅ Save US$80 — 50% OFF MSRP US$159\\n✅ No Cloud Fees — Save Hundreds Over Time\\n✅ VAT & Customs Duties Covered\\n✅ 2-Year Hassle-Free Warranty",
+      "backers": 500,
+      "limit": 500,
+      "remaining": 0,
+      "eta": 1806537600,
+      "shipping": "unrestricted"
      },
      {
-      "id": 11566967,
-      "price": 299.0,
-      "title": "Earliest Bird",
-      "desc": "Available through Thursday, December 10, at 9:59 AM EST.\\n\\nShipping and applicable taxes will be collected closer to fulfillment. Any customs fees and import duties are the backer’s responsibility.",
-      "backers": 301,
-      "limit": null,
-      "remaining": null,
-      "eta": 1809129600,
-      "shipping": "restricted"
+      "id": 11569453,
+      "price": 89.0,
+      "title": "Kickstarter Special",
+      "desc": "Super Early Bird: US$89 ✅ Save US$70 — 44% OFF MSRP US$159 ✅ No Cloud Fees — Save Hundreds Over Time ✅ VAT & Customs Duties Covered ✅ 2-Year Hassle-Free Warranty",
+      "backers": 206,
+      "limit": 210,
+      "remaining": 4,
+      "eta": 1806537600,
+      "shipping": "unrestricted"
      },
      {
-      "id": 11566958,
-      "price": 315.0,
-      "title": "Early Bird",
-      "desc": "Available through Thursday, December 17, at 9:59 AM EST.\\n\\nShipping and applicable taxes are collected closer to fulfillment. Customs fees and import duties, if applicable, are the backer’s responsibility.",
-      "backers": 3,
-      "limit": null,
-      "remaining": null,
-      "eta": 1809129600,
-      "shipping": "restricted"
+      "id": 11480534,
+      "price": 158.0,
+      "title": "NanoDock 05-2 Packs",
+      "desc": "Super Early Bird: US$158\\n\\n✅ Save US$160 — 50% OFF MSRP US$318\\n✅ No Cloud Fees — Save Hundreds Over Time\\n✅ VAT & Customs Duties Covered\\n✅ 2-Year Hassle-Free Warranty",
+      "backers": 120,
+      "limit": 125,
+      "remaining": 5,
+      "eta": 1806537600,
+      "shipping": "unrestricted"
      }
     ],
-    "rewardsTotal": 9,
-    "tiersDate": "2026-12-10",
-    "tiersCarried": "",
+    "rewardsTotal": 5,
+    "tiersDate": "2026-12-09",
+    "tiersCarried": "2026-12-09",
     "cues": [
      [
-      0.0,
-      2.1,
-      "我会让我八岁的孩子点击任何东西"
+      27.92,
+      30.4,
+      "别害怕，不，我不想伤害你"
      ],
      [
-      2.1,
-      2.56,
-      "他想要。"
+      30.4,
+      32.26,
+      "冷静一点，需要让我表现出来"
      ],
      [
-      2.56,
-      4.7,
-      "我的家人甚至不阻止任何一个"
-     ],
-     [
-      4.7,
-      5.2,
-      "网站。"
-     ],
-     [
-      5.2,
-      7.62,
-      "我什至不知道如何做出租工作"
-     ],
-     [
-      7.62,
-      8.16,
-      "控制。"
-     ],
-     [
-      8.16,
-      10.23,
-      "老实说，然后大家看看我是什么"
-     ],
-     [
-      10.23,
-      10.56,
-      "做。"
-     ],
-     [
-      10.56,
-      13.28,
-      "等等，你和你的孩子会因为屏幕而争论"
-     ],
-     [
-      13.28,
-      13.6,
-      "时间。"
-     ],
-     [
-      13.6,
-      15.68,
-      "这些家庭不上网。"
-     ],
-     [
-      15.68,
-      17.44,
-      "我们在互联网上！"
-     ],
-     [
-      17.44,
-      18.32,
-      "我是诺亚。"
-     ],
-     [
-      18.32,
-      20.31,
-      "我是一位叔叔，他厌倦了"
-     ],
-     [
-      20.31,
-      21.92,
-      "互联网对我的侄子们造成了影响。"
-     ],
-     [
-      21.92,
-      24.0,
-      "所以我给他们做了一个新的。"
-     ],
-     [
-      24.0,
-      26.53,
-      "父母疲惫不堪，监控，"
-     ],
-     [
-      26.53,
-      28.16,
-      "阻止、限制、"
-     ],
-     [
-      28.16,
-      30.08,
-      "玩无尽的商场。"
-     ],
-     [
-      30.08,
-      31.52,
-      "肾网则不同。"
-     ],
-     [
-      31.52,
-      33.04,
-      "把它想象成一个树屋。"
-     ],
-     [
-      33.04,
-      35.39,
-      "由成人安全建造，以便孩子们可以"
-     ],
-     [
-      35.39,
-      36.24,
-      "自由探索"
-     ],
-     [
-      36.24,
-      38.24,
-      "没有持续的监督。"
-     ],
-     [
-      38.24,
-      40.66,
-      "Kidnet是一个小型设备，可以让孩子们"
-     ],
-     [
-      40.66,
-      41.44,
-      "一个广阔的、"
-     ],
-     [
-      41.44,
-      44.16,
-      "专为他们打造的精心策划的世界。"
-     ],
-     [
-      44.16,
-      46.4,
-      "感觉和功能就像真实的一样"
-     ],
-     [
-      46.4,
-      46.64,
-      "网络,"
-     ],
-     [
-      46.64,
-      48.42,
-      "但它们从未真正连接到"
-     ],
-     [
-      48.42,
-      49.2,
-      "大互联网。"
-     ],
-     [
-      50.72,
-      54.24,
-      "没有广告，没有算法，没有陌生人。"
-     ],
-     [
-      54.24,
-      56.97,
-      "相反，为孩子们提供几乎无限的方式"
-     ],
-     [
-      56.97,
-      57.68,
-      "去探索，"
-     ],
-     [
-      57.68,
-      59.2,
-      "学习、计划和创造。"
-     ],
-     [
-      59.2,
-      61.36,
-      "肾网很大。"
-     ],
-     [
-      61.36,
-      63.2,
-      "这不是小孩子能完成的事情。"
-     ],
-     [
-      63.2,
-      65.19,
-      "他们可以再次回到的地方"
-     ],
-     [
-      65.19,
-      65.44,
-      "再次"
-     ],
-     [
-      65.44,
-      67.68,
-      "仍然找到一扇他们还没有打开的门。"
-     ],
-     [
-      67.68,
-      70.03,
-      "要使用它，只需将其插入，连接"
-     ],
-     [
-      70.03,
-      71.6,
-      "您已经拥有的设备，"
-     ],
-     [
-      71.6,
-      73.76,
-      "然后去 Kidnet.local 获取访问权限"
-     ],
-     [
-      73.76,
-      75.2,
-      "它所提供的一切。"
-     ],
-     [
-      79.2,
-      81.2,
-      "Kidnet 为每个孩子提供了一些东西，"
-     ],
-     [
-      81.2,
-      82.64,
-      "不管他们喜欢什么。"
-     ],
-     [
-      82.64,
-      84.62,
-      "其相互关联的链接使一切变得容易"
-     ],
-     [
-      84.62,
-      84.96,
-      "移动"
-     ],
-     [
-      84.96,
-      87.2,
-      "来自你后院的鸟儿歌唱"
-     ],
-     [
-      87.28,
-      90.57,
-      "到它的巨型表亲到里面的骷髅"
-     ],
-     [
-      90.57,
-      90.8,
+      32.26,
+      32.4,
       "你"
      ],
      [
-      90.8,
-      93.31,
-      "那些让你翻身的细胞"
+      32.4,
+      34.33,
+      "不知道，不能说话，让我展示一下"
      ],
      [
-      93.31,
-      95.12,
-      "你写的关于有丝分裂的书。"
+      34.33,
+      34.48,
+      "你"
      ],
      [
-      95.12,
-      97.68,
-      "因为当学习处于最佳状态时，学习效果最好"
+      34.48,
+      36.06,
+      "别生气，看看能不能"
      ],
      [
-      97.68,
-      99.12,
-      "自我指导且有趣。"
+      36.06,
+      36.48,
+      "强化"
      ],
      [
-      99.12,
-      101.28,
-      "每个回合都有魔法。"
+      36.48,
+      38.19,
+      "可能是爆炸性的，也可能是"
      ],
      [
-      102.56,
-      105.09,
-      "在探索时，孩子们找到工具和玩具"
+      38.19,
+      38.64,
+      "进攻性的"
      ],
      [
-      105.09,
-      106.88,
-      "与 Kidnet 本身一起玩，"
+      38.64,
+      40.72,
+      "不要防御，不要攻击"
      ],
      [
-      106.88,
-      108.87,
-      "就像一支秘密墨水笔，他们可以离开"
+      40.72,
+      42.45,
+      "这将是一种浪费，因为我们可能会"
      ],
      [
-      108.87,
-      110.72,
-      "等待他们的兄弟姐妹发现的消息。"
+      42.45,
+      42.88,
+      "昂贵"
      ],
      [
-      112.4,
-      114.45,
-      "Kidnet 旨在为家庭带来"
+      42.88,
+      44.96,
+      "一点点，在你的生命中"
      ],
      [
-      114.45,
-      114.96,
-      "在一起。"
+      44.96,
+      47.12,
+      "在一点点意味着你的生活"
      ],
      [
-      115.04,
-      117.36,
-      "孩子们可以安全地享受多人游戏，"
+      47.12,
+      49.12,
+      "想看看前辈的眼睛"
      ],
      [
-      117.36,
-      119.78,
-      "传递笔记并以独特的方式进行互动"
+      49.12,
+      51.12,
+      "你需要自由"
      ],
      [
-      119.78,
-      120.08,
-      "方式。"
+      51.12,
+      71.95,
+      "从现在开始，是的"
      ],
      [
-      120.08,
-      120.96,
-      "检查腿！"
+      71.95,
+      73.95,
+      "我不需要奔跑，它会来找我"
      ],
      [
-      120.96,
-      122.47,
-      "来吧，我们再玩吧，我们再玩吧"
+      73.95,
+      75.95,
+      "我不需要战斗，但我会继续前进"
      ],
      [
-      122.47,
-      122.72,
-      "再次。"
+      75.95,
+      78.27,
+      "继续前进，即使我失去了一切，是的"
      ],
      [
-      122.72,
-      125.06,
-      "最多可连接四个孩子，无论大小"
+      78.27,
+      80.27,
+      "继续前进，穿上鞋子，是的"
      ],
      [
-      125.06,
-      127.12,
-      "同时发送至单个 Kidnet。"
+      80.27,
+      82.27,
+      "继续走，没有空间了"
      ],
      [
-      127.12,
-      129.76,
-      "没有追随者，没有喜欢，只有他们。"
+      82.27,
+      86.38,
+      "你不要想念我们，我们不害怕"
      ],
      [
-      129.76,
-      132.16,
-      "这个小盒子充满了乐趣，但它"
+      86.38,
+      88.38,
+      "看看我们，不，什么都没有"
      ],
      [
-      132.16,
-      133.68,
-      "也保护你的家人。"
+      88.38,
+      91.34,
+      "讨论一下，我不太好，但我起来了"
      ],
      [
-      134.32,
-      136.96,
-      "只有在范围内经批准的设备才可以"
+      91.34,
+      93.34,
+      "我知道路，不，我不会停下来"
      ],
      [
-      136.96,
-      137.52,
-      "连接。"
+      93.34,
+      95.34,
+      "我知道这个游戏，我不会放弃"
      ],
      [
-      137.52,
-      139.64,
-      "我们易于使用的家长仪表板提供"
+      95.34,
+      97.42,
+      "到达山顶需要一些时间"
      ],
      [
-      139.64,
-      141.55,
-      "一切由你说了算"
-     ],
-     [
-      141.55,
-      141.92,
-      "肾网。"
-     ],
-     [
-      142.8,
-      145.47,
-      "有时候，给孩子界限是"
-     ],
-     [
-      145.47,
-      147.84,
-      "到底是什么给了他们自由。"
-     ],
-     [
-      147.84,
-      149.6,
-      "还有你，安心。"
-     ],
-     [
-      149.6,
-      152.56,
-      "您还可以决定 Kidnet 的大小。"
-     ],
-     [
-      152.56,
-      155.12,
-      "低至 USB 记忆棒，可播放电影和电视"
-     ],
-     [
-      155.12,
-      156.24,
-      "显示你的选择，"
-     ],
-     [
-      156.24,
-      158.17,
-      "将其插入 Kidnet 并观看它变成"
-     ],
-     [
-      158.17,
-      159.76,
-      "您自己的迷你流媒体服务。"
-     ],
-     [
-      160.88,
-      163.39,
-      "顺便说一句，Kidnet 是一次性的"
-     ],
-     [
-      163.39,
-      165.28,
-      "购买，无订阅。"
-     ],
-     [
-      165.28,
-      167.68,
-      "但也许 Kidnet 最好的一点是"
-     ],
-     [
-      167.68,
-      168.64,
-      "在它的特点中。"
-     ],
-     [
-      168.64,
-      170.7,
-      "而不是让孩子被束缚"
-     ],
-     [
-      170.7,
-      171.76,
-      "令人上瘾的内容，"
-     ],
-     [
-      171.76,
-      173.42,
-      "它自然而然地将他们的注意力转向"
-     ],
-     [
-      173.42,
-      174.72,
-      "世界和周围的人。"
-     ],
-     [
-      174.72,
-      177.1,
-      "一个关于观看火箭的页面带你去"
-     ],
-     [
-      177.1,
-      177.84,
-      "后院。"
-     ],
-     [
-      177.84,
-      180.52,
-      "夜空激发了参观 Kidnet's 的灵感"
-     ],
-     [
-      180.52,
-      181.92,
-      "实时天文馆。"
-     ],
-     [
-      182.72,
-      184.88,
-      "一款老游戏，对他们来说是新游戏，但进来了"
-     ],
-     [
-      184.88,
-      186.64,
-      "他们永远不会忘记那个下午。"
-     ],
-     [
-      186.64,
-      189.16,
-      "Kidnet 不应该与"
-     ],
-     [
-      189.16,
-      189.84,
-      "童年。"
-     ],
-     [
-      189.84,
-      191.44,
-      "应该是用来喂它的"
-     ],
-     [
-      191.44,
-      200.76,
-      "我们倾注心血建设"
-     ],
-     [
-      200.76,
-      210.63,
-      "孩子们和父母都喜欢的东西"
-     ],
-     [
-      210.63,
-      212.27,
-      "相信。"
-     ],
-     [
-      212.27,
-      214.51,
-      "我们的目标从来都不是增加屏幕时间。"
-     ],
-     [
-      214.51,
-      216.11,
-      "这是为了让孩子们再次成为孩子。"
+      97.42,
+      99.82,
+      "让我们在这里休息一下，水滴来了"
      ]
     ],
     "vttLang": "zh",
     "story": [
      {
       "t": "p",
-      "x": "*   [**Welcome to KidNet**](h:Welcome-to-KidNet)",
-      "z": "* [**欢迎来到 KidNet**](h:欢迎来到 KidNet)"
+      "x": "*   [**Introducing NanoDock. Auto-backup starts the moment you walk in.**](h:Introducing-NanoDock-Auto-backup-starts-the-moment-you-walk-in-)",
+      "z": "* [**介绍 NanoDock。自动备份从您走进的那一刻开始。**](h:Introducing-NanoDock-Auto-backup-starts-the-the-moment-you-walk-in-)"
      },
      {
       "t": "p",
-      "x": "*   [**How it Works**](h:How-it-Works)",
-      "z": "* [**工作原理**](h:工作原理)"
+      "x": "*   [**Step in.Data in.**](h:Step-in-Data-in-)",
+      "z": "* [**步进.数据输入.**](h:步进数据输入-)"
      },
      {
       "t": "p",
-      "x": "*   [**Inside KidNet**](h:Inside-KidNet)",
-      "z": "* [**KidNet 内部**](h:KidNet 内部)"
+      "x": "*   [**The Problem with Traditional Backups.**](h:The-Problem-with-Traditional-Backups-)",
+      "z": "* [**传统备份的问题。**](h:传统备份的问题-)"
      },
      {
       "t": "p",
-      "x": "*   [**Why KidNet**](h:Why-KidNet)",
-      "z": "* [**为什么选择 KidNet**](h:Why-KidNet)"
+      "x": "*   [**That's the gap NanoDock was built for.**](h:That-s-the-gap-NanoDock-was-built-for-)",
+      "z": "* [**这就是 NanoDock 的设计目标。**](h:That-s-the-gap-NanoDock-was-built-for-)"
      },
      {
       "t": "p",
-      "x": "*   [**Tech Specs**](h:Tech-Specs)",
-      "z": "* [**技术规格**](h:技术规格)"
+      "x": "*   [**1. Wi-Fi 6 Wireless Backup. Lightning Speed.**](h:1-Wi-Fi-6-Wireless-Backup-Lightning-Speed-)",
+      "z": "* [**1。 Wi-Fi 6 无线备份。闪电速度。**](h:1-Wi-Fi-6-无线-备份-闪电-速度-)"
      },
      {
       "t": "p",
-      "x": "*   [**Journey to Launch**](h:Journey-to-Launch)",
-      "z": "* [**启动之旅**](h:启动之旅)"
+      "x": "*   [**2. Zero manual operation. Totally Automatic.**](h:2-Zero-manual-operation-Totally-Automatic-)",
+      "z": "* [**2。零手动操作。完全自动。**](h:2-零手动操作-完全自动-)"
      },
      {
       "t": "p",
-      "x": "*   [**A Note from the Founder**](h:A-Note-from-the-Founder)",
-      "z": "* [**创始人的便条**](h:A-Note-from-the-Founder)"
+      "x": "*   [**3. No Cloud. 100% Local Storage.**](h:3-No-Cloud-100-Local-Storage-)",
+      "z": "* [**3。没有云。 100% 本地存储。**](h:3-No-Cloud-100-Local-Storage-)"
      },
      {
       "t": "p",
-      "x": "*   [**KidNet Team**](h:KidNet-Team)",
-      "z": "* [**KidNet 团队**](h:KidNet 团队)"
+      "x": "*   [**4. No Subscriptions. Pure Savings.**](h:4-No-Subscriptions-Pure-Savings-)",
+      "z": "* [**4。没有订阅。纯储蓄。**](h:4-无订阅-纯储蓄-)"
      },
      {
       "t": "p",
-      "x": "*   [**The KidNet Deep Dive**](h:The-KidNet-Deep-Dive)",
-      "z": "* [**KidNet 深度潜水**](h:The-KidNet-Deep-Dive)"
+      "x": "*   [**5. Swap Cards. Limitless Capacity.**](h:5-Swap-Cards-Limitless-Capacity-)",
+      "z": "* [**5。交换卡。无限容量。**](h:5-交换卡-无限容量-)"
      },
      {
       "t": "p",
-      "x": "*   [**Pricing Tiers**](h:Pricing-Tiers)",
-      "z": "* [**定价层级**](h:定价层级)"
+      "x": "*   [**6. AI Search.No Scrolling. Instant Finds.**](h:6-AI-Search-No-Scrolling-Instant-Finds-)",
+      "z": "* [**6。人工智能搜索。无滚动。即时查找。**](h:6-AI-搜索-无滚动-即时-查找-)"
      },
      {
       "t": "p",
-      "x": "*   [**Shipping Timeline**](h:Shipping-Timeline)",
-      "z": "* [**运送时间表**](h:运送时间表)"
+      "x": "*   [**7. Smart Albums. Zero Clutter.**](h:-7-Smart-Albums-Zero-Clutter-)",
+      "z": "* [**7。智能相册。零杂乱。**](h:-7-智能相册-零杂乱-)"
      },
      {
       "t": "p",
-      "x": "*   [**Risks**](https://www.kickstarter.com/projects/mykidnet/risks-and-challenges)",
-      "z": "* [**风险**](https://www.kickstarter.com/projects/mykidnet/risks-and-challenges)"
+      "x": "*   [**8. Direct Cable. Rapid Recovery.**](h:8-Direct-Cable-Rapid-Recovery-)",
+      "z": "* [**8。直连电缆。快速恢复。**](h:8-直接电缆-快速恢复-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Made for every kind of user.**](h:Made-for-every-kind-of-user-)",
+      "z": "* [**为各种用户而设计。**](h:为每种用户而设计-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Pocket-Sized.Anywhere-Ready.**](h:Pocket-Sized-Anywhere-Ready-)",
+      "z": "* [**口袋大小，随处可用。**](h:口袋大小，随处可用-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**What’s in the box.**](h:-What-s-in-the-box-)",
+      "z": "* [**盒子里有什么。**](h:-盒子里有什么-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Pick Your Plug Type in the Survey Post-Campaign.**](h:Pick-Your-Plug-Type-in-the-Survey-Post-Campaign-)",
+      "z": "* [**在活动后调查中选择您的插头类型。**](h:在活动后调查中选择您的插头类型-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Rewards.**](h:Rewards-)",
+      "z": "* [**奖励。**](h:奖励-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**How to pledge？**](h:How-to-pledge-)",
+      "z": "* [**如何质押？**](h:如何质押-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Timeline.**](h:Timeline-)",
+      "z": "* [**时间线.**](h:时间线-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Risks**](https://www.kickstarter.com/projects/nanodock/risks-and-challenges)",
+      "z": "* [**风险**](https://www.kickstarter.com/projects/nanodock/risks-and-challenges)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/nanodock/use-of-ai)",
+      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/nanodock/use-of-ai)"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/631/137/49e4147189a3dcaa1c723de825230630_original.png?fit=scale-down&origin=ugc&q=100&v=1792769724&width=680&sig=gyx%2F%2BWo3K4my%2FTcASMmuwxAJC1hBGp7ggEI5gQSi%2F%2Fc%3D"
+      "u": "https://i.kickstarter.com/assets/055/590/361/957540db8d2eaaee1b209e8bf541c821_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792518390&width=680&sig=aDMqxzgKLOg6UFdzLMMjj%2BTpIYEkBfWTd80o0sMSp1I%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/952/683/da3423824b42f8fec0b343fe1a1d58df_original.png?fit=scale-down&origin=ugc&q=100&v=1795107998&width=680&sig=g2sfYFNY1B3lOwcEokGrcwbJaZG4IePpnCIIur0XKOY%3D"
+      "u": "https://i.kickstarter.com/assets/055/933/662/2e0704e6b48a9ce29ab746672eea2d32_original.JPG?fit=scale-down&origin=ugc&q=92&v=1794981710&width=680&sig=McNaj1NY%2FN9zdqJtm7rz6hJR79VePjFXTe9E1tFOodg%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/113/123/8bfb65fb541b297ad85dfba4841ff618_original.GIF?fit=scale-down&origin=ugc&q=92&v=1789370400&width=680&sig=sKsOT9M9bHRrwRRnmMSqpbapIvqN2gDjtafsIrbfpIc%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/064/444/298514698178f334971837e587f7d4eb_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796110371&width=680&sig=K0ttIykGC0LaGnDowZU2GN2QNXLaMG8HekCop54EmyU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/799/292/04566d84abf0e52a601ed0e6160c52fe_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793952346&width=680&sig=M6b8jg2UVCPdF7KyIpv8yfgWPkr9UYWazgYxqhQlfxY%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/054/661/306/1c1b8eefe070408439d93bc1f743501b_original.jpg?fit=scale-down&origin=ugc&q=92&v=1785913240&width=680&sig=t0%2BKJh0Bmxp6ovX5fRj2o7uM4shb1J18DCwK2eNkdhw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/735/767/d94cbb87065720224cd0d5f3edc8703d_original.gif?fit=scale-down&origin=ugc&q=92&v=1793543259&width=680&sig=MFlJKDa1LvWq9oFXTQs%2B7A2ZYPBV18bYtqam%2FYcWVbU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/999/669/2a1e97b654d954b4a0ba48f53d05a13d_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795538628&width=680&sig=oNYWnd4qdbBMjatD4aRCl7N5bOkOpJZ5EqkyyQBOVI0%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/999/711/cdae724622f2d04f1e6e7bb12d399212_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795538835&width=680&sig=Iztrum10a4qAhd9vzTK5kZYioFlBc7HmXiDGT%2FrC84E%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/605/750/cb059659b888ed16bc40351aaa84f6b2_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792604629&width=680&sig=iWNpPTe0dRwP2saXwaxBZMItyHFIUnZwHaGF5zX%2F5co%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/586/387/09e9eb8b00b4c47183814b76789967fb_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792501339&width=680&sig=yoTjsdFQ106qs0s0kSkv49sld5KUE446CP08WDTC2kc%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/605/757/f541e5c00106cda48ee6579f5ae66597_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792604649&width=680&sig=jpgYpqoPwBw6fjeHd18PerSD9bC%2FXp3gGtqOX4J7HCM%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/573/567/ca70589d30ab1fd890ce37b93348c2b2_original.gif?fit=scale-down&origin=ugc&q=92&v=1792430396&width=680&sig=LZvZVnPXXKckaiI6uBFNjnBhvsMhP9wrB3SehRUsOBs%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/605/763/ffe139338b9c2c83b5017dfe5b0c61a1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792604670&width=680&sig=84XuWvGVruOdSrD0ESlET64VFpyC3siI2A%2FFZFPi%2F7g%3D"
      },
      {
       "t": "p",
-      "x": "KidNet started as a family project by Noah, an uncle who set out to create a fun, safe digital space for his nephews. It's grown beyond everyone's wildest dreams, with nearly 40,000 amazing families now on the waitlist!",
-      "z": "KidNet 最初是诺亚 (Noah) 的一个家庭项目，诺亚是一位叔叔，他致力于为他的侄子们创建一个有趣、安全的数字空间。它的发展超出了每个人最疯狂的梦想，现在有近 40,000 个令人惊叹的家庭在候补名单上！"
+      "x": "You’re All Set!",
+      "z": "一切就绪！"
      },
      {
       "t": "p",
-      "x": "KidNet is a safe, offline mini-internet for kids. It creates its own private Wi-Fi network, so you can connect up to 4 devices you already own, like tablets, phones, laptops, or desktops. Kids can explore websites, discover educational content, play games, create, and have fun together, all within a self-contained digital environment.",
-      "z": "KidNet 是一个专为儿童打造的安全、离线的迷你互联网。它创建自己的专用 Wi-Fi 网络，因此您最多可以连接 4 台已有的设备，例如平板电脑、手机、笔记本电脑或台式机。孩子们可以在一个独立的数字环境中探索网站、发现教育内容、玩游戏、创造并一起享受乐趣。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/953/871/c3c09cb5ec3608c1596a2278782ddf75_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795114520&width=680&sig=ozwhOKzZXYA9l5HrAKLwNeE7uZNcFswyawz%2Bulgt%2F%2Bg%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/952/687/bbb1e3a73b4aea158f6cb390aee0d896_original.png?fit=scale-down&origin=ugc&q=100&v=1795108023&width=680&sig=3YvfRqJvxHLwaMjoZEFNGsdGgPlYWaJSkqERh2BAqmE%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/631/150/6e3e2afb85db8b59e468a4c637970601_original.png?fit=scale-down&origin=ugc&q=100&v=1792769800&width=680&sig=6LV88alPjn%2BjjmNbrT%2Bdwbv8xWMlkqwLGDgVuGLQlRc%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/662/791/5a7b7755025c5e5254e7b372041c4251_original.png?fit=scale-down&origin=ugc&q=100&v=1793030765&width=680&sig=3eaNRrTuPmCC12wrQBl5ldbFCyfA1t0U42MsrRwA6LA%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/113/905/82a70f9b05ec186562a278275b9d6655_original.png?fit=scale-down&origin=ugc&q=100&v=1796579475&width=680&sig=kcfvjPxwm7utofNxcTuoRWYISsIUWYWof6f9FJe1p04%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/631/147/c5818941206aa1919ce106af0e74b6cb_original.png?fit=scale-down&origin=ugc&q=100&v=1792769778&width=680&sig=7AjVUf2wMzcypmPLKu5ShnqULdbhVkZpPr88P5A5ArU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/662/793/c68304998e5fe31e02187ac07e72aa6b_original.png?fit=scale-down&origin=ugc&q=100&v=1793030772&width=680&sig=%2FPQb4XF9JDfLNx779%2F1Wu%2FRTEzL%2BVcq4uKp41N05tFg%3D"
+      "x": "Now it’s time to choose your reward and welcome effortless, wireless backup into your daily routine.",
+      "z": "现在是时候选择您的奖励并欢迎轻松的无线备份进入您的日常生活。"
      },
      {
       "t": "p",
-      "x": "KidNet is organized into four sections: Explore, Learn, Play, and Create, inspired by the ways kids naturally engage with the world. Inside, they'll find an interconnected web of kid-friendly websites, educational content, games, creative tools, and little bits of magic tucked throughout. Kids can explore independently or share the fun with other parent-approved users within range of the same KidNet. With the ability to add custom content via USB, the world inside KidNet can be as expansive as your imagination.",
-      "z": "KidNet 分为四个部分：探索、学习、玩耍和创造，其灵感来自于孩子们与世界自然互动的方式。在里面，他们会发现一个由儿童友好网站、教育内容、游戏、创意工具和小魔法组成的互连网络。孩子们可以独立探索或与同一 KidNet 范围内的其他家长认可的用户分享乐趣。凭借通过 USB 添加自定义内容的能力，KidNet 内部的世界可以像您的想象一样广阔。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/952/004/b177f3cda8ff66733b029d2ae5b92a70_original.webp?fit=scale-down&origin=ugc&q=92&v=1795104299&width=680&sig=lyHTUbCN5cN%2F8J%2B8cWOIhplIy%2B6e%2BabLkv0XOjIXuek%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/952/000/57e97491edc63e91942006a7b945d283_original.webp?fit=scale-down&origin=ugc&q=92&v=1795104292&width=680&sig=Cl9uOlq%2FIv%2FSaOWJLgrH7MQWke0PXKhrPRWP%2Bz%2BasbU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/951/997/1f0bd85ecdce47e4990063f5fb109996_original.webp?fit=scale-down&origin=ugc&q=92&v=1795104282&width=680&sig=jaflVA7sZLwbgg2yve5NGrWqvUK2Eq%2FCve7TDlkLIdc%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/951/996/00938b07f44cc515526c8e240753400c_original.webp?fit=scale-down&origin=ugc&q=92&v=1795104258&width=680&sig=9qfnl1bS27ubxJ%2FC9J2%2F2YjXzZscoYJyyht2t5PwUk4%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/952/662/d801f7100e89fa1bc7c0b8c276b729bc_original.png?fit=scale-down&origin=ugc&q=100&v=1795107867&width=680&sig=EHL%2BdmS3PmN6vVB0YJgX3Epj%2BJBbXRx8kcWsHnr0o0s%3D"
+      "x": "🎁 A Little Surprise for You!",
+      "z": "🎁 给你一个小惊喜！"
      },
      {
       "t": "p",
-      "x": "Grown-ups are exhausted by the demands of managing online safety, parental controls, and screen time battles. Meanwhile, kids simply want the freedom to explore, learn, play, and create. No ads. No addictive algorithms. No strangers. No subscriptions. No data selling. No third-party tracking. Parents and kids alike tell us KidNet is the solution they’ve been waiting for.",
-      "z": "成年人对管理在线安全、家长控制和屏幕时间之争的要求感到疲惫不堪。与此同时，孩子们只是想要自由地探索、学习、玩耍和创造。没有广告。没有令人上瘾的算法。没有陌生人。没有订阅。没有数据出售。没有第三方跟踪。家长和孩子都告诉我们 KidNet 是他们一直在等待的解决方案。"
+      "x": "To say a massive thank you, the first 500 backers will get a FREE 3D-printed Micro SD Card Case with their NanoDock.",
+      "z": "为了表示衷心的感谢，前 500 名支持者将免费获得一个带有 NanoDock 的 3D 打印微型 SD 卡盒。"
      },
      {
       "t": "p",
-      "x": "KidNet is a compact local server that creates its own private Wi-Fi network, no internet connection required. Up to four users can connect simultaneously using compatible tablets, laptops, or smartphones. Software updates can be installed fully via USB or by briefly connecting KidNet to your router with an Ethernet cable.",
-      "z": "KidNet 是一个紧凑的本地服务器，可创建自己的专用 Wi-Fi 网络，无需互联网连接。最多四个用户可以使用兼容的平板电脑、笔记本电脑或智能手机同时连接。软件更新可以通过 USB 完全安装，也可以通过以太网电缆将 KidNet 短暂连接到路由器来安装。"
-     },
-     {
-      "t": "p",
-      "x": "Hardware projects come with challenges, especially when moving into production. We're keeping a close eye on manufacturing, parts availability, software issues, and shipping timelines. We've spent the past year building and refining KidNet, but we know unexpected things can happen. If they do, we'll be upfront, keep you updated, and do our best to get KidNet into your hands as promised.",
-      "z": "硬件项目面临着挑战，尤其是在投入生产时。我们密切关注制造、零件可用性、软件问题和运输时间表。我们在过去的一年里一直在构建和完善 KidNet，但我们知道意外的事情可能会发生。如果他们这样做，我们将提前通知您最新情况，并尽最大努力按照承诺将 KidNet 交到您手中。"
-     },
-     {
-      "t": "p",
-      "x": "*   [![Image 60: user avatar](https://i.kickstarter.com/assets/042/551/309/c935cad6d3d8fc9c5dcf96a5de4bbe16_original.png?anim=false&fit=cover&height=80&origin=ugc&q=92&v=1696408057&width=80&sig=sAhMvkQ74wWsgtlIA8FToYKWUD2%2FDhdeJfQ8COKFfJs%3D)](https://www.kickstarter.com/profile/flipper-devices) Open Linux Multi-tool based on a powerful ARM processor. Network toolkit expandable with modules.",
-      "z": "* [！[图片60：用户头像](https://i.kickstarter.com/assets/042/551/309/c935cad6d3d8fc9c5dcf96a5de4bbe16_original.png?anim=false&fit=cover&height=80&origin= ugc&q=92&v=1696408057&width=80&sig=sAhMvkQ74wWsgtlIA8FToYKWUD2%2FDhdeJfQ8COKFfJs%3D)](https://www.kickstarter.com/profile/flipper-devices)基于强大的 ARM 处理器的开放式 Linux 多功能工具。网络工具包可通过模块进行扩展。"
-     },
-     {
-      "t": "p",
-      "x": "*   [![Image 61: user avatar](https://i.kickstarter.com/assets/038/266/112/6811a56c7caaf1747f8e41e7fc0b1fcd_original.png?anim=false&fit=cover&height=80&origin=ugc&q=92&v=1660564413&width=80&sig=lQkk1u%2FzO%2BOcqkqNiC1rTT1rp49gt%2Bp%2F6T37R%2BqHhEQ%3D)](https://www.kickstarter.com/profile/keeb) Best-sounding wireless mechanical keyboard for work & gaming: 10000 mAh battery, 17.4mm front height and 8kHz wired & wireless polling.",
-      "z": "* [！[图片61：用户头像](https://i.kickstarter.com/assets/038/266/112/6811a56c7caaf1747f8e41e7fc0b1fcd_original.png?anim=false&fit=cover&height=80&origin =ugc&q=92&v=1660564413&width=80&sig=lQkk1u%2FzO%2BOcqkqNiC1rTT1rp49gt%2Bp%2F6T37R%2BqHhEQ%3D)](https://www.kickstarter.com/profile/keeb)适合工作和游戏的最佳音质无线机械键盘：10000 mAh 电池、17.4 毫米前端高度和 8kHz 有线和无线轮询。"
-     },
-     {
-      "t": "p",
-      "x": "*   [![Image 62: user avatar](https://i.kickstarter.com/assets/046/867/196/c4314dff43621d8eecf0a65aa5d0ba32_original.png?anim=false&fit=cover&height=80&origin=ugc&q=92&v=1728887525&width=80&sig=QxZP%2BnEMxZBnsil22SJ4VH3OPczcOrBXxRcjhp3JqJg%3D)](https://www.kickstarter.com/profile/magpietech) Splits Into 4 Lights|2K Lumens|Flashlight+Lantern|Shadowless Light|0.09lb Per Cube|3 Color Temps|IP54 Cradle|12H Runtime|Tripod Mount",
-      "z": "* [！[图片62：用户头像](https://i.kickstarter.com/assets/046/867/196/c4314dff43621d8eecf0a65aa5d0ba32_original.png?anim=false&fit=cover&height=80&origi n=ugc&q=92&v=1728887525&width=80&sig=QxZP%2BnEMxZBnsil22SJ4VH3OPczcOrBXxRcjhp3JqJg%3D)](https://www.kickstarter.com/profile/magpietech)分成 4 盏灯|2K 流明|手电筒+灯笼|无影灯|每立方体 0.09 磅|3 色温|IP54 底座|12 小时运行时间|三脚架安装"
-     },
-     {
-      "t": "p",
-      "x": "*   [![Image 63: user avatar](https://i.kickstarter.com/assets/051/148/043/7fafc9000817a1e9acb0b728de7b0489_original.jpeg?anim=false&fit=cover&height=80&origin=ugc&q=92&v=1759844315&width=80&sig=Ul9Uk2TaB8z9jJw76T3L9joO0g3ecJXMt%2B5l%2FOki%2F%2Bw%3D)](https://www.kickstarter.com/profile/brickboy) The kit that turns your LEGO® PlayStation™ into a playable console 🎮",
-      "z": "* [！[图片63：用户头像](https://i.kickstarter.com/assets/051/148/043/7fafc9000817a1e9acb0b728de7b0489_original.jpeg?anim=false&fit=cover&height=80&origin =ugc&q=92&v=1759844315&width=80&sig=Ul9Uk2TaB8z9jJw76T3L9joO0g3ecJXMt%2B5l%2FOki%2F%2Bw%3D)](https://www.kickstarter.com/profile/brickboy)该套件可将您的 LEGO® PlayStation™ 变成可玩的游戏机 🎮"
+      "x": "It's our custom companion accessory for your infinite storage expansion.If you grab a 2-pack or 3-pack tier, we’ll throw in 2 or 3 matching cases so everyone in the family has their own.To keep things green and minimal, they will arrive in simple, packaging-free form—no bulky retail boxes.",
+      "z": "这是我们为您的无限存储扩展定制的配套配件。如果您选择 2 件装或 3 件装，我们将提供 2 或 3 个配套的盒子，这样家里的每个人都有自己的。为了保持绿色和简约，它们将以简单、无包装的形式到达，没有笨重的零售盒。"
      }
     ]
    }
