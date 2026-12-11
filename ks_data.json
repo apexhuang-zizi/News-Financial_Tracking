@@ -1,263 +1,11 @@
 [
  {
   "date": "2026-12-11",
-  "generatedAt": "2026-12-11T22:59:01+07:00",
+  "generatedAt": "2026-12-11T23:30:59+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
   "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
-  "poolSize": 24,
+  "poolSize": 40,
   "projects": [
-   {
-    "id": 368265392,
-    "name": "Flipper One — Open Linux Multi-tool",
-    "blurb": "Open Linux Multi-tool based on a powerful ARM processor. Network toolkit expandable with modules.",
-    "url": "https://www.kickstarter.com/projects/flipper-devices/flipper-one",
-    "category": "Gadgets",
-    "creator": "Flipper Devices Inc.",
-    "location": "Claymont, DE",
-    "country": "the United States",
-    "currency": "USD",
-    "currencySymbol": "$",
-    "goal": 300000.0,
-    "pledged": 22747906.0,
-    "usdPledged": "22747906.0",
-    "goalUsd": 300000.0,
-    "percentFunded": 7582.635333333333,
-    "backers": 36691,
-    "deadline": 1797523230,
-    "launchedAt": 1794931230,
-    "staffPick": true,
-    "sources": [
-     "Technology 热门"
-    ],
-    "kwHits": [],
-    "score": 0.7589,
-    "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [
-     {
-      "id": 11532338,
-      "price": 359.0,
-      "title": "Flipper One — Pre-order Special",
-      "desc": "Exclusive price for Pre-order coupon holders only\\n35% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 12677,
-      "limit": null,
-      "remaining": null,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498029,
-      "price": 399.0,
-      "title": "Flipper One — Kickstarter Special",
-      "desc": "Limited Kickstarter Special Price\\n25% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 7761,
-      "limit": 15000,
-      "remaining": 7239,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498062,
-      "price": 759.0,
-      "title": "Ultimate Bundle — F1 + 5G + SDR + LoRa",
-      "desc": "Limited Early Bird Price\\n35% Off Estimate Retail Price\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 9356,
-      "limit": null,
-      "remaining": null,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     }
-    ],
-    "rewardsTotal": 18,
-    "tiersDate": "2026-12-10",
-    "tiersCarried": "2026-12-10",
-    "cues": [],
-    "vttLang": "",
-    "story": [
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/902/255/99337c9b488ecc4bcd7d07b716b4056a_original.png?fit=scale-down&origin=ugc&q=92&v=1794775271&width=1360&sig=jHtMUndCvyiUt5gIDaWJoM49ylro3cpr1UD05Q%2BVK0M%3D"
-     },
-     {
-      "t": "p",
-      "x": "Flipper One runs on completely open-source Linux firmware with a mainline kernel. This means full compatibility with the latest kernel versions:",
-      "z": "Flipper One 在带有主线内核的完全开源 Linux 固件上运行。这意味着与最新内核版本完全兼容："
-     },
-     {
-      "t": "p",
-      "x": "*   Mainline Linux kernel support — full support in upstream Linux kernel.",
-      "z": "* 主线 Linux 内核支持 — 上游 Linux 内核的完全支持。"
-     },
-     {
-      "t": "p",
-      "x": "*   No binary blobs — no proprietary code or binaries in the boot process.",
-      "z": "* 无二进制 blob — 启动过程中没有专有代码或二进制文件。"
-     },
-     {
-      "t": "p",
-      "x": "*   No vendor-locked BSP — free from outdated vendor board support packages.",
-      "z": "* 无供应商锁定的 BSP — 不受过时的供应商板支持包的影响。"
-     },
-     {
-      "t": "p",
-      "x": "Our goal is to create a fully upstream-supported ARM computer that never becomes outdated, along with a well-documented platform giving the community maximum freedom to customize. To pull this off, we've [partnered with the Collabora team](https://www.collabora.com/news-and-blog/news-and-events/collabora-flipper-opening-up-the-rk3576.html), well-known contributors to the Linux kernel.",
-      "z": "我们的目标是创建一款完全受上游支持且永不过时的 ARM 计算机，以及一个文档齐全的平台，为社区提供最大程度的定制自由。为了实现这一目标，我们与 Collabora 团队合作，他们是 Linux 内核的知名贡献者。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/911/480/9372a396ea4d5c60f05c052021cb6d50_original.png?fit=scale-down&origin=ugc&q=92&v=1794842482&width=1360&sig=A36jIviJJ2akw1NB2jc8GI62kYgwJ0NB7OEKqVNGKno%3D"
-     },
-     {
-      "t": "p",
-      "x": "*   Layer 0 (Zero) — Offline point-to-point access-control protocols: NFC, low-frequency RFID, Sub-1 GHz radio, Infrared, wired protocols like iButton, UART, SPI, I2C. Based on a low-power microcontroller.",
-      "z": "* 第 0 层（零）— 离线点对点访问控制协议：NFC、低频 RFID、Sub-1 GHz 无线电、红外、有线协议，如 iButton、UART、SPI、I2C。基于低功耗微控制器。"
-     },
-     {
-      "t": "p",
-      "x": "*   Layer 1 (One) — Everything that's IP-connected: Wi-Fi, Ethernet, 5G, and satellite. It's all about networking, data transfer, and high-performance computing. An open Linux toolkit running on powerful hardware, enough computing power to handle SDR and local AI.",
-      "z": "* 第 1 层（一）- IP 连接的一切：Wi-Fi、以太网、5G 和卫星。这一切都与网络、数据传输和高性能计算有关。一个开放的Linux工具包，运行在强大的硬件上，有足够的计算能力来处理SDR和本地AI。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/987/264/c228665f0793c9caef7f02f1204a9b70_original.png?fit=scale-down&origin=ugc&q=92&v=1795457241&width=1360&sig=lC76q1PEDaS%2Fsx%2FHJBeew6jWBPCrD%2B5mCeMXCLlGAOg%3D"
-     },
-     {
-      "t": "p",
-      "x": "So they're not \"newer\" and \"older\" generations of the same product. Flipper One doesn't replace Flipper Zero — they're different categories of devices. Comparing them directly would be like comparing a hammer to a screwdriver.",
-      "z": "因此它们不是同一产品的“新”和“旧”代。 Flipper One 不会取代 Flipper Zero——它们是不同类别的设备。直接比较它们就像将锤子与螺丝刀进行比较一样。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/902/061/980de2280d8e1e8f2296c7710af621fd_original.png?fit=scale-down&origin=ugc&q=92&v=1794773449&width=1360&sig=0iCfR7Fe5ubqCufZd9Fmhm4PKLl9vrxusBusKY5AsNI%3D"
-     },
-     {
-      "t": "p",
-      "x": "*   Low-power MCU (Raspberry Pi RP2350) — manages LCD display, buttons, power and controls system boot stages.",
-      "z": "* 低功耗 MCU (Raspberry Pi RP2350) — 管理 LCD 显示屏、按钮、电源并控制系统启动阶段。"
-     },
-     {
-      "t": "p",
-      "x": "*   High-performance CPU (Rockchip RK3576) — runs Linux kernel and user apps, and manages high-speed peripheral interfaces: Ethernet, Wi-Fi, PCIe, USB, HDMI, etc.",
-      "z": "* 高性能 CPU (Rockchip RK3576) — 运行 Linux 内核和用户应用程序，并管理高速外围接口：以太网、Wi-Fi、PCIe、USB、HDMI 等。"
-     },
-     {
-      "t": "p",
-      "x": "The idea behind the [2-processor architecture](https://docs.flipper.net/one/mcu-firmware/architecture) is to make Flipper One a fully standalone device that remains operational even if the user completely breaks the Linux system. It allows to recover OS without needing an external computer or additional software.",
-      "z": "[2 处理器架构](https://docs.flipper.net/one/mcu-firmware/architecture) 背后的想法是使 Flipper One 成为一款完全独立的设备，即使用户完全破坏 Linux 系统也能保持运行。它允许恢复操作系统，而无需外部计算机或其他软件。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/915/674/a30eb9086c681f47ece3e6996576f18b_original.png?fit=scale-down&origin=ugc&q=92&v=1794862501&width=1360&sig=IFfnAv6uAdS8c4c3j0ho8LpToRdqbIRBa2GAJFaeLDo%3D"
-     },
-     {
-      "t": "p",
-      "x": "Connect Flipper One to a laptop with a single USB-C cable to get SSH console access and charge the device at the same time. No extra adapters are needed for Linux console access or power — Flipper One can simultaneously emulate a USB network adapter, a serial (COM port), or disk device.![Image 8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)",
-      "z": "使用一根 USB-C 电缆将 Flipper One 连接到笔记本电脑，以访问 SSH 控制台并同时为设备充电。 Linux 控制台访问或电源不需要额外的适配器 - Flipper One 可以同时模拟 USB 网络适配器、串行（COM 端口）或磁盘设备。！[图片8](https://i.kickstarter.com/assets/055/915/013/b36f023ae1f0579f18e918885b6d21ce_original.jpg?fit=scal e-down&origin=ugc&q=92&v=1794859211&width=1360&sig=y6mWufNb1H5cJeEzqLFRFm%2Bq4O%2Bze3PFFrDrUqXCzLo%3D)"
-     },
-     {
-      "t": "p",
-      "x": "*   Power IN/OUT — the USB-C1 port supports 5–20 V Power Delivery and can charge Flipper One or power your laptop.",
-      "z": "* 电源输入/输出 — USB-C1 端口支持 5–20 V 供电，可为 Flipper One 充电或为笔记本电脑供电。"
-     },
-     {
-      "t": "p",
-      "x": "*   Device Emulation — the same port also emulates a USB network adapter, serial device, or disk drive. All at speeds of up to 5 Gbps.",
-      "z": "* 设备仿真 — 同一端口还可以仿真 USB 网络适配器、串行设备或磁盘驱动器。全部速度高达 5 Gbps。"
-     },
-     {
-      "t": "p",
-      "x": "Connect Flipper One to an external display using a single USB Type-C cable and get a full desktop experience. ![Image 9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=scale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)",
-      "z": "使用一根 USB Type-C 电缆将 Flipper One 连接到外部显示器，并获得完整的桌面体验。 ![图片9](https://i.kickstarter.com/assets/055/923/658/b9093058f1922391792bcb0d1025bbd6_original.png?fit=sc ale-down&origin=ugc&q=92&v=1794914956&width=1360&sig=ReYnTcSZBGfwNJG0M2AfTDJnHCQlsFHwcucui878umE%3D)"
-     },
-     {
-      "t": "p",
-      "x": "*   USB DisplayPort Alt Mode — video output at 4K@120Hz to an external display over a single USB-C cable.",
-      "z": "* USB DisplayPort Alt 模式 — 通过单根 USB-C 电缆以 4K@120Hz 的视频输出到外部显示器。"
-     },
-     {
-      "t": "p",
-      "x": "*   USB Host + Charging — connect peripherals such as a keyboard and mouse through your monitor’s USB hub while charging Flipper One over the same cable.",
-      "z": "* USB 主机 + 充电 — 通过显示器的 USB 集线器连接键盘和鼠标等外围设备，同时通过同一根电缆为 Flipper One 充电。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/915/690/7612ccda161b085bf24c666608a2241f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794862528&width=1360&sig=tvdavX45lTwQLhI%2F81PTf9XGRb7UzBeozjtZFjTu7jo%3D"
-     },
-     {
-      "t": "p",
-      "x": "We wanted to make alternative firmware development for Flipper One easier. You can debug and perform a full system recovery through the same primary USB-C port (USB-C1). For most development tasks, you won't need a separate debugger.",
-      "z": "我们希望让 Flipper One 的替代固件开发变得更加容易。您可以通过同一主 USB-C 端口 (USB-C1) 调试并执行完整系统恢复。对于大多数开发任务，您不需要单独的调试器。"
-     },
-     {
-      "t": "p",
-      "x": "Using the USB-C1 port, you can access the debug console & BOOTSEL mode for recovering the RP2350 MCU, and MaskROM mode for recovering the RK3576 CPU.",
-      "z": "使用USB-C1端口，您可以访问调试控制台和BOOTSEL模式以恢复RP2350 MCU，以及MaskROM模式以恢复RK3576 CPU。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/901/972/341f390c1a8ba3223e116fca20bf2bfc_original.png?fit=scale-down&origin=ugc&q=92&v=1794772827&width=1360&sig=jFoa1SGS2UeM9kAeM7nlXo5OpxMjEP6C%2BUgbDhRdbm4%3D"
-     },
-     {
-      "t": "p",
-      "x": "*   2× Gigabit Ethernet— two independent WAN/LAN ports, each running at 1 Gbps. Can be used for a transparent bridge, MitM sniffing, and more.",
-      "z": "* 2 个千兆位以太网 — 两个独立的 WAN/LAN 端口，每个端口以 1 Gbps 运行。可用于透明桥、MitM 嗅探等。"
-     },
-     {
-      "t": "p",
-      "x": "*   Wi-Fi 6E— based on the MT7921AUN chipset with monitor mode support. Covers 2.4/5/6 GHz bands and can run as both a Wi-Fi Client (STA) and a Hotspot (AP).",
-      "z": "* Wi-Fi 6E — 基于 MT7921AUN 芯片组，支持监控模式。覆盖 2.4/5/6 GHz 频段，可作为 Wi-Fi 客户端 (STA) 和热点 (AP) 运行。"
-     },
-     {
-      "t": "p",
-      "x": "*   Cellular modem— 5G or LTE modem via the M.2 expansion module, with support for external antennas. Accepts a physical Nano SIM (4FF) and eSIM.",
-      "z": "* 蜂窝调制解调器 — 通过 M.2 扩展模块的 5G 或 LTE 调制解调器，支持外部天线。接受物理 Nano SIM (4FF) 和 eSIM。"
-     },
-     {
-      "t": "p",
-      "x": "*   USB Ethernet— up to 5 Gbps emulated over USB-C. Connect your laptop or smartphone via a USB cable to add an extra network interface. Works via USB CDC-NCM, so no drivers are required.",
-      "z": "* USB 以太网 — 通过 USB-C 模拟高达 5 Gbps。通过 USB 电缆连接您的笔记本电脑或智能手机以添加额外的网络接口。通过 USB CDC-NCM 工作，因此无需驱动程序。"
-     },
-     {
-      "t": "p",
-      "x": "Out of the box, Flipper One can work as a gateway to any network, a multi-hotspot bridge, an inline Ethernet sniffer, a USB Wi-Fi/Ethernet adapter for a PC or phone.",
-      "z": "Flipper One 开箱即用，可以用作任何网络的网关、多热点桥接器、内联以太网嗅探器、PC 或手机的 USB Wi-Fi/以太网适配器。"
-     },
-     {
-      "t": "p",
-      "x": "Analyze wired and wireless IP networks: discover active hosts, scan for open ports and services, detect network attacks and report anomalies. Flipper One comes with built-in apps for network analysis, mapping network topology, and detecting host misconfigurations.![Image 13](https://i.kickstarter.com/assets/055/901/978/c2894be981d98c00ee8d0a063b05ceb1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794772894&width=1360&sig=b8%2BQACZj70PNfVrKKT0uzYmMNTfFCY8OEM1kvDS5CGM%3D)It can also identify vulnerable and outdated services, act as a honeypot to detect network scanning activity, and save the results as exportable reports.",
-      "z": "分析有线和无线 IP 网络：发现活动主机、扫描开放端口和服务、检测网络攻击并报告异常情况。 Flipper One 附带用于网络分析、映射网络拓扑和检测主机错误配置的内置应用程序。！[图片13](https://i.kickstarter.com/assets/055/901/978/c2894be981d98c00ee8d0a063b05ceb1_original.jpg?fit=sca le-down&origin=ugc&q=92&v=1794772894&width=1360&sig=b8%2BQACZj70PNfVrKKT0uzYmMNTfFCY8OEM1kvDS5CGM%3D)It还可以识别易受攻击和过时的服务，充当蜜罐来检测网络扫描活动，并将结果保存为可导出的报告。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/901/981/e9933d565eed1456387079c4b7480e32_original.png?fit=scale-down&origin=ugc&q=92&v=1794772918&width=1360&sig=sAAsgFnt5lqfzHEe6qLvDjFHhbrpG5eiyhhZ2uuaaW4%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/901/988/3a5dc5623f3902d1cf39a5838f1b954e_original.png?fit=scale-down&origin=ugc&q=92&v=1794772976&width=1360&sig=4f3ZFB3tpYpntQQ5inDk0YhsGBkQ9MLhbnwPQrINdDY%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/913/464/bd70b762861f1c416784cdc94cbafddc_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794852348&width=680&sig=9sAlCmmbz8GzI6X2uGN7SY12E32HLABNYD0NXKDDnN0%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/902/006/b504bda05a8841369f36fcbe2bf2cf3d_original.png?fit=scale-down&origin=ugc&q=92&v=1794773088&width=1360&sig=fp1LTMS%2Bw27uowCS%2FPLBWE4%2FRpzcvWxORcICa1Ml7hw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/911/964/c57d4460e6c683fac98935ae05197102_original.png?fit=scale-down&origin=ugc&q=92&v=1794845396&width=1360&sig=oQWsYSMJbbwLDs1l2VIfkPt2I4By9W5cuuCIA1RbY1Y%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/911/967/a64e6607fb5375c880cc623b4f9778e9_original.png?fit=scale-down&origin=ugc&q=92&v=1794845421&width=1360&sig=%2BXUCsqPSffEqa%2F8b7U5c9d6dx3s%2FakQVQ%2FhP%2BSR8afQ%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/902/072/cb069f204af3ad0b863eca2e387a6a49_original.png?fit=scale-down&origin=ugc&q=92&v=1794773580&width=1360&sig=2e2e9GxKM5tie8kda0U2OU0TP9x0r0YFPXLOIWQ9Ni0%3D"
-     }
-    ]
-   },
    {
     "id": 1114943611,
     "name": "Interface Ring: Your Agents, Memory, Health and Sleep.",
@@ -279,25 +27,26 @@
     "launchedAt": 1794330338,
     "staffPick": true,
     "sources": [
+     "Hardware 热门",
      "Technology 热门"
     ],
     "kwHits": [
      "ai",
      "voice"
     ],
-    "score": 0.6994,
+    "score": 0.8661,
     "coverRemote": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794479140&width=1024&sig=UyS8SPLXyzmBY%2F9PRysXGpHgxxhcWCnbmpytFMtf8j0%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1796947209-uZ9paQmIGIEt0bA8NG124zYUtAJNLIQ4MCu4dbfTXxY%3D/projects/5413240/video-1476329-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796947209-uZ9paQmIGIEt0bA8NG124zYUtAJNLIQ4MCu4dbfTXxY%3D/projects/5413240/video-1476329-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11519924,
       "price": 99.0,
       "title": "Founding Member: Ring + 3 months",
       "desc": "Save 69% | Founding Member · Waitlist only, first 24 hours → One Interface ring in your size, with its charging case and 3 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
-      "backers": 1279,
+      "backers": 1278,
       "limit": 1350,
-      "remaining": 71,
+      "remaining": 72,
       "eta": 1798761600,
       "shipping": "unrestricted"
      },
@@ -306,9 +55,9 @@
       "price": 159.0,
       "title": "Early Bird: Ring + 3 months",
       "desc": "Save 51% | Early Bird → One Interface ring in your size, with its charging case and 3 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
-      "backers": 2826,
-      "limit": 2850,
-      "remaining": 24,
+      "backers": 2989,
+      "limit": 3000,
+      "remaining": 11,
       "eta": 1801440000,
       "shipping": "unrestricted"
      },
@@ -317,16 +66,16 @@
       "price": 249.0,
       "title": "Early Bird: Ring + HumanPods + 6 months",
       "desc": "Save 54% | Early Bird → One Interface ring with its charging case, HumanPods, and 6 months of Membership. After the campaign, manage your order via Backer Tools: choose your ring size and color, add extras, and update shipping details.",
-      "backers": 508,
-      "limit": 520,
-      "remaining": 12,
+      "backers": 529,
+      "limit": 540,
+      "remaining": 11,
       "eta": 1801440000,
       "shipping": "unrestricted"
      }
     ],
     "rewardsTotal": 13,
-    "tiersDate": "2026-12-10",
-    "tiersCarried": "2026-12-10",
+    "tiersDate": "2026-12-11",
+    "tiersCarried": "",
     "cues": [
      [
       0.0,
@@ -436,7 +185,7 @@
      [
       43.31,
       45.41,
-      "It works for you. Hold the button and"
+      "它适合你。按住按钮并"
      ],
      [
       45.41,
@@ -446,7 +195,7 @@
      [
       47.51,
       48.31,
-      "you're diving."
+      "你在潜水。"
      ],
      [
       48.31,
@@ -461,7 +210,7 @@
      [
       52.31,
       54.6,
-      "But it goes further.界面控制"
+      "但它更进一步。界面控制"
      ],
      [
       54.6,
@@ -687,232 +436,95 @@
     "vttLang": "zh",
     "story": [
      {
-      "t": "p",
-      "x": "*   [**No Subscription needed**](h:No-Subscription-needed)",
-      "z": "* [**无需订阅**](h:无需订阅)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**How it works**](h:How-it-works)",
-      "z": "* [**工作原理**](h:工作原理)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Health and sleep**](h:Health-and-sleep)",
-      "z": "* [**健康与睡眠**](h:健康与睡眠)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Dictation and AI agents**](h:Dictation-and-AI-agents)",
-      "z": "* [**听写和人工智能代理**](h:听写和人工智能代理)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Notes and meetings**](h:Notes-and-meetings)",
-      "z": "* [**笔记和会议**](h:笔记和会议)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**HumanPods**](h:HumanPods)",
-      "z": "* [**HumanPods**](h:HumanPods)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Rewards**](h:Rewards)",
-      "z": "* [**奖励**](h:奖励)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**The ring**](h:The-ring)",
-      "z": "* [**戒指**](h:戒指)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Privacy and NatureOS**](h:Privacy-and-NatureOS)",
-      "z": "* [**隐私和 NatureOS**](h:隐私和 NatureOS)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Tech specs**](h:Tech-specs)",
-      "z": "* [**技术规格**](h:技术规格)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Timeline**](h:Timeline)",
-      "z": "* [**时间线**](h:时间线)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Everything in one ring**](h:Everything-in-one-ring)",
-      "z": "* [**一切都在一个环中**](h:一切都在一个环中)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**The team**](h:The-team)",
-      "z": "* [**团队**](h:团队)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Risks**](https://www.kickstarter.com/projects/rollingsquare/risks-and-challenges)",
-      "z": "* [**风险**](https://www.kickstarter.com/projects/rollingsquare/risks-and-challenges)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/rollingsquare/use-of-ai)",
-      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/rollingsquare/use-of-ai)"
-     },
-     {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/843/434/173c4104421ec732eafca6759b9b27b9_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794312784&width=680&sig=2Ky84NlFasyKBCf55u17aSgQ1mIPSJbLm6M1FCJyqwY%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/850/346/0b2fea90bba61525789b5b3bb8974a7d_original.webp?fit=scale-down&origin=ugc&q=92&v=1794349993&width=680&sig=C7W6PVu8afRhwukvxBpuKMxhaqzgObhFLVzxOU%2F1juU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/661/a5ec2e68f07b8707373eeffb6180271c_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304235&width=680&sig=BrIdoilcabb3qc%2Fmydo12AJLUoJP2BUevSDz7CBkqR8%3D"
+      "u": "https://www.kickstarter.com/favicon.ico"
      },
      {
       "t": "p",
-      "x": "Interface is a ring with one button: press it, talk, and your words become a note, a message or a request to your AI agents, without taking out your phone. It works with NatureOS on iPhone and Android, and with your Mac or Windows computer.",
-      "z": "界面是一个带有一个按钮的戒指：按下它，说话，你的话语就会变成一条笔记、一条消息或对你的人工智能代理的请求，而无需拿出你的手机。它可与 iPhone 和 Android 上的 NatureOS 以及 Mac 或 Windows 计算机配合使用。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/660/51863f2e674d24135568588e88e71590_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304234&width=680&sig=00j3MBx1PlY3TWZfzWc35XiTF0p3cOF5QIy0KoUh%2BPg%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/894/304/714f8628042152bd0cd7fe2a3e4e3433_original.png?fit=scale-down&origin=ugc&q=100&v=1794684216&width=680&sig=G2vqn6gTkjo7sgSXM89YoFVL63fyQUmk4GO%2FypuBhko%3D"
-     },
-     {
-      "t": "p",
-      "x": "Without a Membership, Interface tracks your health and records your notes as audio. Every recording is sent automatically, as an audio file, to the AI you already use, through a webhook.",
-      "z": "如果没有会员资格，Interface 会跟踪您的健康状况并将您的笔记记录为音频。每个录音都会通过 Webhook 以音频文件的形式自动发送到您已经使用的 AI。"
-     },
-     {
-      "t": "p",
-      "x": "Membership ($9/month) adds our built-in AI: fast and accurate transcripts in 90+ languages, meeting recaps, dictation into any app, insights on your health, and a ready-to-use infrastructure for connecting multiple AI agents to your Interface. 3 to 6 months are included with your reward. If you stop, your ring keeps working with your own AI via webhook, and everything you recorded and transcribed stays yours.",
-      "z": "会员资格（9 美元/月）增加了我们的内置人工智能：90 多种语言的快速准确的文字记录、会议回顾、对任何应用程序的听写、对您健康状况的见解以及用于将多个人工智能代理连接到您的界面的即用型基础设施。您的奖励包含 3 至 6 个月。如果您停止，您的戒指将继续通过 webhook 与您自己的 AI 配合工作，并且您记录和转录的所有内容都属于您。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/666/7664499cc35f7e105c1dc3d2ea73b7af_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304259&width=680&sig=uK%2BdoFFSUPs72bbyjD3X88s7qy%2BkobhBZDBBVOtufPk%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/667/32db87ae8ee1ecab24a5f353ee0a345d_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794304259&width=680&sig=74ECCPqX3DrE2Wewf3%2BRCXcVokDoJS%2FAG50AQXM7L0M%3D"
-     },
-     {
-      "t": "p",
-      "x": "Whisper in a waiting room, or speak up at a concert. When it's very quiet or very loud, bring the ring close to your lips. The rest of the time, just talk with your hand wherever it is.",
-      "z": "在候诊室里窃窃私语，或者在音乐会上发言。当环境非常安静或非常吵闹时，将戒指靠近嘴唇。其余时间，无论手在哪里，都可以用手说话。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/670/c8a54660935cb75dcc61b9dba66e1eeb_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304260&width=680&sig=PIwgdQdDKuZFnFLEEQL5Ks4Jzb74qqIQ00Ha0dk3mn8%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/843/436/725d687d0242cdb3099b0cc215dcff6f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794312796&width=680&sig=BrCtQ%2BzDFWvwysS56fxY2FbjcWtkB7E8AcDIZN2vLiA%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/669/2e901e77fe6c4df6fbf5b9956ec12218_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304260&width=680&sig=78%2BKv5kALqXrKFI%2FriQUn4%2FhQyt0Btjrv8LIuoOAOPc%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/696/e207b30626b4ead41bb50dde8873228c_original.webp?fit=scale-down&origin=ugc&q=92&v=1794304391&width=680&sig=GGROC639aFWYNX8%2BYk9NwZyZ7ny8wqgdpFnOLGAobqY%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/846/747/24939a532edfdc455ad1827eb5b5177f_original.webp?fit=scale-down&origin=ugc&q=92&v=1794329043&width=680&sig=gK3rcgP8YzWVTixEL5oLNkyWs6BB3fAMx9ytQEnWo5g%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/697/8a09801cea1bce4c8a224f4ed251e3c6_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794304391&width=680&sig=cB66h6wuTbVo1weeQ6HJ2ZmgG0DTNmZR3G3UK8h%2B2M8%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/841/698/3020633a58445054c28371416fc0aa09_original.jpg?fit=scale-down&origin=ugc&q=92&v=1794304391&width=1360&sig=fut8Xw%2BTJ0GSsOfrv9Y2qFi%2FlwXAgy%2FlEwzvrmtGT24%3D"
-     },
-     {
-      "t": "p",
-      "x": "Interface reads your heart rate, HRV, blood oxygen, sleep, skin temperature and activity, day and night. Log what you eat, your workouts, your supplements and how you feel, and your AI pairs it with your biometrics to give you insights made for you.",
-      "z": "界面可读取您白天和晚上的心率、HRV、血氧、睡眠、皮肤温度和活动。记录您的饮食、锻炼、补充品以及您的感受，您的人工智能将其与您的生物识别数据配对，为您提供量身定制的见解。"
-     },
-     {
-      "t": "p",
-      "x": "Your agents use your apps for you. Ask, and the agent you chose does the work. Anything that matters waits for your approval, and in NatureOS you choose which apps each agent can use.",
-      "z": "您的代理为您使用您的应用程序。询问后，您选择的代理就会帮您完成这项工作。任何重要的事情都等待您的批准，在 NatureOS 中您可以选择每个代理可以使用哪些应用程序。"
-     },
-     {
-      "t": "p",
-      "x": "Catch a thought before it's gone. Dictate an idea, a reminder or a name, and find it later in NatureOS, or let your agents organize it for you.",
-      "z": "在一个想法消失之前抓住它。口述一个想法、一个提醒或一个名称，然后在 NatureOS 中找到它，或者让您的代理为您组织它。"
-     },
-     {
-      "t": "p",
-      "x": "Record a meeting and get the full transcript, who said what, and a recap with decisions and next steps. Later, just ask what you decided. The light on the ring shows when it's recording.",
-      "z": "记录会议并获取完整的记录、谁说了什么，以及决策和后续步骤的回顾。稍后，问问你的决定。录音时，环上的灯会显示。"
-     },
-     {
-      "t": "p",
-      "x": "Talk to your agents through HumanPods while your phone stays in your pocket. Ask a question, start a task or hear an update. With Interface, press the ring and ask, and hear the reply in your HumanPods.",
-      "z": "当您的手机放在口袋里时，即可通过 HumanPods 与您的客服人员交谈。提出问题、开始任务或听取更新。通过 Interface，按响铃并询问，然后在 HumanPods 中听到答复。"
-     },
-     {
-      "t": "p",
-      "x": "All of this lives in one ring of stainless steel, brushed, with polished edges, made to be worn every day.",
-      "z": "所有这些都集中在一枚不锈钢戒指上，经过拉丝处理，边缘抛光，适合每天佩戴。"
-     },
-     {
-      "t": "p",
-      "x": "Worn on your index finger, with the button facing your thumb. Waterproof.",
-      "z": "戴在食指上，按钮面向拇指。防水的。"
+      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "z": "该网站使用安全服务来防范恶意机器人。当网站验证您不是机器人时会显示此页面。"
      }
     ]
    },
    {
-    "id": 455001488,
-    "name": "Octabio AI+ Robotics Kit: Build Robots. Create the Future.",
-    "blurb": "Build 100+ hands-on projects, learn coding and explore AI with one STEM robotics kit for curious minds, families and makers.",
-    "url": "https://www.kickstarter.com/projects/octabioia/octabio-ai-ai-robotics-all-in-one-to-create-100-proyects",
-    "category": "Robots",
-    "creator": "ConeXalab",
-    "location": "Delaware, OH",
+    "id": 368265392,
+    "name": "Flipper One — Open Linux Multi-tool",
+    "blurb": "Open Linux Multi-tool based on a powerful ARM processor. Network toolkit expandable with modules.",
+    "url": "https://www.kickstarter.com/projects/flipper-devices/flipper-one",
+    "category": "Gadgets",
+    "creator": "Flipper Devices Inc.",
+    "location": "Claymont, DE",
     "country": "the United States",
     "currency": "USD",
     "currencySymbol": "$",
-    "goal": 20000.0,
-    "pledged": 689.0,
-    "usdPledged": "689.0",
-    "goalUsd": 20000.0,
-    "percentFunded": 3.4450000000000003,
-    "backers": 17,
-    "deadline": 1799252574,
-    "launchedAt": 1794068574,
-    "staffPick": false,
+    "goal": 300000.0,
+    "pledged": 22760131.0,
+    "usdPledged": "22760131.0",
+    "goalUsd": 300000.0,
+    "percentFunded": 7586.710333333333,
+    "backers": 36706,
+    "deadline": 1797523230,
+    "launchedAt": 1794931230,
+    "staffPick": true,
     "sources": [
-     "AI 关键词"
+     "Technology 热门"
     ],
-    "kwHits": [
-     "ai",
-     "robot",
-     "robotic"
+    "kwHits": [],
+    "score": 0.7589,
+    "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
+    "videoMp4": "https://v2.kickstarter.com/1796988688-qYaph44EYKZl2oplriTpZQZ%2B8EpufpEQO%2Fa1DVpzhUg%3D/projects/5339535/video-1477755-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796988688-qYaph44EYKZl2oplriTpZQZ%2B8EpufpEQO%2Fa1DVpzhUg%3D/projects/5339535/video-1477755-hls_playlist.m3u8",
+    "rewards": [
+     {
+      "id": 11532338,
+      "price": 359.0,
+      "title": "Flipper One — Pre-order Special",
+      "desc": "Exclusive price for Pre-order coupon holders only\\n35% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 13091,
+      "limit": null,
+      "remaining": null,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498029,
+      "price": 399.0,
+      "title": "Flipper One — Kickstarter Special",
+      "desc": "Limited Kickstarter Special Price\\n25% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 7879,
+      "limit": 15000,
+      "remaining": 7121,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498062,
+      "price": 759.0,
+      "title": "Ultimate Bundle — F1 + 5G + SDR + LoRa",
+      "desc": "Limited Early Bird Price\\n35% Off Estimate Retail Price\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 9522,
+      "limit": null,
+      "remaining": null,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     }
     ],
-    "score": 0.6426,
-    "coverRemote": "https://i.kickstarter.com/assets/055/844/471/28e45442589d98f5a3ca70e4b1ad1b86_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794319151&width=1024&sig=P2YYn7Sn%2FXb0XdEhJrZSbBgZDHrSbIhHXVdhxreLG1k%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [],
-    "rewardsTotal": 0,
-    "tiersDate": "",
+    "rewardsTotal": 18,
+    "tiersDate": "2026-12-11",
     "tiersCarried": "",
     "cues": [],
     "vttLang": "",
-    "story": []
+    "story": [
+     {
+      "t": "img",
+      "u": "https://www.kickstarter.com/favicon.ico"
+     },
+     {
+      "t": "p",
+      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "z": "该网站使用安全服务来防范恶意机器人。当网站验证您不是机器人时会显示此页面。"
+     }
+    ]
    },
    {
     "id": 2110062810,
@@ -926,34 +538,35 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 778380.0,
-    "usdPledged": "778380.0",
+    "pledged": 779465.0,
+    "usdPledged": "779465.0",
     "goalUsd": 10000.0,
-    "percentFunded": 7783.799999999999,
-    "backers": 4874,
+    "percentFunded": 7794.65,
+    "backers": 4881,
     "deadline": 1799244023,
     "launchedAt": 1794924023,
     "staffPick": true,
     "sources": [
+     "Hardware 热门",
      "Technology 热门"
     ],
     "kwHits": [
      "ai",
      "mechanical keyboard"
     ],
-    "score": 0.6368,
+    "score": 0.6448,
     "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1796972741-UZXu1YIVihZ9AfG6Z2fieucqa0bT6E%2BMCYTw%2Bx%2FxOVE%3D/projects/5405349/video-1477659-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796972741-UZXu1YIVihZ9AfG6Z2fieucqa0bT6E%2BMCYTw%2Bx%2FxOVE%3D/projects/5405349/video-1477659-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11498595,
       "price": 105.0,
       "title": "Returning Customer Exclusive",
       "desc": "An exclusive price for returning customers from our official website or Amazon. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 551,
+      "backers": 566,
       "limit": 3000,
-      "remaining": 2449,
+      "remaining": 2434,
       "eta": 1798761600,
       "shipping": "restricted"
      },
@@ -962,9 +575,9 @@
       "price": 108.0,
       "title": "12-Hour Launch Special",
       "desc": "Launch pricing for the first 12 hours of the Rainy 75 V2 campaign. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 1426,
+      "backers": 1423,
       "limit": 2000,
-      "remaining": 574,
+      "remaining": 577,
       "eta": 1798761600,
       "shipping": "restricted"
      },
@@ -973,16 +586,16 @@
       "price": 115.0,
       "title": "Super Early Bird",
       "desc": "Get the Rainy 75 V2 at the Super Early Bird price. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 2118,
-      "limit": 2121,
+      "backers": 2238,
+      "limit": 2241,
       "remaining": 3,
       "eta": 1798761600,
       "shipping": "restricted"
      }
     ],
     "rewardsTotal": 16,
-    "tiersDate": "2026-12-10",
-    "tiersCarried": "2026-12-10",
+    "tiersDate": "2026-12-11",
+    "tiersCarried": "",
     "cues": [
      [
       0.0,
@@ -1251,389 +864,281 @@
     ]
    },
    {
-    "id": 1381563550,
-    "name": "SnowPod: Real Metal 3D Printing on Your Desktop",
-    "blurb": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
-    "url": "https://www.kickstarter.com/projects/snowx/snowpod-real-metal-3d-printing-on-your-desktop",
-    "category": "3D Printing",
-    "creator": "SnowX",
-    "location": "Hong Kong, Hong Kong",
-    "country": "Hong Kong",
-    "currency": "HKD",
+    "id": 455001488,
+    "name": "Octabio AI+ Robotics Kit: Build Robots. Create the Future.",
+    "blurb": "Build 100+ hands-on projects, learn coding and explore AI with one STEM robotics kit for curious minds, families and makers.",
+    "url": "https://www.kickstarter.com/projects/octabioia/octabio-ai-ai-robotics-all-in-one-to-create-100-proyects",
+    "category": "Robots",
+    "creator": "ConeXalab",
+    "location": "Delaware, OH",
+    "country": "the United States",
+    "currency": "USD",
     "currencySymbol": "$",
-    "goal": 784491.0,
-    "pledged": 79163977.0,
-    "usdPledged": "10104418.7767007",
-    "goalUsd": 100131.73,
-    "percentFunded": 10091.126220695967,
-    "backers": 1573,
-    "deadline": 1800630009,
-    "launchedAt": 1796742009,
-    "staffPick": true,
+    "goal": 20000.0,
+    "pledged": 689.0,
+    "usdPledged": "689.0",
+    "goalUsd": 20000.0,
+    "percentFunded": 3.4450000000000003,
+    "backers": 17,
+    "deadline": 1799252574,
+    "launchedAt": 1794068574,
+    "staffPick": false,
     "sources": [
-     "Technology 热门"
+     "AI 关键词"
     ],
     "kwHits": [
-     "3d print"
+     "ai",
+     "robot",
+     "robotic"
     ],
-    "score": 0.5979,
-    "coverRemote": "https://i.kickstarter.com/assets/056/167/273/05cd1c10af8bc2041b3817c65aee6988_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1797001286&width=1024&sig=Qyk3thu3S%2FeGqW5bgviB2g8JCJUWy0goSnLUb6VYqWA%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "score": 0.6426,
+    "coverRemote": "https://i.kickstarter.com/assets/055/844/471/28e45442589d98f5a3ca70e4b1ad1b86_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794319151&width=1024&sig=P2YYn7Sn%2FXb0XdEhJrZSbBgZDHrSbIhHXVdhxreLG1k%3D",
+    "videoMp4": "https://v2.kickstarter.com/1796940097-ck4YKbByD6ZbvHy%2Fuc%2BdP%2Fz8sReRTYdEdWyQrs4eN9s%3D/projects/5296061/video-1474236-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796940097-ck4YKbByD6ZbvHy%2Fuc%2BdP%2Fz8sReRTYdEdWyQrs4eN9s%3D/projects/5296061/video-1474236-hls_playlist.m3u8",
     "rewards": [
      {
-      "id": 11573241,
-      "price": 41511.0,
-      "title": "Launch Special | SnowPod Standard Kit",
-      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n\\n📦 Includes: 1 × SnowPod + 1 × Accessories Kit\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n✅ Enclosed Powder Handling & Powder Recovery\\n✅ Easy-Removal Supports\\n✅ SnowPath Slicing Software Included\\n\\nℹ️ ",
-      "backers": 48,
-      "limit": 500,
-      "remaining": 452,
-      "eta": 1814400000,
+      "id": 0,
+      "price": 1.0,
+      "title": "No Reward",
+      "desc": "No Reward",
+      "backers": null,
+      "limit": null,
+      "remaining": null,
+      "eta": null,
+      "shipping": null
+     },
+     {
+      "id": 11136522,
+      "price": 170.0,
+      "title": "Early Bird | Octabio AI Core",
+      "desc": "Start building, coding, and experimenting with real electronics! Octabio Core brings together sensors, motors, and building pieces to help you create your first robots and interactive projects.",
+      "backers": 2,
+      "limit": 50,
+      "remaining": 48,
+      "eta": 1803859200,
       "shipping": "unrestricted"
      },
      {
-      "id": 11573244,
-      "price": 46211.0,
-      "title": "Launch Special | SnowPod+NitroPod Kit",
-      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n📦 Includes: 1 × SnowPod + 1 × NitroPod + 1 × Accessories Kit\\n\\nPair SnowPod with its matching nitrogen generator for a streamlined desktop metal printing setup.\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n",
-      "backers": 1255,
-      "limit": 2000,
-      "remaining": 745,
-      "eta": 1814400000,
-      "shipping": "unrestricted"
-     },
-     {
-      "id": 11573277,
-      "price": 92422.0,
-      "title": "Launch Special | SnowPod+NitroPod Kit x2",
-      "desc": "🔶 Customs Duties & VAT Covered\\n🌍 Guaranteed Delivery\\n🚢 Shipping is charged separately from your Kickstarter pledge. Shipping rates are listed on this page.\\n\\n📦 Includes: 2 × SnowPod + 2 × NitroPod + 2 × Accessories Kit\\n\\nPair SnowPod with its matching nitrogen generator for a streamlined desktop metal printing setup.\\n\\nBring desktop metal printing to your workspace. Create detailed metal parts with SnowPod’s selective laser melting technology.\\n\\nKey Features:\\n✅ SLM / LPBF Technology\\n✅ Real Metal Printing\\n✅ 80 × 80 × 100 mm Build Volume\\n✅ ~40 μm Laser Spot · 30–60 μm Layer Thickness\\n",
-      "backers": 21,
-      "limit": 200,
-      "remaining": 179,
-      "eta": 1814400000,
+      "id": 11522064,
+      "price": 196.0,
+      "title": "Exclusive kickstarter | Octabio AI Core",
+      "desc": "Start building, coding, and experimenting with real electronics! Octabio Core brings together sensors, motors, and building pieces to help you create your first robots and interactive projects.",
+      "backers": 0,
+      "limit": null,
+      "remaining": null,
+      "eta": 1806537600,
       "shipping": "unrestricted"
      }
     ],
-    "rewardsTotal": 12,
-    "tiersDate": "2026-12-10",
-    "tiersCarried": "2026-12-10",
+    "rewardsTotal": 7,
+    "tiersDate": "2026-12-11",
+    "tiersCarried": "",
     "cues": [
      [
-      2.19,
-      5.55,
-      "每个伟大的想法都始于一个"
+      1.23,
+      4.03,
+      "今天的孩子们被屏幕包围。"
      ],
      [
-      5.55,
-      6.19,
-      "素描。"
+      4.03,
+      6.71,
+      "事实上，十分之四的青少年表示他们"
      ],
      [
-      6.19,
-      11.46,
-      "看看我说了什么！"
+      6.71,
+      8.43,
+      "几乎一直在线。"
      ],
      [
-      11.46,
-      13.77,
-      "但并非所有这些都变成了现实"
+      8.43,
+      10.93,
+      "但技术不是问题。"
      ],
      [
-      13.77,
-      14.46,
-      "那一刻。"
+      10.93,
+      13.35,
+      "问题是当滚动接管时"
      ],
      [
-      14.46,
-      16.46,
-      "爸爸，我们能成功吗？"
+      13.35,
+      15.6,
+      "他们也可以花时间想象，"
      ],
      [
-      16.46,
-      20.46,
-      "嗯，有些零件是不可能制造的。"
+      15.6,
+      16.93,
+      "学习和创造。"
      ],
      [
-      20.46,
-      22.46,
-      "但现在呢？"
+      16.93,
+      19.5,
+      "作为父母，真正的问题是我们如何"
      ],
      [
-      22.46,
-      23.46,
-      "我想我们可以。"
+      19.5,
+      21.93,
+      "帮助我们的孩子更好地使用它。"
      ],
      [
-      23.46,
-      25.46,
-      "斯诺帕。"
+      21.93,
+      25.93,
+      "这就是 Octabio AI Plus 的用武之地。"
      ],
      [
-      25.46,
-      28.98,
-      "将金属3D打印带给每个人"
+      25.93,
+      28.11,
+      "这是大脑绑定机器人套件"
      ],
      [
-      28.98,
-      29.46,
-      "生活。"
+      28.11,
+      30.18,
+      "帮助孩子将他们的想法变成现实"
      ],
      [
-      29.46,
-      32.82,
-      "将您最大胆的想法变成真正的金属"
+      30.18,
+      30.63,
+      "项目"
      ],
      [
-      32.82,
-      34.46,
-      "只需轻轻一按即可零件。"
+      30.63,
+      33.03,
+      "他们可以建造并赋予生命。"
      ],
      [
-      34.46,
-      58.96,
-      "精确捕捉每一个精细纹理"
+      33.03,
+      35.93,
+      "但奥克塔比奥不仅仅是一个机器人。"
      ],
      [
-      58.96,
-      69.03,
-      "从开始到结束的封闭式粉末管理"
+      35.93,
+      38.93,
+      "这是一次完整的学习经历。"
      ],
      [
-      69.03,
-      70.54,
-      "完成"
+      38.93,
+      41.33,
+      "具有易于构建的零件。"
      ],
      [
-      70.54,
-      79.22,
-      "无忧创造。"
+      41.33,
+      43.63,
+      "超过100个项目。"
      ],
      [
-      79.22,
-      82.22,
-      "每一次打印都是实时监控。"
+      43.63,
+      45.56,
+      "以及 Octabio 中的分步课程"
      ],
      [
-      82.22,
-      91.11,
-      "从主动通知到安全转移，无忧无虑"
+      45.56,
+      47.53,
+      "帮助他们从简单开始的学院"
      ],
      [
-      91.11,
-      95.13,
-      "每一步免费。"
+      47.53,
+      47.93,
+      "项目"
      ],
      [
-      95.13,
-      98.89,
-      "支撑结构不再是"
+      47.93,
+      50.3,
+      "并成长为更大、更雄心勃勃的"
      ],
      [
-      98.89,
-      99.89,
-      "头痛。"
+      50.3,
+      51.03,
+      "挑战。"
      ],
      [
-      99.89,
-      102.79,
-      "每个细节都以微米级清晰捕捉"
+      51.03,
+      54.03,
+      "一路上，他们培养创造力。"
      ],
      [
-      102.79,
-      103.89,
-      "水平精度。"
+      54.03,
+      56.43,
+      "了解如何解决问题。"
      ],
      [
-      103.89,
-      112.06,
-      "你想象的每一个大胆的想法都不再是"
+      56.43,
+      58.3,
+      "并分享他们创造的东西"
      ],
      [
-      112.06,
-      118.4,
-      "局限于纸上或你的头脑。"
+      58.3,
+      59.23,
+      "家人和朋友。"
      ],
      [
-      118.4,
-      132.43,
-      "创造没有极限。"
+      59.33,
+      64.57,
+      "也许这要从一个小型机器人开始。"
      ],
      [
-      132.43,
-      137.41,
-      "想法汇聚在一起。"
+      64.57,
+      67.15,
+      "但有一天它可能会激发人们的热情"
      ],
      [
-      137.41,
-      140.41,
-      "创作者交流、分享和成长的地方。"
+      67.15,
+      69.47,
+      "科学、工程，甚至太空。"
      ],
      [
-      140.41,
-      145.41,
-      "每一个实现的梦想都在这里找到了自己的位置。"
+      69.47,
+      72.2,
+      "你可能不知道他们的想法能走多远"
      ],
      [
-      145.41,
-      148.41,
-      "有些人将激情转化为创作。"
+      72.2,
+      72.87,
+      "带走他们。"
      ],
      [
-      148.41,
-      151.41,
-      "其他人则将创作变成了职业。"
+      72.87,
+      75.15,
+      "但您今天可以为他们提供工具"
      ],
      [
-      151.41,
-      153.96,
-      "当你的创作开始被人看到并"
+      75.15,
+      76.97,
+      "开始想象什么是可能的。"
      ],
      [
-      153.96,
-      154.41,
-      "重视,"
+      76.97,
+      79.57,
+      "他们的下一个伟大想法可以从这里开始。"
      ],
      [
-      154.41,
-      156.41,
-      "效率成为真正的问题。"
-     ],
-     [
-      156.41,
-      160.23,
-      "问题，不再是了。"
-     ],
-     [
-      160.23,
-      163.23,
-      "从定制到批量生产。"
-     ],
-     [
-      163.23,
-      177.3,
-      "单一工作室可以轻松应对这一切。"
-     ],
-     [
-      177.3,
-      191.86,
-      "人工智能检测使每一次打印都保持在正轨上。"
-     ],
-     [
-      191.86,
-      198.11,
-      "最大限度地发挥材料的价值。"
-     ],
-     [
-      198.11,
-      201.11,
-      "回收、再利用、绝不浪费。"
-     ],
-     [
-      201.11,
-      214.06,
-      "太完美了。"
-     ],
-     [
-      214.06,
-      216.44,
-      "当交付变得简单，创造"
-     ],
-     [
-      216.44,
-      217.06,
-      "速度加快。"
-     ],
-     [
-      217.06,
-      224.43,
-      "您可以准备好零件。"
-     ],
-     [
-      224.43,
-      228.43,
-      "嗯，CNC太贵了。"
-     ],
-     [
-      228.43,
-      231.43,
-      "所以我仍在寻找解决方案。"
-     ],
-     [
-      231.43,
-      234.43,
-      "嘿伙计们，我找到办法了。"
-     ],
-     [
-      234.43,
-      237.43,
-      "稳定、高效、可靠。"
-     ],
-     [
-      237.43,
-      246.74,
-      "未来，就在这里诞生。"
-     ],
-     [
-      246.74,
-      252.78,
-      "小空间，无限创作。"
-     ],
-     [
-      252.78,
-      255.78,
-      "从现在开始，未来会更快。"
-     ],
-     [
-      255.78,
-      258.34,
-      "它创造的不仅仅是金属制品，"
-     ],
-     [
-      258.34,
-      261.41,
-      "惊喜、喜悦和什么的定义"
-     ],
-     [
-      261.41,
-      261.78,
-      "接下来。"
-     ],
-     [
-      261.78,
-      267.78,
-      "借助 Snowpod，我们可以了解更多并让"
-     ],
-     [
-      267.78,
-      268.59,
-      "更多。"
+      79.57,
+      82.57,
+      "在 Kickstarter 上探索 Octabio AI Plus。"
      ]
     ],
     "vttLang": "zh",
     "story": [
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/134/152/69209b9df9749e257cd834d055ad0f9f_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796742665&width=1024&sig=b6InJTvCgXiS0MN8fJ7T%2B5IbwS%2BaAzVddPHFND4KYf8%3D"
+      "u": "https://i.kickstarter.com/assets/055/844/471/28e45442589d98f5a3ca70e4b1ad1b86_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794319151&width=1024&sig=P2YYn7Sn%2FXb0XdEhJrZSbBgZDHrSbIhHXVdhxreLG1k%3D"
      },
      {
       "t": "p",
-      "x": "pledged of $100,202 pledged of $100,202 goal",
-      "z": "认捐 100,202 美元 认捐 100,202 美元目标"
+      "x": "pledged of $20,000 pledged of $20,000 goal",
+      "z": "承诺 20,000 美元 承诺 20,000 美元目标"
      },
      {
       "t": "p",
-      "x": "43 days to go",
-      "z": "还剩 43 天"
+      "x": "25 days to go",
+      "z": "还剩 25 天"
      },
      {
       "t": "p",
-      "x": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
-      "z": "SLM/LPBF技术| 40μm 精细激光点 |粉末安全设计 |轻松移除支持 |可重复使用的粉末系统|进口。片。打印。"
+      "x": "Build 100+ hands-on projects, learn coding and explore AI with one STEM robotics kit for curious minds, families and makers.",
+      "z": "使用一套 STEM 机器人套件，为好奇的头脑、家庭和创客构建 100 多个实践项目、学习编码和探索 AI。"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/196/717/8f82d4c24fa261972ddbe71ac30fc73d_original.jpg?anim=false&fit=cover&height=160&origin=ugc&q=92&v=1789917070&width=160&sig=C6PE%2FbjgWNGF2T3ZKFXWTz1e8VUnvf%2FYWMobrRwDqeA%3D"
+      "u": "https://i.kickstarter.com/assets/053/169/595/c44f8ca1d670471c58c1cdcacac8e647_original.png?anim=false&fit=cover&height=160&origin=ugc&q=92&v=1774989274&width=160&sig=MtnjMh1t33d7q1XhvwVw3M2CyfXQccHCvUtz%2BT%2BXQAU%3D"
      },
      {
       "t": "p",
@@ -1642,18 +1147,18 @@
      },
      {
       "t": "p",
-      "x": "SLM/LPBF Technology | 40μm Fine Laser Spot | Powder-Safe Design | Easy Removal Support | Reusable Powder System | Import. Slice. Print.",
-      "z": "SLM/LPBF技术| 40μm 精细激光点 |粉末安全设计 |轻松移除支持 |可重复使用的粉末系统|进口。片。打印。"
+      "x": "Build 100+ hands-on projects, learn coding and explore AI with one STEM robotics kit for curious minds, families and makers.",
+      "z": "使用一套 STEM 机器人套件，为好奇的头脑、家庭和创客构建 100 多个实践项目、学习编码和探索 AI。"
      },
      {
       "t": "p",
-      "x": "pledged of $100,202 pledged of $100,202 goal",
-      "z": "认捐 100,202 美元 认捐 100,202 美元目标"
+      "x": "pledged of $20,000 pledged of $20,000 goal",
+      "z": "承诺 20,000 美元 承诺 20,000 美元目标"
      },
      {
       "t": "p",
-      "x": "43 days to go",
-      "z": "还剩 43 天"
+      "x": "25 days to go",
+      "z": "还剩 25 天"
      },
      {
       "t": "p",
@@ -1672,131 +1177,537 @@
      },
      {
       "t": "p",
-      "x": "*   [**🔍 Meet SnowPod**](h:-Meet-SnowPod)",
-      "z": "* [**🔍 认识 SnowPod**](h:-认识 SnowPod)"
+      "x": "*   [**Risks**](https://www.kickstarter.com/projects/octabioia/risks-and-challenges)",
+      "z": "* [**风险**](https://www.kickstarter.com/projects/octabioia/risks-and-challenges)"
      },
      {
       "t": "p",
-      "x": "*   [**📖 Why SnowPod**](h:-Why-SnowPod)",
-      "z": "* [**📖 为什么选择 SnowPod**](h:-Why-SnowPod)"
+      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/octabioia/use-of-ai)",
+      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/octabioia/use-of-ai)"
      },
      {
       "t": "p",
-      "x": "*   [**💍 What SnowPod Can Print**](h:-What-SnowPod-Can-Print)",
-      "z": "* [**💍 SnowPod 可以打印什么**](h:-SnowPod-Can-Print)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**📢 KOL Reviews**](h:-KOL-Reviews)",
-      "z": "* [**📢 KOL 评论**](h:-KOL-评论)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**📒 As Seen On**](h:-As-Seen-On)",
-      "z": "* [**📒 如所见**](h:-如所见)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**⭐ What We've Printed for Our Friends**](h:-What-We-ve-Printed-for-Our-Friends)",
-      "z": "* [**⭐ 我们为朋友打印的内容**](h:-我们为朋友打印的内容)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🌏 Global Exhibition Highlights**](h:-Global-Exhibition-Highlights)",
-      "z": "* [**🌏 全球展会亮点**](h:-全球-展会-亮点)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**👍🏻 Metal Parts Shouldn't Be This Hard**](h:-Metal-Parts-Shouldn-t-Be-This-Hard)",
-      "z": "* [**👍🏻金属零件不应该这么硬**](h:-金属零件不应该这么硬)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🪡 Precision & Details**](h:-Precision-Details)",
-      "z": "* [**🪡精度和细节**](h:-精度-细节)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**📚 Lab Test Results**](h:-Lab-Test-Results)",
-      "z": "* [**📚 实验室测试结果**](h:-实验室测试结果)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🗜️ Built for Production**](h:-Built-for-Production)",
-      "z": "* [**🗜️ 为生产而建**](h:-为生产而建)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🤩 Real Parts. Real Data.**](h:-Real-Parts-Real-Data-)",
-      "z": "* [**🤩 真实零件。真实数据。**](h:-真实零件-真实数据-)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**⛑️ Clean & Worry-Free Workflow**](h:-Clean-Worry-Free-Workflow)",
-      "z": "* [**⛑️ 清洁无忧工作流程**](h:-清洁无忧工作流程)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**✅ Easy to Use**](h:-Easy-to-Use)",
-      "z": "* [**✅ 易于使用**](h:-易于使用)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**🔘 Product Specs**](h:-Product-Specs)",
-      "z": "* [**🔘 产品规格**](h:-产品规格)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**▶️ Test Demos**](h:-Test-Demos)",
-      "z": "* [**▶️ 测试演示**](h:-测试演示)"
+      "x": "*   [**Environmental commitments**](https://www.kickstarter.com/projects/octabioia/environmental-commitments)",
+      "z": "* [**环境承诺**](https://www.kickstarter.com/projects/octabioia/environmental-commitments)"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/091/186/a2cb3ef68b49b9759edc451bde50eef5_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796305669&width=680&sig=cQAogUKUmyVVgHlBfxMlc%2FAcWhkFY5rEtHQeh0VfPdk%3D"
+      "u": "https://i.kickstarter.com/assets/055/803/493/1a765829eddea39333c875e7d221cb62_original.png?fit=scale-down&origin=ugc&q=100&v=1793980707&width=680&sig=cSFpOuN0cSCv4AXzHLdQ71m%2Bi1kA56Ro%2BTeyAjLnJVY%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/091/188/cf17ca7f511696ee1424c46a1c41e9d9_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796305673&width=680&sig=TngxfXWR%2BP%2B3C4GhqMDC79b2DqNsuYeOLGjXYM4VmSU%3D"
+      "u": "https://i.kickstarter.com/assets/054/548/884/1f439626fd85bcf7cd86924ba2b428f6_original.gif?fit=scale-down&origin=ugc&q=92&v=1784930962&width=680&sig=tV2r2penHeBe%2B%2BPEAIm5ZvBSu8Wo%2BX87QnnNLZ69ANo%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/132/881/8bfd88f892f95edc35bd037eaceec936_original.png?fit=scale-down&origin=ugc&q=100&v=1796733932&width=680&sig=eLKs4qYFi8gPyj8u%2BHWKzAqB6G0pNGnAiUxMthWOC6I%3D"
+      "u": "https://i.kickstarter.com/assets/055/803/495/a8dd84716bc6e9b9c9a0db177dda7b9b_original.png?fit=scale-down&origin=ugc&q=100&v=1793980721&width=680&sig=imZjJXbKtAQjTLRrdV6leKaTEoNqJ4YRcoqnKFNGSq0%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/399/2129606db372bf691fa23d081f0ad68a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869483&width=680&sig=TB9RI%2F8tLrqaUvI%2FpASOX2rHnX7YoZW9o1sMgGRpc78%3D"
+      "u": "https://i.kickstarter.com/assets/052/945/455/7a6cb1dcaadd1e646f7c4858575c20fd_original.gif?fit=scale-down&origin=ugc&q=92&v=1773432811&width=680&sig=mV9y0tf0%2B56LH5%2F%2FrTc3G8ZXKTvTO2Vkvpe7UJhCz5k%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/120/270/5a4695a992efb8731daa0935ce4bad25_original.png?fit=scale-down&origin=ugc&q=100&v=1796640316&width=680&sig=LAK1Lwd%2B5o6U4O%2FtVunyk3%2BLbB1YxLkiwMhFcuEwQDQ%3D"
+      "u": "https://i.kickstarter.com/assets/055/803/497/8dee3889edbd45712626e0fc7e1a5e19_original.png?fit=scale-down&origin=ugc&q=100&v=1793980744&width=680&sig=q0ssTc6j58jQn%2FACFUZCy9Ie4YypW5fbZK7LVMjRKBo%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/393/eda8262fa8e095bf85489e05e2590d4a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869423&width=680&sig=F%2FODK10pI0rILni7kolZgUW5%2B3vVzS1UDD7okBM2iAE%3D"
+      "u": "https://i.kickstarter.com/assets/053/321/924/4bc8d33c72b12397babf816d6d440273_original.gif?fit=scale-down&origin=ugc&q=92&v=1776094243&width=680&sig=edeNQKEsOdiuNKqXqtJLOJu1jnhkhG8CLEKk5YfG2Jo%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/401/28ba451ff97a1820b32a823611f933d1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869519&width=680&sig=lTaoLrIb5qH7AmtwcRiMBg5xXkFqseYf7wACHPU0PT0%3D"
+      "u": "https://i.kickstarter.com/assets/055/803/500/4a8f3cd0e511c77ad856590c5386fa33_original.png?fit=scale-down&origin=ugc&q=100&v=1793980759&width=680&sig=i4taVH3sin4DxwVFLF9avTd4IntPcVc1FMANqOrePB4%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/086/300/57dbe51463913c62f8504950a469da70_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796266398&width=680&sig=xuu8EuSUWVt8TjYw2iHUq4hj6HRXG6X57Ep0FpGL0BI%3D"
+      "u": "https://i.kickstarter.com/assets/055/803/503/9437bb270104f481b3130a3e6a7fa4b3_original.png?fit=scale-down&origin=ugc&q=100&v=1793980780&width=680&sig=b8k948IsZuGp8vI6yhrJ6Lt695DBPMifbpa6CjNwcXw%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/439/efa85f025e257807416653f5c59b3e89_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795869976&width=680&sig=0%2FdnJ5%2Bm0j29xCsRyh3zDaPVmzuyhs3eX4dOM%2FLgKPs%3D"
+      "u": "https://i.kickstarter.com/assets/055/812/448/892ef1eef965c9ed35954596629f5d74_original.png?fit=scale-down&origin=ugc&q=100&v=1794069629&width=680&sig=cLrB9I%2Bs4DlSke%2F3%2FXpQsMOLDmXwoZRvKzLdztrdALM%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/100/949/9a51a692779435d78e317aadad22043f_original.gif?fit=scale-down&origin=ugc&q=92&v=1796397867&width=680&sig=lo%2FhezQnHRmCdtgnibxXOr%2Fy7IjTJQ0Kaxn21QpLLc0%3D"
+      "u": "https://i.kickstarter.com/assets/056/160/583/58f4905edf5b2279d42057b482ff4dd1_original.png?fit=scale-down&origin=ugc&q=100&v=1796940004&width=680&sig=ghaJyMmndW74bvNAWtN6%2BnOhGjk48E%2FoTzAH0DISE7Y%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/450/dd4451ecbeb19bc248137aec58470bbc_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795870127&width=680&sig=aclO%2BipGzh0oGp6894rgZjqR27IbdQH0DU7xXEmsGHk%3D"
+      "u": "https://i.kickstarter.com/assets/055/803/518/2d8a97525ffdaa441f31a54590382d09_original.png?fit=scale-down&origin=ugc&q=100&v=1793980840&width=680&sig=N%2Fv9Unkbd%2FHXXG1ruubqKbFwtjrgldGXjbcnzuEvYCk%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/038/445/f9b95556d7df2fb5ba5a5f3af73cfa7c_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795870071&width=680&sig=vgjo77fndfZxNVTi4XzcADgLqPAHqUsctgXrev%2Fyjxc%3D"
+      "u": "https://i.kickstarter.com/assets/053/280/273/95d54bd38e1009d355985c41f794ac14_original.gif?fit=scale-down&origin=ugc&q=92&v=1775762470&width=680&sig=UyLoOiS2qXjHWZgHah6qzoDxI2hjLhTHF7Yo4LpX%2BcU%3D"
+     },
+     {
+      "t": "p",
+      "x": "Mass production & manufacturing scale-up While Octabio IA+ is in its final design and ready for mass production, scaling from pilot batches to large-volume manufacturing can introduce variability in assembly, finishing, and quality. We will mitigate this with clearly defined production checkpoints, functional testing, and quality control processes before units ship. Component sourcing & supply chain volatility Electronics supply chains can change quickly due to lead times, allocation, and unexpected shortages. To reduce this risk, we plan component procurement early, keep alternative suppliers for critical parts, and prioritize substitutions that do not affect the user experience or functionality. Shipping, customs & delivery timelines International shipping timelines can be affected by customs clearance, regional restrictions, and carrier performance. We will ship in organized batches, provide tracking whenever available, and keep backers updated with clear milestones. Delays—if they happen—will be communicated early with a revised timeline. Our commitment We believe transparency is part of the product. We will publish progress updates with production and shipping milestones so backers always know what stage we are in and what’s next.",
+      "z": "大规模生产和制造规模扩大 虽然 Octabio IA+ 已处于最终设计阶段并准备好进行大规模生产，但从中试批次到大批量制造的规模可能会导致装配、精加工和质量方面的变化。我们将在设备发货前通过明确定义的生产检查点、功能测试和质量控制流程来缓解这一问题。元件采购和供应链波动 由于交货时间、分配和意外短缺，电子产品供应链可能会迅速发生变化。为了降低这种风险，我们尽早计划组件采购，保留关键部件的替代供应商，并优先考虑不影响用户体验或功能的替代品。运输、海关和交付时间 国际运输时间可能会受到清关、区域限制和承运人表现的影响。我们将分批发货，尽可能提供跟踪，并为支持者提供清晰的里程碑更新。如果发生延误，我们将尽早与修改后的时间表进行沟通。我们的承诺 我们相信透明度是产品的一部分。我们将发布生产和运输里程碑的进度更新，以便支持者始终知道我们处于哪个阶段以及下一步是什么。"
+     },
+     {
+      "t": "p",
+      "x": "The owners of these works are or will be receiving credit for their work.",
+      "z": "这些作品的所有者正在或将会因其作品而获得荣誉。"
+     },
+     {
+      "t": "p",
+      "x": "For the database or source that I will use or will create, the consent of the persons whose works or information incorporated have been obtained.",
+      "z": "对于我将使用或将创建的数据库或来源，已获得其作品或信息纳入者的同意。"
+     },
+     {
+      "t": "p",
+      "x": "There is or will be an opt-in or opt-out for those owners.",
+      "z": "这些所有者现在或将来可以选择加入或选择退出。"
+     },
+     {
+      "t": "p",
+      "x": "This project will develop AI-powered technology. Octabio allows users to utilize pre-trained AI models or train their own image or audio classification models that are executed within Octabio (On the Edge) completely offline. This enables them to incorporate AI into their robotics projects. We currently have pre-trained models that are loaded using Scratch blocks, and we offer tutorials and support so that users can train their own models in a Python environment. However, we are developing an interface to make training models easier, which will be released in a few months.",
+      "z": "该项目将开发人工智能驱动的技术。 Octabio 允许用户利用预先训练的人工智能模型或训练自己的图像或音频分类模型，这些模型在 Octabio（边缘）中完全离线执行。这使他们能够将人工智能融入到他们的机器人项目中。目前，我们拥有使用 Scratch 块加载的预训练模型，并且提供教程和支持，以便用户可以在 Python 环境中训练自己的模型。不过，我们正在开发一个界面，使训练模型变得更加容易，该界面将在几个月后发布。"
+     },
+     {
+      "t": "p",
+      "x": "Octabio IA+ is designed to reduce its environmental impact by being a long-lasting, upgradeable platform rather than a short-lived robot. Its modular, expandable ecosystem lets users add new sensors, actuators, and projects over time without replacing the entire kit, extending the product’s useful life and helping reduce electronic waste.",
+      "z": "Octabio IA+ 旨在通过成为持久、可升级的平台而不是短命的机器人来减少对环境的影响。其模块化、可扩展的生态系统允许用户随着时间的推移添加新的传感器、执行器和项目，而无需更换整个套件，从而延长产品的使用寿命并帮助减少电子废物。"
+     },
+     {
+      "t": "p",
+      "x": "Questions about this project? [Check out the FAQ](https://www.kickstarter.com/projects/octabioia/octabio-ai-ai-robotics-all-in-one-to-create-100-proyects//faqs)",
+      "z": "对这个项目有疑问吗？ [查看常见问题解答](https://www.kickstarter.com/projects/octabioia/octabio-ai-ai-robotics-all-in-one-to-create-100-proyects//faqs)"
+     },
+     {
+      "t": "p",
+      "x": "Report this project to Kickstarter",
+      "z": "向 Kickstarter 报告此项目"
+     },
+     {
+      "t": "p",
+      "x": "First created•0 backed",
+      "z": "首次创建•0 支持"
+     },
+     {
+      "t": "p",
+      "x": "ConeXalab It is an engineering innovation company focused on the environmentally sustainable management and development of Industry 5.0 and...",
+      "z": "ConeXalab 是一家专注于工业 5.0 和...的环境可持续管理和发展的工程创新公司。"
+     },
+     {
+      "t": "p",
+      "x": "Pledge amount",
+      "z": "质押金额"
+     },
+     {
+      "t": "p",
+      "x": "Support the project for no reward, just because it speaks to you.",
+      "z": "支持该项目，无需任何奖励，只是因为它对您有用。"
+     },
+     {
+      "t": "p",
+      "x": "*   ![Image 31](https://i.kickstarter.com/assets/055/812/182/c0b7861d67d03fc194d0bff97cccb097_original.png?fit=scale-down&origin=ugc&q=80&v=1794067261&width=600&sig=eKAr6klxDOsNcdd%2BQpQ%2B%2Ba0Ko6ZbVxNX5%2Bjh4rP5OUY%3D)  ### Early Bird | Octabio AI Core",
+      "z": "* ![图片31](https://i.kickstarter.com/assets/055/812/182/c0b7861d67d03fc194d0bff97cccb097_original.png?fit=scale -down&origin=ugc&q=80&v=1794067261&width=600&sig=eKAr6klxDOsNcdd%2BQpQ%2B%2Ba0Ko6ZbVxNX5%2Bjh4rP5OUY%3D) ### 早鸟 | Octabio人工智能核心"
+     }
+    ]
+   },
+   {
+    "id": 1357202223,
+    "name": "NanoDock — The Wireless Auto-Backup for Your Home.",
+    "blurb": "Auto-Backup Starts the Moment You Walk In｜No Cables. No Cloud. No Subscription Fees.｜AI-Powered Search｜Photos, Videos, Contacts & More",
+    "url": "https://www.kickstarter.com/projects/nanodock/nanodock-the-wireless-auto-backup-for-your-home",
+    "category": "Technology",
+    "creator": "NANODOCK",
+    "location": "Greeley, CO",
+    "country": "the United States",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "goal": 5000.0,
+    "pledged": 105914.0,
+    "usdPledged": "105914.0",
+    "goalUsd": 5000.0,
+    "percentFunded": 2118.28,
+    "backers": 990,
+    "deadline": 1798286776,
+    "launchedAt": 1795694776,
+    "staffPick": false,
+    "sources": [
+     "Hardware 热门",
+     "Technology 热门"
+    ],
+    "kwHits": [
+     "ai"
+    ],
+    "score": 0.6273,
+    "coverRemote": "https://i.kickstarter.com/assets/055/995/575/82c68f11ff415e5e015715806745468b_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795514365&width=1024&sig=SILVU5sbkIkej5JOHFMJPPclQChn3vkD6Mm6IBunFvA%3D",
+    "videoMp4": "https://v2.kickstarter.com/1796923674-1umh6%2BRPJGOb8GOUsU24TSD5p8PQqUkaU1inAcfBdDk%3D/projects/5345092/video-1475969-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1796923674-1umh6%2BRPJGOb8GOUsU24TSD5p8PQqUkaU1inAcfBdDk%3D/projects/5345092/video-1475969-hls_playlist.m3u8",
+    "rewards": [
+     {
+      "id": 11474668,
+      "price": 79.0,
+      "title": "NanoDock 05-Super Early Bird",
+      "desc": "Super Early Bird: US$79\\n\\n✅ Save US$80 — 50% OFF MSRP US$159\\n✅ No Cloud Fees — Save Hundreds Over Time\\n✅ VAT & Customs Duties Covered\\n✅ 2-Year Hassle-Free Warranty",
+      "backers": 500,
+      "limit": 500,
+      "remaining": 0,
+      "eta": 1806537600,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11569453,
+      "price": 89.0,
+      "title": "Kickstarter Special",
+      "desc": "Super Early Bird: US$89 ✅ Save US$70 — 44% OFF MSRP US$159 ✅ No Cloud Fees — Save Hundreds Over Time ✅ VAT & Customs Duties Covered ✅ 2-Year Hassle-Free Warranty",
+      "backers": 294,
+      "limit": 300,
+      "remaining": 6,
+      "eta": 1806537600,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11480534,
+      "price": 158.0,
+      "title": "NanoDock 05-2 Packs",
+      "desc": "Super Early Bird: US$158\\n\\n✅ Save US$160 — 50% OFF MSRP US$318\\n✅ No Cloud Fees — Save Hundreds Over Time\\n✅ VAT & Customs Duties Covered\\n✅ 2-Year Hassle-Free Warranty",
+      "backers": 141,
+      "limit": 150,
+      "remaining": 9,
+      "eta": 1806537600,
+      "shipping": "unrestricted"
+     }
+    ],
+    "rewardsTotal": 5,
+    "tiersDate": "2026-12-11",
+    "tiersCarried": "",
+    "cues": [
+     [
+      27.92,
+      30.4,
+      "别害怕，不，我不想伤害你"
+     ],
+     [
+      30.4,
+      32.26,
+      "冷静一点，需要让我表现出来"
+     ],
+     [
+      32.26,
+      32.4,
+      "你"
+     ],
+     [
+      32.4,
+      34.33,
+      "不知道，不能说话，让我展示一下"
+     ],
+     [
+      34.33,
+      34.48,
+      "你"
+     ],
+     [
+      34.48,
+      36.06,
+      "别生气，看看能不能"
+     ],
+     [
+      36.06,
+      36.48,
+      "强化"
+     ],
+     [
+      36.48,
+      38.19,
+      "可能是爆炸性的，也可能是"
+     ],
+     [
+      38.19,
+      38.64,
+      "进攻性的"
+     ],
+     [
+      38.64,
+      40.72,
+      "不要防御，不要攻击"
+     ],
+     [
+      40.72,
+      42.45,
+      "这将是一种浪费，因为我们可能会"
+     ],
+     [
+      42.45,
+      42.88,
+      "昂贵"
+     ],
+     [
+      42.88,
+      44.96,
+      "一点点，在你的生命中"
+     ],
+     [
+      44.96,
+      47.12,
+      "在一点点意味着你的生活"
+     ],
+     [
+      47.12,
+      49.12,
+      "想看看前辈的眼睛"
+     ],
+     [
+      49.12,
+      51.12,
+      "你需要自由"
+     ],
+     [
+      51.12,
+      71.95,
+      "从现在开始，是的"
+     ],
+     [
+      71.95,
+      73.95,
+      "我不需要奔跑，它会来找我"
+     ],
+     [
+      73.95,
+      75.95,
+      "我不需要战斗，但我会继续前进"
+     ],
+     [
+      75.95,
+      78.27,
+      "继续前进，即使我失去了一切，是的"
+     ],
+     [
+      78.27,
+      80.27,
+      "继续前进，穿上鞋子，是的"
+     ],
+     [
+      80.27,
+      82.27,
+      "继续走，没有空间了"
+     ],
+     [
+      82.27,
+      86.38,
+      "你不要想念我们，我们不害怕"
+     ],
+     [
+      86.38,
+      88.38,
+      "看看我们，不，什么都没有"
+     ],
+     [
+      88.38,
+      91.34,
+      "讨论一下，我不太好，但我起来了"
+     ],
+     [
+      91.34,
+      93.34,
+      "我知道路，不，我不会停下来"
+     ],
+     [
+      93.34,
+      95.34,
+      "我知道这个游戏，我不会放弃"
+     ],
+     [
+      95.34,
+      97.42,
+      "到达山顶需要一些时间"
+     ],
+     [
+      97.42,
+      99.82,
+      "让我们在这里休息一下，水滴来了"
+     ]
+    ],
+    "vttLang": "zh",
+    "story": [
+     {
+      "t": "p",
+      "x": "*   [**Introducing NanoDock. Auto-backup starts the moment you walk in.**](h:Introducing-NanoDock-Auto-backup-starts-the-moment-you-walk-in-)",
+      "z": "* [**介绍 NanoDock。自动备份从您走进的那一刻开始。**](h:Introducing-NanoDock-Auto-backup-starts-the-the-moment-you-walk-in-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Step in.Data in.**](h:Step-in-Data-in-)",
+      "z": "* [**步进.数据输入.**](h:步进数据输入-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**The Problem with Traditional Backups.**](h:The-Problem-with-Traditional-Backups-)",
+      "z": "* [**传统备份的问题。**](h:传统备份的问题-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**That's the gap NanoDock was built for.**](h:That-s-the-gap-NanoDock-was-built-for-)",
+      "z": "* [**这就是 NanoDock 的设计目标。**](h:That-s-the-gap-NanoDock-was-built-for-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**1. Wi-Fi 6 Wireless Backup. Lightning Speed.**](h:1-Wi-Fi-6-Wireless-Backup-Lightning-Speed-)",
+      "z": "* [**1。 Wi-Fi 6 无线备份。闪电速度。**](h:1-Wi-Fi-6-无线-备份-闪电-速度-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**2. Zero manual operation. Totally Automatic.**](h:2-Zero-manual-operation-Totally-Automatic-)",
+      "z": "* [**2。零手动操作。完全自动。**](h:2-零手动操作-完全自动-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**3. No Cloud. 100% Local Storage.**](h:3-No-Cloud-100-Local-Storage-)",
+      "z": "* [**3。没有云。 100% 本地存储。**](h:3-No-Cloud-100-Local-Storage-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**4. No Subscriptions. Pure Savings.**](h:4-No-Subscriptions-Pure-Savings-)",
+      "z": "* [**4。没有订阅。纯储蓄。**](h:4-无订阅-纯储蓄-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**5. Swap Cards. Limitless Capacity.**](h:5-Swap-Cards-Limitless-Capacity-)",
+      "z": "* [**5。交换卡。无限容量。**](h:5-交换卡-无限容量-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**6. AI Search.No Scrolling. Instant Finds.**](h:6-AI-Search-No-Scrolling-Instant-Finds-)",
+      "z": "* [**6。人工智能搜索。无滚动。即时查找。**](h:6-AI-搜索-无滚动-即时-查找-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**7. Smart Albums. Zero Clutter.**](h:-7-Smart-Albums-Zero-Clutter-)",
+      "z": "* [**7。智能相册。零杂乱。**](h:-7-智能相册-零杂乱-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**8. Direct Cable. Rapid Recovery.**](h:8-Direct-Cable-Rapid-Recovery-)",
+      "z": "* [**8。直连电缆。快速恢复。**](h:8-直接电缆-快速恢复-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Made for every kind of user.**](h:Made-for-every-kind-of-user-)",
+      "z": "* [**为各种用户而设计。**](h:为每种用户而设计-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Pocket-Sized.Anywhere-Ready.**](h:Pocket-Sized-Anywhere-Ready-)",
+      "z": "* [**口袋大小，随处可用。**](h:口袋大小，随处可用-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**What’s in the box.**](h:-What-s-in-the-box-)",
+      "z": "* [**盒子里有什么。**](h:-盒子里有什么-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Rewards.**](h:Rewards-)",
+      "z": "* [**奖励。**](h:奖励-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**How to pledge？**](h:How-to-pledge-)",
+      "z": "* [**如何质押？**](h:如何质押-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Timeline.**](h:Timeline-)",
+      "z": "* [**时间线.**](h:时间线-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Risks**](https://www.kickstarter.com/projects/nanodock/risks-and-challenges)",
+      "z": "* [**风险**](https://www.kickstarter.com/projects/nanodock/risks-and-challenges)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/nanodock/use-of-ai)",
+      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/nanodock/use-of-ai)"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/590/361/957540db8d2eaaee1b209e8bf541c821_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792518390&width=680&sig=aDMqxzgKLOg6UFdzLMMjj%2BTpIYEkBfWTd80o0sMSp1I%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/933/662/2e0704e6b48a9ce29ab746672eea2d32_original.JPG?fit=scale-down&origin=ugc&q=92&v=1794981710&width=680&sig=McNaj1NY%2FN9zdqJtm7rz6hJR79VePjFXTe9E1tFOodg%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/113/123/8bfb65fb541b297ad85dfba4841ff618_original.GIF?fit=scale-down&origin=ugc&q=92&v=1789370400&width=680&sig=sKsOT9M9bHRrwRRnmMSqpbapIvqN2gDjtafsIrbfpIc%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/064/444/298514698178f334971837e587f7d4eb_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796110371&width=680&sig=K0ttIykGC0LaGnDowZU2GN2QNXLaMG8HekCop54EmyU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/799/292/04566d84abf0e52a601ed0e6160c52fe_original.jpg?fit=scale-down&origin=ugc&q=92&v=1793952346&width=680&sig=M6b8jg2UVCPdF7KyIpv8yfgWPkr9UYWazgYxqhQlfxY%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/054/661/306/1c1b8eefe070408439d93bc1f743501b_original.jpg?fit=scale-down&origin=ugc&q=92&v=1785913240&width=680&sig=t0%2BKJh0Bmxp6ovX5fRj2o7uM4shb1J18DCwK2eNkdhw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/157/499/682d2bff05ebb91cc7be6e532396717a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796919057&width=680&sig=3ruSZtjRKx2L5rcxw9OfG%2FTwVm%2FcqIcW4jD9oNwB8sE%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/735/767/d94cbb87065720224cd0d5f3edc8703d_original.gif?fit=scale-down&origin=ugc&q=92&v=1793543259&width=680&sig=MFlJKDa1LvWq9oFXTQs%2B7A2ZYPBV18bYtqam%2FYcWVbU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/999/669/2a1e97b654d954b4a0ba48f53d05a13d_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795538628&width=680&sig=oNYWnd4qdbBMjatD4aRCl7N5bOkOpJZ5EqkyyQBOVI0%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/999/711/cdae724622f2d04f1e6e7bb12d399212_original.jpg?fit=scale-down&origin=ugc&q=92&v=1795538835&width=680&sig=Iztrum10a4qAhd9vzTK5kZYioFlBc7HmXiDGT%2FrC84E%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/605/750/cb059659b888ed16bc40351aaa84f6b2_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792604629&width=680&sig=iWNpPTe0dRwP2saXwaxBZMItyHFIUnZwHaGF5zX%2F5co%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/586/387/09e9eb8b00b4c47183814b76789967fb_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792501339&width=680&sig=yoTjsdFQ106qs0s0kSkv49sld5KUE446CP08WDTC2kc%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/605/757/f541e5c00106cda48ee6579f5ae66597_original.jpg?fit=scale-down&origin=ugc&q=92&v=1792604649&width=680&sig=jpgYpqoPwBw6fjeHd18PerSD9bC%2FXp3gGtqOX4J7HCM%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/573/567/ca70589d30ab1fd890ce37b93348c2b2_original.gif?fit=scale-down&origin=ugc&q=92&v=1792430396&width=680&sig=LZvZVnPXXKckaiI6uBFNjnBhvsMhP9wrB3SehRUsOBs%3D"
+     },
+     {
+      "t": "p",
+      "x": "You’re All Set!",
+      "z": "一切就绪！"
+     },
+     {
+      "t": "p",
+      "x": "Now it’s time to choose your reward and welcome effortless, wireless backup into your daily routine.",
+      "z": "现在是时候选择您的奖励并欢迎轻松的无线备份进入您的日常生活。"
+     },
+     {
+      "t": "p",
+      "x": "🎁 A Little Surprise for You!",
+      "z": "🎁 给你一个小惊喜！"
+     },
+     {
+      "t": "p",
+      "x": "To say a massive thank you, the first 500 backers will get a FREE 3D-printed Micro SD Card Case with their NanoDock.",
+      "z": "为了表示衷心的感谢，前 500 名支持者将获得一个免费的 3D 打印微型 SD 卡盒及其 NanoDock。"
+     },
+     {
+      "t": "p",
+      "x": "It's our custom companion accessory for your infinite storage expansion.If you grab a 2-pack or 3-pack tier, we’ll throw in 2 or 3 matching cases so everyone in the family has their own.To keep things green and minimal, they will arrive in simple, packaging-free form—no bulky retail boxes.",
+      "z": "这是我们为您的无限存储扩展定制的配套配件。如果您选择 2 件装或 3 件装，我们将提供 2 或 3 个配套的盒子，这样家里的每个人都有自己的。为了保持绿色和简约，它们将以简单、无包装的形式到达，没有笨重的零售盒。"
+     },
+     {
+      "t": "p",
+      "x": "Your gift will ship right alongside your NanoDock order.",
+      "z": "您的礼物将与您的 NanoDock 订单一起发货。"
      }
     ]
    }
