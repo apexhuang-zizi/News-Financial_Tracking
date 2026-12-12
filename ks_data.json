@@ -1,10 +1,10 @@
 [
  {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T19:30:22+07:00",
+  "generatedAt": "2026-12-12T22:14:11+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
   "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
-  "poolSize": 39,
+  "poolSize": 40,
   "projects": [
    {
     "id": 1114943611,
@@ -18,11 +18,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 20000.0,
-    "pledged": 1039957.0,
-    "usdPledged": "1039957.0",
+    "pledged": 1045284.0,
+    "usdPledged": "1045284.0",
     "goalUsd": 20000.0,
-    "percentFunded": 5199.785,
-    "backers": 5667,
+    "percentFunded": 5226.42,
+    "backers": 5691,
     "deadline": 1797786338,
     "launchedAt": 1794330338,
     "staffPick": true,
@@ -34,10 +34,10 @@
      "ai",
      "voice"
     ],
-    "score": 0.8671,
+    "score": 0.8673,
     "coverRemote": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794479140&width=1024&sig=UyS8SPLXyzmBY%2F9PRysXGpHgxxhcWCnbmpytFMtf8j0%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797033610-30MQIosW0xeHD%2BfyaMueUTH97Vv2aX2ZXcHuXhwiH7U%3D/projects/5413240/video-1476329-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797033610-30MQIosW0xeHD%2BfyaMueUTH97Vv2aX2ZXcHuXhwiH7U%3D/projects/5413240/video-1476329-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11519924,
@@ -635,11 +635,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 300000.0,
-    "pledged": 23050045.0,
-    "usdPledged": "23050045.0",
+    "pledged": 23080861.0,
+    "usdPledged": "23080861.0",
     "goalUsd": 300000.0,
-    "percentFunded": 7683.348333333333,
-    "backers": 37072,
+    "percentFunded": 7693.620333333334,
+    "backers": 37105,
     "deadline": 1797523230,
     "launchedAt": 1794931230,
     "staffPick": true,
@@ -647,10 +647,10 @@
      "Technology 热门"
     ],
     "kwHits": [],
-    "score": 0.7593,
+    "score": 0.7594,
     "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797075089-KHhiD0oesS6mqX12dzhW4bMgjFq%2BAZ1rBrcdG%2BsydPE%3D/projects/5339535/video-1477755-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797075089-KHhiD0oesS6mqX12dzhW4bMgjFq%2BAZ1rBrcdG%2BsydPE%3D/projects/5339535/video-1477755-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11532338,
@@ -887,11 +887,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 795109.0,
-    "usdPledged": "795109.0",
+    "pledged": 799152.0,
+    "usdPledged": "799152.0",
     "goalUsd": 10000.0,
-    "percentFunded": 7951.090000000001,
-    "backers": 4976,
+    "percentFunded": 7991.5199999999995,
+    "backers": 5002,
     "deadline": 1799244023,
     "launchedAt": 1794924023,
     "staffPick": true,
@@ -903,10 +903,10 @@
      "ai",
      "mechanical keyboard"
     ],
-    "score": 0.6455,
+    "score": 0.6725,
     "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797059147-xDlgaI8ptUNmz2W8WjN%2B21J3tMV4SB2LTJqIYppFlVk%3D/projects/5405349/video-1477659-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797059147-xDlgaI8ptUNmz2W8WjN%2B21J3tMV4SB2LTJqIYppFlVk%3D/projects/5405349/video-1477659-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11498595,
@@ -1242,8 +1242,8 @@
     ],
     "score": 0.6426,
     "coverRemote": "https://i.kickstarter.com/assets/055/844/471/28e45442589d98f5a3ca70e4b1ad1b86_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794319151&width=1024&sig=P2YYn7Sn%2FXb0XdEhJrZSbBgZDHrSbIhHXVdhxreLG1k%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797026627-yr0s2IyOoa%2BTGZWfn9NeDK9%2FDA%2BB6IdJpwZ2rD9%2B4dk%3D/projects/5296061/video-1474236-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797026627-yr0s2IyOoa%2BTGZWfn9NeDK9%2FDA%2BB6IdJpwZ2rD9%2B4dk%3D/projects/5296061/video-1474236-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 0,
@@ -1666,11 +1666,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 5000.0,
-    "pledged": 111958.0,
-    "usdPledged": "111958.0",
+    "pledged": 113080.0,
+    "usdPledged": "113080.0",
     "goalUsd": 5000.0,
-    "percentFunded": 2239.16,
-    "backers": 1041,
+    "percentFunded": 2261.6,
+    "backers": 1050,
     "deadline": 1798286776,
     "launchedAt": 1795694776,
     "staffPick": false,
@@ -1681,10 +1681,10 @@
     "kwHits": [
      "ai"
     ],
-    "score": 0.6292,
+    "score": 0.6296,
     "coverRemote": "https://i.kickstarter.com/assets/056/170/093/b5f6d640848947b7443db5c02bc4a476_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1797023101&width=1024&sig=UYvT2toAmXJItSSC105FG4UA%2BftqMyssB70JcKKCBTU%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797007701-GtqV5HShLs6ondXvQ82qlfXoOn5zEyMoXrMr9MBe5Nc%3D/projects/5345092/video-1475969-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797007701-GtqV5HShLs6ondXvQ82qlfXoOn5zEyMoXrMr9MBe5Nc%3D/projects/5345092/video-1475969-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11474668,
