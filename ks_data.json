@@ -1,11 +1,91 @@
 [
  {
   "date": "2026-12-13",
-  "generatedAt": "2026-12-13T19:30:35+07:00",
+  "generatedAt": "2026-12-13T21:01:53+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
   "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
-  "poolSize": 42,
+  "poolSize": 36,
   "projects": [
+   {
+    "id": 368265392,
+    "name": "Flipper One — Open Linux Multi-tool",
+    "blurb": "Open Linux Multi-tool based on a powerful ARM processor. Network toolkit expandable with modules.",
+    "url": "https://www.kickstarter.com/projects/flipper-devices/flipper-one",
+    "category": "Gadgets",
+    "creator": "Flipper Devices Inc.",
+    "location": "Claymont, DE",
+    "country": "the United States",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "goal": 300000.0,
+    "pledged": 23375599.0,
+    "usdPledged": "23375599.0",
+    "goalUsd": 300000.0,
+    "percentFunded": 7791.8663333333325,
+    "backers": 37432,
+    "deadline": 1797523230,
+    "launchedAt": 1794931230,
+    "staffPick": true,
+    "sources": [
+     "Technology 热门"
+    ],
+    "kwHits": [],
+    "score": 0.7598,
+    "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [
+     {
+      "id": 11532338,
+      "price": 359.0,
+      "title": "Flipper One — Pre-order Special",
+      "desc": "Exclusive price for Pre-order coupon holders only\\n35% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 13257,
+      "limit": null,
+      "remaining": null,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498029,
+      "price": 399.0,
+      "title": "Flipper One — Kickstarter Special",
+      "desc": "Limited Kickstarter Special Price\\n25% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 8069,
+      "limit": 15000,
+      "remaining": 6931,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498062,
+      "price": 759.0,
+      "title": "Ultimate Bundle — F1 + 5G + SDR + LoRa",
+      "desc": "Limited Early Bird Price\\n35% Off Estimate Retail Price\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
+      "backers": 9757,
+      "limit": null,
+      "remaining": null,
+      "eta": 1814400000,
+      "shipping": "restricted"
+     }
+    ],
+    "rewardsTotal": 18,
+    "tiersDate": "2026-12-13",
+    "tiersCarried": "",
+    "cues": [],
+    "vttLang": "",
+    "story": [
+     {
+      "t": "img",
+      "u": "https://www.kickstarter.com/favicon.ico"
+     },
+     {
+      "t": "p",
+      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "z": "该网站使用安全服务来防范恶意机器人。当网站验证您不是机器人时会显示此页面。"
+     }
+    ]
+   },
    {
     "id": 1114943611,
     "name": "Interface Ring: Your Agents, Memory, Health and Sleep.",
@@ -18,26 +98,25 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 20000.0,
-    "pledged": 1088298.0,
-    "usdPledged": "1088298.0",
+    "pledged": 1092139.0,
+    "usdPledged": "1092139.0",
     "goalUsd": 20000.0,
-    "percentFunded": 5441.490000000001,
-    "backers": 5905,
+    "percentFunded": 5460.695,
+    "backers": 5924,
     "deadline": 1797786338,
     "launchedAt": 1794330338,
     "staffPick": true,
     "sources": [
-     "Hardware 热门",
      "Technology 热门"
     ],
     "kwHits": [
      "ai",
      "voice"
     ],
-    "score": 0.8688,
+    "score": 0.7439,
     "coverRemote": "https://i.kickstarter.com/assets/055/869/797/bfcad38118e9c711060c5806e2f9c558_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794479140&width=1024&sig=UyS8SPLXyzmBY%2F9PRysXGpHgxxhcWCnbmpytFMtf8j0%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797120010-hKDi1yGAG6yCmo9IDq0L9ZsK1e9fm3m2r1qiguLWhPQ%3D/projects/5413240/video-1476329-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797120010-hKDi1yGAG6yCmo9IDq0L9ZsK1e9fm3m2r1qiguLWhPQ%3D/projects/5413240/video-1476329-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11519924,
@@ -624,423 +703,6 @@
     ]
    },
    {
-    "id": 368265392,
-    "name": "Flipper One — Open Linux Multi-tool",
-    "blurb": "Open Linux Multi-tool based on a powerful ARM processor. Network toolkit expandable with modules.",
-    "url": "https://www.kickstarter.com/projects/flipper-devices/flipper-one",
-    "category": "Gadgets",
-    "creator": "Flipper Devices Inc.",
-    "location": "Claymont, DE",
-    "country": "the United States",
-    "currency": "USD",
-    "currencySymbol": "$",
-    "goal": 300000.0,
-    "pledged": 23363139.0,
-    "usdPledged": "23363139.0",
-    "goalUsd": 300000.0,
-    "percentFunded": 7787.713,
-    "backers": 37422,
-    "deadline": 1797523230,
-    "launchedAt": 1794931230,
-    "staffPick": true,
-    "sources": [
-     "Technology 热门"
-    ],
-    "kwHits": [],
-    "score": 0.7597,
-    "coverRemote": "https://i.kickstarter.com/assets/055/987/203/5c24718c11c02c86b3fcad7fb8657e91_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795456865&width=1024&sig=0Ez3avhsm69Yi70TpW1UZ%2FkRTA%2BRpu%2BXHE1RZikRaYE%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797161491-%2FThI7GZR0InbAIf1eGoI4b15WJIr3qd0yCFCj4apAco%3D/projects/5339535/video-1477755-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797161491-%2FThI7GZR0InbAIf1eGoI4b15WJIr3qd0yCFCj4apAco%3D/projects/5339535/video-1477755-hls_playlist.m3u8",
-    "rewards": [
-     {
-      "id": 11532338,
-      "price": 359.0,
-      "title": "Flipper One — Pre-order Special",
-      "desc": "Exclusive price for Pre-order coupon holders only\\n35% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 13257,
-      "limit": null,
-      "remaining": null,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498029,
-      "price": 399.0,
-      "title": "Flipper One — Kickstarter Special",
-      "desc": "Limited Kickstarter Special Price\\n25% Off Estimate Retail Price ($550)\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 8069,
-      "limit": 15000,
-      "remaining": 6931,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498062,
-      "price": 759.0,
-      "title": "Ultimate Bundle — F1 + 5G + SDR + LoRa",
-      "desc": "Limited Early Bird Price\\n35% Off Estimate Retail Price\\n\\nShipping and taxes will be charged via our pledge manager after the campaign",
-      "backers": 9757,
-      "limit": null,
-      "remaining": null,
-      "eta": 1814400000,
-      "shipping": "restricted"
-     }
-    ],
-    "rewardsTotal": 18,
-    "tiersDate": "2026-12-13",
-    "tiersCarried": "",
-    "cues": [],
-    "vttLang": "",
-    "story": [
-     {
-      "t": "img",
-      "u": "https://www.kickstarter.com/favicon.ico"
-     },
-     {
-      "t": "p",
-      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-      "z": "该网站使用安全服务来防范恶意机器人。当网站验证您不是机器人时会显示此页面。"
-     }
-    ]
-   },
-   {
-    "id": 2110062810,
-    "name": "Rainy 75 V2: Redefining the $100 Mechanical Keyboard. Again.",
-    "blurb": "Best-sounding wireless mechanical keyboard for work & gaming: 10000 mAh battery, 17.4mm front height and 8kHz wired & wireless polling.",
-    "url": "https://www.kickstarter.com/projects/keeb/rainy75v2",
-    "category": "Hardware",
-    "creator": "Keeb Inc.",
-    "location": "Middletown, DE",
-    "country": "the United States",
-    "currency": "USD",
-    "currencySymbol": "$",
-    "goal": 10000.0,
-    "pledged": 828865.0,
-    "usdPledged": "828865.0",
-    "goalUsd": 10000.0,
-    "percentFunded": 8288.65,
-    "backers": 5189,
-    "deadline": 1799244023,
-    "launchedAt": 1794924023,
-    "staffPick": true,
-    "sources": [
-     "Hardware 热门",
-     "Technology 热门"
-    ],
-    "kwHits": [
-     "ai",
-     "mechanical keyboard"
-    ],
-    "score": 0.6947,
-    "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797145549-cUiNXQmhePeuTcIvgpu58mkXChrKJkdsM4Q7eLuS3KQ%3D/projects/5405349/video-1477659-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797145549-cUiNXQmhePeuTcIvgpu58mkXChrKJkdsM4Q7eLuS3KQ%3D/projects/5405349/video-1477659-hls_playlist.m3u8",
-    "rewards": [
-     {
-      "id": 11498595,
-      "price": 105.0,
-      "title": "Returning Customer Exclusive",
-      "desc": "An exclusive price for returning customers from our official website or Amazon. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 588,
-      "limit": 3000,
-      "remaining": 2412,
-      "eta": 1798761600,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498605,
-      "price": 108.0,
-      "title": "12-Hour Launch Special",
-      "desc": "Launch pricing for the first 12 hours of the Rainy 75 V2 campaign. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 1421,
-      "limit": 2000,
-      "remaining": 579,
-      "eta": 1798761600,
-      "shipping": "restricted"
-     },
-     {
-      "id": 11498621,
-      "price": 115.0,
-      "title": "Super Early Bird",
-      "desc": "Get the Rainy 75 V2 at the Super Early Bird price. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 2499,
-      "limit": 2502,
-      "remaining": 3,
-      "eta": 1798761600,
-      "shipping": "restricted"
-     }
-    ],
-    "rewardsTotal": 16,
-    "tiersDate": "2026-12-13",
-    "tiersCarried": "",
-    "cues": [
-     [
-      0.0,
-      3.0,
-      "历史记住了一部红色手机。"
-     ],
-     [
-      5.2,
-      6.2,
-      "一行。"
-     ],
-     [
-      7.0,
-      9.0,
-      "华盛顿，飞往莫斯科。"
-     ],
-     [
-      11.1,
-      12.5,
-      "它的第一句话。"
-     ],
-     [
-      13.7,
-      15.3,
-      "每一个按键都被触动了。"
-     ],
-     [
-      17.18,
-      20.18,
-      "在莫斯科的某个地方，有人回了信息。"
-     ],
-     [
-      21.78,
-      23.38,
-      "它从来都不是电话。"
-     ],
-     [
-      24.38,
-      27.79,
-      "那是一个键盘。"
-     ],
-     [
-      27.99,
-      30.39,
-      "每个人都记得第一步。"
-     ],
-     [
-      30.99,
-      32.59,
-      "1969 年。"
-     ],
-     [
-      32.79,
-      33.99,
-      "月球轨道。"
-     ],
-     [
-      33.99,
-      36.82,
-      "发动机点火前五秒，"
-     ],
-     [
-      36.82,
-      38.99,
-      "计算机请求许可。"
-     ],
-     [
-      39.99,
-      41.99,
-      "没有用一句话来回答。"
-     ],
-     [
-      42.99,
-      44.99,
-      "答案是一把钥匙。"
-     ]
-    ],
-    "vttLang": "zh",
-    "story": [
-     {
-      "t": "p",
-      "x": "*   [**Meet Rainy 75 V2**](h:Meet-Rainy-75-V2)",
-      "z": "* [**认识 Rainy 75 V2**](h:认识 Rainy-75-V2)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**What's New**](h:What-s-New)",
-      "z": "* [**新消息**](h:新消息)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Battery, 8K & Low Front**](h:Battery-8K-Low-Front)",
-      "z": "* [**电池，8K 和低前置**](h:电池-8K-低前置)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Modules**](h:Modules)",
-      "z": "* [**模块**](h:模块)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Design & Finish**](h:Design-Finish)",
-      "z": "* [**设计与完成**](h:设计-完成)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Reviews**](h:Reviews)",
-      "z": "* [**评论**](h:评论)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Shows & Meetups**](h:Shows-Meetups)",
-      "z": "* [**演出和聚会**](h:演出-聚会)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**In Stores**](h:In-Stores)",
-      "z": "* [**店内**](h:店内)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Why This Price**](h:Why-This-Price)",
-      "z": "* [**为什么这个价格**](h:为什么这个价格)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Shipping & Support**](h:Shipping-Support)",
-      "z": "* [**运输和支持**](h：运输-支持)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Quality & Warranty**](h:Quality-Warranty)",
-      "z": "* [**质量和保修**](h:质量-保修)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Still $99**](h:Still-99)",
-      "z": "* [**仍为 99 美元**](h:仍为 99)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Risks**](https://www.kickstarter.com/projects/keeb/risks-and-challenges)",
-      "z": "* [**风险**](https://www.kickstarter.com/projects/keeb/risks-and-challenges)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**AI Use**](https://www.kickstarter.com/projects/keeb/use-of-ai)",
-      "z": "* [**人工智能使用**](https://www.kickstarter.com/projects/keeb/use-of-ai)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Environmental Commitments**](https://www.kickstarter.com/projects/keeb/environmental-commitments)",
-      "z": "* [**环境承诺**](https://www.kickstarter.com/projects/keeb/environmental-commitments)"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/920/409/cddbd730535e9ca90123597e174d4083_original.png?fit=scale-down&origin=ugc&q=100&v=1794894364&width=680&sig=MFSJHhP%2FpyUtPRSBGCTK7aCuPUwXE%2FTIiEKXzcnQu4A%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/829/398/93bcb1cceb6af9a3429b9eaf1c0b0b84_original.png?fit=scale-down&origin=ugc&q=100&v=1794226191&width=680&sig=LpLnyd2C82RqV2y0cVwqwzsqw%2FGPcqw7YwZ0KFW%2BGnE%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/926/261/4fb44fd718cf8d6e6699152c50e7e815_original.png?fit=scale-down&origin=ugc&q=100&v=1794928244&width=680&sig=Kd8xrASD1VdchTOTIZmZy7I8%2FvrciCSn%2BmLthJI8jGU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/920/473/62fa23f78eaa15eac81a0ff00d6994c6_original.png?fit=scale-down&origin=ugc&q=100&v=1794894711&width=680&sig=VVCGN%2BQJhAq%2BE1o8NEMNHkCKWlFztKksxkZkWPDzE%2B8%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/869/977/3af6b80337d91ef22a1f02f12d54fb3b_original.png?fit=scale-down&origin=ugc&q=100&v=1794480472&width=680&sig=un9KQkbpc2NKL%2BAsIgY90wIEYqKe28E4frx%2F2wYPK%2B4%3D"
-     },
-     {
-      "t": "p",
-      "x": "Keyboards make you choose. A big battery means a thick case. Speed means charging every few days. Lights mean a higher price. You pick one and give up the other.",
-      "z": "键盘让您做出选择。大电池意味着厚外壳。速度意味着每隔几天充电一次。灯意味着更高的价格。你选择一个并放弃另一个。"
-     },
-     {
-      "t": "p",
-      "x": "We spent two years refusing to pick. V2 carries 10,000 mAh and still sits 17.4 mm low at the front. It reports 8,000 times a second when you want speed, and runs up to 1,000 hours when you would rather forget the cable. Every key lights up, and the price still starts at $99.",
-      "z": "我们花了两年时间拒绝挑选。 V2 拥有 10,000 mAh 电池，正面高度仍为 17.4 毫米。当您需要速度时，它每秒报告 8,000 次；当您不想忘记电缆时，它可以运行长达 1,000 小时。每个按键都会亮起，起价仍为 99 美元。"
-     },
-     {
-      "t": "p",
-      "x": "Big battery and low front. Fast and long-lived. Bright and $99. All of it, at once.",
-      "z": "大电池和低前端。快速且寿命长。明亮，99 美元。所有这一切，一次完成。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/926/457/db6b2dd499cfbc5c27fb6667dc993ec9_original.png?fit=scale-down&origin=ugc&q=100&v=1794929399&width=680&sig=RLOw2HeklODH5CbpVI5E6a2a4P4BWwm4EwFSKfVDWUw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/925/642/58aba813f7a2fc7b7c53e3a5484bb8ff_original.png?fit=scale-down&origin=ugc&q=100&v=1794925629&width=680&sig=aJw5%2B5YkSYzArh5YAonPVyzChkbbZRREKFRkt4JAaUI%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/907/789/6c53d24e7a6da4cedee7616e10426ee0_original.gif?fit=scale-down&origin=ugc&q=92&v=1794821113&width=680&sig=4NgICU5Ww3aNnbns0%2BxTpYk7dFw4B2H9aXt1fPiJ4ok%3D"
-     },
-     {
-      "t": "p",
-      "x": "First the sound. Two switch housings: Thock, deep and round; Clack, bright and short. Pick one, or both if you want.",
-      "z": "首先是声音。两个开关外壳：Thock、深型和圆形；噼啪声，明亮而短促。如果需要，请选择其中之一或两者。"
-     },
-     {
-      "t": "p",
-      "x": "Then the feel. Three gasket mounts, soft, even and firm, that swap without tools.",
-      "z": "然后是手感。三个垫圈安装座，柔软、均匀且坚固，无需工具即可更换。"
-     },
-     {
-      "t": "p",
-      "x": "Under all of it, foams, rebuilt: six layers instead of five, so what reaches your ear is the key and nothing else. You will do this for years. Every keystroke should be one you look forward to.",
-      "z": "在所有这些之下，泡沫被重建：六层而不是五层，所以到达你耳朵的东西是关键，没有别的。你会这样做很多年。每一次击键都应该是您所期待的。"
-     },
-     {
-      "t": "p",
-      "x": "Hear the sound test:",
-      "z": "试听声音测试："
-     },
-     {
-      "t": "p",
-      "x": "256 keyboards in one case.",
-      "z": "一台机箱内有 256 个键盘。"
-     },
-     {
-      "t": "p",
-      "x": "Three gasket mounts, six foam layers, two switches. That is 256 ways to build one keyboard, or 512 if you own both switches. One press opens the case, every switch is hot-swap, and nothing needs solder or a screwdriver. Finding your sound takes minutes, not a weekend.",
-      "z": "三个垫圈安装座、六个泡沫层、两个开关。也就是说，构建一款键盘有 256 种方法，如果您拥有两台开关，则有 512 种方法。按一下即可打开外壳，每个开关都是热插拔的，不需要焊接或螺丝刀。找到你的声音只需几分钟，而不是一个周末。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/923/671/4f1ca43e42125ff5eecb080f9ec2bf12_original.gif?fit=scale-down&origin=ugc&q=92&v=1794915021&width=680&sig=wRKP5F7avuTu8h5VZP0clnl86X%2FKTbMKAoV2zPQKhXw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/830/283/d92461ac2e040f7fb90979de788aba67_original.png?fit=scale-down&origin=ugc&q=100&v=1794230783&width=680&sig=PnZY%2FQgTwJ0sZb8Vh5ctFM4omntKgy%2B8aWdm6YR8eow%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/923/586/7594ffae521bfcb286480411338db21b_original.gif?fit=scale-down&origin=ugc&q=92&v=1794914648&width=680&sig=bww1eOwi9Rvu79iaQAOXpFk9UB%2FBo3gKzVW0f9MmN0E%3D"
-     },
-     {
-      "t": "p",
-      "x": "Three gasket mounts. Swap them by hand.",
-      "z": "三个垫圈安装座。用手交换它们。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/925/324/c468d1d1f918f88d36117db79e2882f2_original.gif?fit=scale-down&origin=ugc&q=92&v=1794923854&width=680&sig=QOhOa7Y%2Fpb7e8ItVRbeDy0SQyDozvIJbmbfjJYspxGI%3D"
-     },
-     {
-      "t": "p",
-      "x": "One press and the case is open. No screws, no tools.",
-      "z": "按一下，箱子就会打开。没有螺丝，没有工具。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/925/649/e1b8ce62feb4ad554f9d03cc5db7cfd1_original.png?fit=scale-down&origin=ugc&q=100&v=1794925650&width=680&sig=mApNfTuq%2B%2FNZ523x%2FFh5zmNvxb5bCjjsZL890Wi8dcw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/923/589/6d12196d0567033984472c0359e3cc4e_original.gif?fit=scale-down&origin=ugc&q=92&v=1794914665&width=680&sig=XnL6JRdFVavLbcL4Dr75leT%2FwVvjjeV7hg2CZmsn6%2Bg%3D"
-     }
-    ]
-   },
-   {
     "id": 653025201,
     "name": "XAIStack: Modular AI Workstation NAS That Grows With You",
     "blurb": "Opus 4.6-class and GPT 5.6 Sol-Class Local AI, 224TB Storage, Dual 10GbE, PCIe 5.0 GPU Slot, 4 PCIe 4.0 M.2, Open Models, Any OS.",
@@ -1070,8 +732,8 @@
     ],
     "score": 0.6882,
     "coverRemote": "https://i.kickstarter.com/assets/055/949/037/06371acd53984e9acb640c8e060e68d4_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795083874&width=1024&sig=W177C95ODXpV1g4Oj3Ssh1Nx4F6hlRRFfAqTBM89eLI%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797089349-TcgwhtVJv8CTogAYrbELPae%2BGhtiAKlohl30FquW9XQ%3D/projects/5374388/video-1478312-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797089349-TcgwhtVJv8CTogAYrbELPae%2BGhtiAKlohl30FquW9XQ%3D/projects/5374388/video-1478312-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 11539794,
@@ -1543,6 +1205,342 @@
     ]
    },
    {
+    "id": 2110062810,
+    "name": "Rainy 75 V2: Redefining the $100 Mechanical Keyboard. Again.",
+    "blurb": "Best-sounding wireless mechanical keyboard for work & gaming: 10000 mAh battery, 17.4mm front height and 8kHz wired & wireless polling.",
+    "url": "https://www.kickstarter.com/projects/keeb/rainy75v2",
+    "category": "Hardware",
+    "creator": "Keeb Inc.",
+    "location": "Middletown, DE",
+    "country": "the United States",
+    "currency": "USD",
+    "currencySymbol": "$",
+    "goal": 10000.0,
+    "pledged": 830101.0,
+    "usdPledged": "830101.0",
+    "goalUsd": 10000.0,
+    "percentFunded": 8301.01,
+    "backers": 5196,
+    "deadline": 1799244023,
+    "launchedAt": 1794924023,
+    "staffPick": true,
+    "sources": [
+     "Technology 热门"
+    ],
+    "kwHits": [
+     "ai",
+     "mechanical keyboard"
+    ],
+    "score": 0.6614,
+    "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
+    "videoMp4": null,
+    "videoHls": null,
+    "rewards": [
+     {
+      "id": 11498595,
+      "price": 105.0,
+      "title": "Returning Customer Exclusive",
+      "desc": "An exclusive price for returning customers from our official website or Amazon. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
+      "backers": 588,
+      "limit": 3000,
+      "remaining": 2412,
+      "eta": 1798761600,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498605,
+      "price": 108.0,
+      "title": "12-Hour Launch Special",
+      "desc": "Launch pricing for the first 12 hours of the Rainy 75 V2 campaign. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
+      "backers": 1421,
+      "limit": 2000,
+      "remaining": 579,
+      "eta": 1798761600,
+      "shipping": "restricted"
+     },
+     {
+      "id": 11498621,
+      "price": 115.0,
+      "title": "Super Early Bird",
+      "desc": "Get the Rainy 75 V2 at the Super Early Bird price. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
+      "backers": 2499,
+      "limit": 2502,
+      "remaining": 3,
+      "eta": 1798761600,
+      "shipping": "restricted"
+     }
+    ],
+    "rewardsTotal": 16,
+    "tiersDate": "2026-12-13",
+    "tiersCarried": "",
+    "cues": [
+     [
+      0.0,
+      3.0,
+      "历史记住了一部红色手机。"
+     ],
+     [
+      5.2,
+      6.2,
+      "一行。"
+     ],
+     [
+      7.0,
+      9.0,
+      "华盛顿，飞往莫斯科。"
+     ],
+     [
+      11.1,
+      12.5,
+      "它的第一句话。"
+     ],
+     [
+      13.7,
+      15.3,
+      "每一个按键都被触动了。"
+     ],
+     [
+      17.18,
+      20.18,
+      "在莫斯科的某个地方，有人回了信息。"
+     ],
+     [
+      21.78,
+      23.38,
+      "它从来都不是电话。"
+     ],
+     [
+      24.38,
+      27.79,
+      "那是一个键盘。"
+     ],
+     [
+      27.99,
+      30.39,
+      "每个人都记得第一步。"
+     ],
+     [
+      30.99,
+      32.59,
+      "1969 年。"
+     ],
+     [
+      32.79,
+      33.99,
+      "月球轨道。"
+     ],
+     [
+      33.99,
+      36.82,
+      "发动机点火前五秒，"
+     ],
+     [
+      36.82,
+      38.99,
+      "计算机请求许可。"
+     ],
+     [
+      39.99,
+      41.99,
+      "没有用一句话来回答。"
+     ],
+     [
+      42.99,
+      44.99,
+      "答案是一把钥匙。"
+     ]
+    ],
+    "vttLang": "zh",
+    "story": [
+     {
+      "t": "p",
+      "x": "*   [**Meet Rainy 75 V2**](h:Meet-Rainy-75-V2)",
+      "z": "* [**认识 Rainy 75 V2**](h:认识 Rainy-75-V2)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**What's New**](h:What-s-New)",
+      "z": "* [**新消息**](h:新消息)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Battery, 8K & Low Front**](h:Battery-8K-Low-Front)",
+      "z": "* [**电池，8K 和低前置**](h:电池-8K-低前置)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Modules**](h:Modules)",
+      "z": "* [**模块**](h:模块)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Design & Finish**](h:Design-Finish)",
+      "z": "* [**设计与完成**](h:设计-完成)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Reviews**](h:Reviews)",
+      "z": "* [**评论**](h:评论)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Shows & Meetups**](h:Shows-Meetups)",
+      "z": "* [**演出和聚会**](h:演出-聚会)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**In Stores**](h:In-Stores)",
+      "z": "* [**店内**](h:店内)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Why This Price**](h:Why-This-Price)",
+      "z": "* [**为什么这个价格**](h:为什么这个价格)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Shipping & Support**](h:Shipping-Support)",
+      "z": "* [**运输和支持**](h：运输-支持)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Quality & Warranty**](h:Quality-Warranty)",
+      "z": "* [**质量和保修**](h:质量-保修)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Still $99**](h:Still-99)",
+      "z": "* [**仍为 99 美元**](h:仍为 99)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Risks**](https://www.kickstarter.com/projects/keeb/risks-and-challenges)",
+      "z": "* [**风险**](https://www.kickstarter.com/projects/keeb/risks-and-challenges)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**AI Use**](https://www.kickstarter.com/projects/keeb/use-of-ai)",
+      "z": "* [**人工智能使用**](https://www.kickstarter.com/projects/keeb/use-of-ai)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Environmental Commitments**](https://www.kickstarter.com/projects/keeb/environmental-commitments)",
+      "z": "* [**环境承诺**](https://www.kickstarter.com/projects/keeb/environmental-commitments)"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/920/409/cddbd730535e9ca90123597e174d4083_original.png?fit=scale-down&origin=ugc&q=100&v=1794894364&width=680&sig=MFSJHhP%2FpyUtPRSBGCTK7aCuPUwXE%2FTIiEKXzcnQu4A%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/829/398/93bcb1cceb6af9a3429b9eaf1c0b0b84_original.png?fit=scale-down&origin=ugc&q=100&v=1794226191&width=680&sig=LpLnyd2C82RqV2y0cVwqwzsqw%2FGPcqw7YwZ0KFW%2BGnE%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/926/261/4fb44fd718cf8d6e6699152c50e7e815_original.png?fit=scale-down&origin=ugc&q=100&v=1794928244&width=680&sig=Kd8xrASD1VdchTOTIZmZy7I8%2FvrciCSn%2BmLthJI8jGU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/920/473/62fa23f78eaa15eac81a0ff00d6994c6_original.png?fit=scale-down&origin=ugc&q=100&v=1794894711&width=680&sig=VVCGN%2BQJhAq%2BE1o8NEMNHkCKWlFztKksxkZkWPDzE%2B8%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/869/977/3af6b80337d91ef22a1f02f12d54fb3b_original.png?fit=scale-down&origin=ugc&q=100&v=1794480472&width=680&sig=un9KQkbpc2NKL%2BAsIgY90wIEYqKe28E4frx%2F2wYPK%2B4%3D"
+     },
+     {
+      "t": "p",
+      "x": "Keyboards make you choose. A big battery means a thick case. Speed means charging every few days. Lights mean a higher price. You pick one and give up the other.",
+      "z": "键盘让您做出选择。大电池意味着厚外壳。速度意味着每隔几天充电一次。灯意味着更高的价格。你选择一个并放弃另一个。"
+     },
+     {
+      "t": "p",
+      "x": "We spent two years refusing to pick. V2 carries 10,000 mAh and still sits 17.4 mm low at the front. It reports 8,000 times a second when you want speed, and runs up to 1,000 hours when you would rather forget the cable. Every key lights up, and the price still starts at $99.",
+      "z": "我们花了两年时间拒绝挑选。 V2 拥有 10,000 mAh 电池，正面高度仍为 17.4 毫米。当您需要速度时，它每秒报告 8,000 次；当您不想忘记电缆时，它可以运行长达 1,000 小时。每个按键都会亮起，起价仍为 99 美元。"
+     },
+     {
+      "t": "p",
+      "x": "Big battery and low front. Fast and long-lived. Bright and $99. All of it, at once.",
+      "z": "大电池和低前端。快速且寿命长。明亮，99 美元。所有这一切，一次完成。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/926/457/db6b2dd499cfbc5c27fb6667dc993ec9_original.png?fit=scale-down&origin=ugc&q=100&v=1794929399&width=680&sig=RLOw2HeklODH5CbpVI5E6a2a4P4BWwm4EwFSKfVDWUw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/925/642/58aba813f7a2fc7b7c53e3a5484bb8ff_original.png?fit=scale-down&origin=ugc&q=100&v=1794925629&width=680&sig=aJw5%2B5YkSYzArh5YAonPVyzChkbbZRREKFRkt4JAaUI%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/907/789/6c53d24e7a6da4cedee7616e10426ee0_original.gif?fit=scale-down&origin=ugc&q=92&v=1794821113&width=680&sig=4NgICU5Ww3aNnbns0%2BxTpYk7dFw4B2H9aXt1fPiJ4ok%3D"
+     },
+     {
+      "t": "p",
+      "x": "First the sound. Two switch housings: Thock, deep and round; Clack, bright and short. Pick one, or both if you want.",
+      "z": "首先是声音。两个开关外壳：Thock、深型和圆形；噼啪声，明亮而短促。如果需要，请选择其中之一或两者。"
+     },
+     {
+      "t": "p",
+      "x": "Then the feel. Three gasket mounts, soft, even and firm, that swap without tools.",
+      "z": "然后是手感。三个垫圈安装座，柔软、均匀且坚固，无需工具即可更换。"
+     },
+     {
+      "t": "p",
+      "x": "Under all of it, foams, rebuilt: six layers instead of five, so what reaches your ear is the key and nothing else. You will do this for years. Every keystroke should be one you look forward to.",
+      "z": "在所有这些之下，泡沫被重建：六层而不是五层，所以到达你耳朵的东西是关键，没有别的。你会这样做很多年。每一次击键都应该是您所期待的。"
+     },
+     {
+      "t": "p",
+      "x": "Hear the sound test:",
+      "z": "试听声音测试："
+     },
+     {
+      "t": "p",
+      "x": "256 keyboards in one case.",
+      "z": "一台机箱内有 256 个键盘。"
+     },
+     {
+      "t": "p",
+      "x": "Three gasket mounts, six foam layers, two switches. That is 256 ways to build one keyboard, or 512 if you own both switches. One press opens the case, every switch is hot-swap, and nothing needs solder or a screwdriver. Finding your sound takes minutes, not a weekend.",
+      "z": "三个垫圈安装座、六个泡沫层、两个开关。也就是说，构建一款键盘有 256 种方法，如果您拥有两台开关，则有 512 种方法。按一下即可打开外壳，每个开关都是热插拔的，不需要焊接或螺丝刀。找到你的声音只需几分钟，而不是一个周末。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/923/671/4f1ca43e42125ff5eecb080f9ec2bf12_original.gif?fit=scale-down&origin=ugc&q=92&v=1794915021&width=680&sig=wRKP5F7avuTu8h5VZP0clnl86X%2FKTbMKAoV2zPQKhXw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/830/283/d92461ac2e040f7fb90979de788aba67_original.png?fit=scale-down&origin=ugc&q=100&v=1794230783&width=680&sig=PnZY%2FQgTwJ0sZb8Vh5ctFM4omntKgy%2B8aWdm6YR8eow%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/923/586/7594ffae521bfcb286480411338db21b_original.gif?fit=scale-down&origin=ugc&q=92&v=1794914648&width=680&sig=bww1eOwi9Rvu79iaQAOXpFk9UB%2FBo3gKzVW0f9MmN0E%3D"
+     },
+     {
+      "t": "p",
+      "x": "Three gasket mounts. Swap them by hand.",
+      "z": "三个垫圈安装座。用手交换它们。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/925/324/c468d1d1f918f88d36117db79e2882f2_original.gif?fit=scale-down&origin=ugc&q=92&v=1794923854&width=680&sig=QOhOa7Y%2Fpb7e8ItVRbeDy0SQyDozvIJbmbfjJYspxGI%3D"
+     },
+     {
+      "t": "p",
+      "x": "One press and the case is open. No screws, no tools.",
+      "z": "按一下，箱子就会打开。没有螺丝，没有工具。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/925/649/e1b8ce62feb4ad554f9d03cc5db7cfd1_original.png?fit=scale-down&origin=ugc&q=100&v=1794925650&width=680&sig=mApNfTuq%2B%2FNZ523x%2FFh5zmNvxb5bCjjsZL890Wi8dcw%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/923/589/6d12196d0567033984472c0359e3cc4e_original.gif?fit=scale-down&origin=ugc&q=92&v=1794914665&width=680&sig=XnL6JRdFVavLbcL4Dr75leT%2FwVvjjeV7hg2CZmsn6%2Bg%3D"
+     }
+    ]
+   },
+   {
     "id": 455001488,
     "name": "Octabio AI+ Robotics Kit: Build Robots. Create the Future.",
     "blurb": "Build 100+ hands-on projects, learn coding and explore AI with one STEM robotics kit for curious minds, families and makers.",
@@ -1572,8 +1570,8 @@
     ],
     "score": 0.6445,
     "coverRemote": "https://i.kickstarter.com/assets/055/844/471/28e45442589d98f5a3ca70e4b1ad1b86_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794319151&width=1024&sig=P2YYn7Sn%2FXb0XdEhJrZSbBgZDHrSbIhHXVdhxreLG1k%3D",
-    "videoMp4": "https://v2.kickstarter.com/1797113154-sinS6%2BZuvvShWrPDSxFanaXULVb13MpHf3ZD%2B26KTw8%3D/projects/5296061/video-1474236-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1797113154-sinS6%2BZuvvShWrPDSxFanaXULVb13MpHf3ZD%2B26KTw8%3D/projects/5296061/video-1474236-hls_playlist.m3u8",
+    "videoMp4": null,
+    "videoHls": null,
     "rewards": [
      {
       "id": 0,
