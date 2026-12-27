@@ -1363,7 +1363,8 @@ def main():
             return 1
         _today = next((s for s in load_snapshots() if s.get("date") == today), None)
         if _today:
-            carried = [p for p in _today.get("projects", []) if p.get("tiersCarried")]
+            carried = [p for p in _today.get("projects", [])
+                       if p.get("tiersCarried") or not p.get("rewards")]
             if not carried:
                 log("今日（%s）已由云端更新且档次数据完整，兜底任务跳过" % today)
                 return 0
