@@ -1,10 +1,10 @@
 [
  {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T14:38:05+07:00",
+  "generatedAt": "2026-12-28T19:30:03+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
   "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
-  "poolSize": 26,
+  "poolSize": 38,
   "projects": [
    {
     "id": 2110062810,
@@ -18,11 +18,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 1130802.0,
-    "usdPledged": "1130802.0",
+    "pledged": 1133997.0,
+    "usdPledged": "1133997.0",
     "goalUsd": 10000.0,
-    "percentFunded": 11308.02,
-    "backers": 7051,
+    "percentFunded": 11339.97,
+    "backers": 7069,
     "deadline": 1799244023,
     "launchedAt": 1794924023,
     "staffPick": true,
@@ -34,19 +34,19 @@
      "ai",
      "mechanical keyboard"
     ],
-    "score": 0.6729,
+    "score": 0.6647,
     "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1798445782-wvJXThze7WaPGmnZrL9rf2cSuWgSuZxTT5Bd3cKaa28%3D/projects/5405349/video-1477659-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798445782-wvJXThze7WaPGmnZrL9rf2cSuWgSuZxTT5Bd3cKaa28%3D/projects/5405349/video-1477659-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11498595,
       "price": 105.0,
       "title": "Returning Customer Exclusive",
       "desc": "An exclusive price for returning customers from our official website or Amazon. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 689,
+      "backers": 765,
       "limit": 3000,
-      "remaining": 2311,
+      "remaining": 2235,
       "eta": 1798761600,
       "shipping": "restricted"
      },
@@ -55,9 +55,9 @@
       "price": 108.0,
       "title": "12-Hour Launch Special",
       "desc": "Launch pricing for the first 12 hours of the Rainy 75 V2 campaign. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 1399,
+      "backers": 1393,
       "limit": 2000,
-      "remaining": 601,
+      "remaining": 607,
       "eta": 1798761600,
       "shipping": "restricted"
      },
@@ -66,280 +66,148 @@
       "price": 115.0,
       "title": "Super Early Bird",
       "desc": "Get the Rainy 75 V2 at the Super Early Bird price. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 3683,
-      "limit": 3686,
-      "remaining": 3,
+      "backers": 3746,
+      "limit": 3746,
+      "remaining": 0,
       "eta": 1798761600,
       "shipping": "restricted"
      }
     ],
-    "rewardsTotal": 16,
-    "tiersDate": "2026-12-24",
-    "tiersCarried": "2026-12-24",
+    "rewardsTotal": 19,
+    "tiersDate": "2026-12-28",
+    "tiersCarried": "",
     "cues": [
      [
       0.0,
       3.0,
-      "History remembers a red phone."
+      "历史铭记着那部红色电话。"
      ],
      [
       5.2,
       6.2,
-      "One line."
+      "一行"
      ],
      [
       7.0,
       9.0,
-      "Washington, to Moscow."
+      "华盛顿呼叫莫斯科。"
      ],
      [
       11.1,
       12.5,
-      "Its first words."
+      "第一次说话"
      ],
      [
       13.7,
       15.3,
-      "Touched every key."
+      "按过每个键。"
      ],
      [
       17.18,
       20.18,
-      "Somewhere in Moscow, someone typed back."
+      "莫斯科的某个地方，有人回复了消息。"
      ],
      [
       21.78,
       23.38,
-      "It was never a phone."
+      "它从来都不是一部手机。"
      ],
      [
       24.38,
       27.79,
-      "It was a keyboard."
+      "那是一块键盘。"
      ],
      [
       27.99,
       30.39,
-      "Everyone remembers the first step."
+      "每个人都记得第一步。"
      ],
      [
       30.99,
       32.59,
-      "1969."
+      "至"
      ],
      [
       32.79,
       33.99,
-      "Luna orbit."
+      "月球轨道。"
      ],
      [
       33.99,
       36.82,
-      "Five seconds before the engine lit, the"
+      "在发动机点火前五秒，"
      ],
      [
       36.82,
       38.99,
-      "computer asked for permission."
+      "电脑请求权限。"
      ],
      [
       39.99,
       41.99,
-      "It was not answered with a word."
+      "他没有回答一个字。"
      ],
      [
       42.99,
       44.99,
-      "It was answered with a key."
+      "答案是一把钥匙。"
      ]
     ],
-    "vttLang": "en",
+    "vttLang": "zh",
     "story": [
      {
-      "t": "p",
-      "x": "*   [**Meet Rainy 75 V2**](h:Meet-Rainy-75-V2)",
-      "z": "* [**认识 Rainy 75 V2**](h:Meet-Rainy-75-V2)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**What's New**](h:What-s-New)",
-      "z": "* [**最新动态**](h:What-s-New)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Battery, 8K & Low Front**](h:Battery-8K-Low-Front)",
-      "z": "* [**电池、8K 和低前置**](h:Battery-8K-Low-Front)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Modules**](h:Modules)",
-      "z": "* [**模块**](h:Modules)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Design & Finish**](h:Design-Finish)",
-      "z": "* [**设计与饰面**](h:Design-Finish)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Reviews**](h:Reviews)",
-      "z": "* [**评价**](h:Reviews)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Shows & Meetups**](h:Shows-Meetups)",
-      "z": "* [**展会与见面会**](h:Shows-Meetups)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**In Stores**](h:In-Stores)",
-      "z": "* [**实体店**](h:In-Stores)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Why This Price**](h:Why-This-Price)",
-      "z": "* [**为什么是这个价格**](h:Why-This-Price)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Shipping & Support**](h:Shipping-Support)",
-      "z": "* [**配送与支持**](h:Shipping-Support)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Quality & Warranty**](h:Quality-Warranty)",
-      "z": "* [**质量与质保**](h:Quality-Warranty)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Still $99**](h:Still-99)",
-      "z": "* [**仍为 $99**](h:Still-99)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Risks**](https://www.kickstarter.com/projects/keeb/risks-and-challenges)",
-      "z": "* [**风险**](https://www.kickstarter.com/projects/keeb/risks-and-challenges)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/keeb/use-of-ai)",
-      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/keeb/use-of-ai)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Environmental commitments**](https://www.kickstarter.com/projects/keeb/environmental-commitments)",
-      "z": "* [**环保承诺**](https://www.kickstarter.com/projects/keeb/environmental-commitments)"
-     },
-     {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/920/409/cddbd730535e9ca90123597e174d4083_original.png?fit=scale-down&origin=ugc&q=100&v=1794894364&width=680&sig=MFSJHhP%2FpyUtPRSBGCTK7aCuPUwXE%2FTIiEKXzcnQu4A%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/829/398/93bcb1cceb6af9a3429b9eaf1c0b0b84_original.png?fit=scale-down&origin=ugc&q=100&v=1794226191&width=680&sig=LpLnyd2C82RqV2y0cVwqwzsqw%2FGPcqw7YwZ0KFW%2BGnE%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/926/261/4fb44fd718cf8d6e6699152c50e7e815_original.png?fit=scale-down&origin=ugc&q=100&v=1794928244&width=680&sig=Kd8xrASD1VdchTOTIZmZy7I8%2FvrciCSn%2BmLthJI8jGU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/920/473/62fa23f78eaa15eac81a0ff00d6994c6_original.png?fit=scale-down&origin=ugc&q=100&v=1794894711&width=680&sig=VVCGN%2BQJhAq%2BE1o8NEMNHkCKWlFztKksxkZkWPDzE%2B8%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/869/977/3af6b80337d91ef22a1f02f12d54fb3b_original.png?fit=scale-down&origin=ugc&q=100&v=1794480472&width=680&sig=un9KQkbpc2NKL%2BAsIgY90wIEYqKe28E4frx%2F2wYPK%2B4%3D"
+      "u": "https://www.kickstarter.com/favicon.ico"
      },
      {
       "t": "p",
-      "x": "Keyboards make you choose. A big battery means a thick case. Speed means charging every few days. Lights mean a higher price. You pick one and give up the other.",
-      "z": "键盘让您不得不做出选择。大电池意味着厚机身。速度意味着每隔几天就要充电。灯光意味着更高的价格。您只能二选一。"
+      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "z": "本网站使用安全服务来防范恶意机器人。在网站验证您不是机器人时，会显示此页面。"
      },
      {
       "t": "p",
-      "x": "We spent two years refusing to pick. V2 carries 10,000 mAh and still sits 17.4 mm low at the front. It reports 8,000 times a second when you want speed, and runs up to 1,000 hours when you would rather forget the cable. Every key lights up, and the price still starts at $99.",
-      "z": "我们花了两年时间，拒绝做出选择。V2 搭载 10000 mAh 电池，前部厚度仍仅为 17.4 毫米。当您需要速度时，它每秒可报告 8,000 次；当您不想使用充电线时，它最长可运行 1,000 小时。每个按键都会亮起，起售价仍为 99 美元。"
+      "x": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:",
+      "z": "您的浏览器扩展程序或网络设置阻止了 www.kickstarter.com 所需的安全验证流程。要解决此问题，请尝试以下步骤："
      },
      {
       "t": "p",
-      "x": "Big battery and low front. Fast and long-lived. Bright and $99. All of it, at once.",
-      "z": "大电池，低前置。快速且持久。明亮，售价99美元。所有这些，一次到位。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/926/457/db6b2dd499cfbc5c27fb6667dc993ec9_original.png?fit=scale-down&origin=ugc&q=100&v=1794929399&width=680&sig=RLOw2HeklODH5CbpVI5E6a2a4P4BWwm4EwFSKfVDWUw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/925/642/58aba813f7a2fc7b7c53e3a5484bb8ff_original.png?fit=scale-down&origin=ugc&q=100&v=1794925629&width=680&sig=aJw5%2B5YkSYzArh5YAonPVyzChkbbZRREKFRkt4JAaUI%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/907/789/6c53d24e7a6da4cedee7616e10426ee0_original.gif?fit=scale-down&origin=ugc&q=92&v=1794821113&width=680&sig=4NgICU5Ww3aNnbns0%2BxTpYk7dFw4B2H9aXt1fPiJ4ok%3D"
+      "x": "Temporarily disable browser extensions:",
+      "z": "暂时禁用浏览器扩展："
      },
      {
       "t": "p",
-      "x": "First the sound. Two switch housings: Thock, deep and round; Clack, bright and short. Pick one, or both if you want.",
-      "z": "首先是声音。两种轴体外壳：Thock，声音低沉圆润；Clack，声音清脆短促。选择其一，或者如果您愿意，也可以两者兼有。"
+      "x": "1.   Go to your browser settings.",
+      "z": "1. 前往您的浏览器设置。"
      },
      {
       "t": "p",
-      "x": "Then the feel. Three gasket mounts, soft, even and firm, that swap without tools.",
-      "z": "然后是手感。三个垫片支架，柔软、均匀且牢固，无需工具即可更换。"
+      "x": "2.   Locate your browser extensions and temporarily disable them.",
+      "z": "2. 找到您的浏览器扩展程序，并暂时禁用它们。"
      },
      {
       "t": "p",
-      "x": "Under all of it, foams, rebuilt: six layers instead of five, so what reaches your ear is the key and nothing else. You will do this for years. Every keystroke should be one you look forward to.",
-      "z": "在所有这些之下，是经过重新设计的泡沫：六层而不是五层，因此传到您耳朵里的只有按键声，别无他物。您将多年如一日地使用它。每一次敲击键盘都应该让您充满期待。"
+      "x": "3.   Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/keeb/rainy75v2).",
+      "z": "3. 禁用浏览器扩展程序后，[刷新此页面](https://www.kickstarter.com/projects/keeb/rainy75v2)。"
      },
      {
       "t": "p",
-      "x": "Hear the sound test:",
-      "z": "听到声音"
+      "x": "Check your network settings:",
+      "z": "检查网络设置"
      },
      {
       "t": "p",
-      "x": "256 keyboards in one case.",
-      "z": "一个包装盒中装有256个键盘。"
+      "x": "1.   Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings.",
+      "z": "1. 确认您的互联网或防火墙设置是否阻止了您的设备访问“challenges.cloudflare.com”。您可能需要查阅操作系统的帮助文档或咨询网络管理员，以获取有关调整防火墙设置的指导。"
      },
      {
       "t": "p",
-      "x": "Three gasket mounts, six foam layers, two switches. That is 256 ways to build one keyboard, or 512 if you own both switches. One press opens the case, every switch is hot-swap, and nothing needs solder or a screwdriver. Finding your sound takes minutes, not a weekend.",
-      "z": "三个垫片支架、六层泡棉、两个开关。这意味着有 256 种方式可以组装一个键盘，如果您同时拥有两种轴体，则有 512 种方式。按一下即可打开外壳，每个轴体均可热插拔，无需焊接或使用螺丝刀。找到您的声音只需几分钟，而不是一个周末。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/923/671/4f1ca43e42125ff5eecb080f9ec2bf12_original.gif?fit=scale-down&origin=ugc&q=92&v=1794915021&width=680&sig=wRKP5F7avuTu8h5VZP0clnl86X%2FKTbMKAoV2zPQKhXw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/830/283/d92461ac2e040f7fb90979de788aba67_original.png?fit=scale-down&origin=ugc&q=100&v=1794230783&width=680&sig=PnZY%2FQgTwJ0sZb8Vh5ctFM4omntKgy%2B8aWdm6YR8eow%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/923/586/7594ffae521bfcb286480411338db21b_original.gif?fit=scale-down&origin=ugc&q=92&v=1794914648&width=680&sig=bww1eOwi9Rvu79iaQAOXpFk9UB%2FBo3gKzVW0f9MmN0E%3D"
+      "x": "2.   If you do not have permission to adjust network settings, try connecting to a different network.",
+      "z": "2. 如果您没有权限调整网络设置，请尝试连接到其他网络。"
      },
      {
       "t": "p",
-      "x": "Three gasket mounts. Swap them by hand.",
-      "z": "三个垫片支架。用手更换。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/925/324/c468d1d1f918f88d36117db79e2882f2_original.gif?fit=scale-down&origin=ugc&q=92&v=1794923854&width=680&sig=QOhOa7Y%2Fpb7e8ItVRbeDy0SQyDozvIJbmbfjJYspxGI%3D"
-     },
-     {
-      "t": "p",
-      "x": "One press and the case is open. No screws, no tools.",
-      "z": "一按即可打开表壳。无需螺丝，无需工具。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/925/649/e1b8ce62feb4ad554f9d03cc5db7cfd1_original.png?fit=scale-down&origin=ugc&q=100&v=1794925650&width=680&sig=mApNfTuq%2B%2FNZ523x%2FFh5zmNvxb5bCjjsZL890Wi8dcw%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/923/589/6d12196d0567033984472c0359e3cc4e_original.gif?fit=scale-down&origin=ugc&q=92&v=1794914665&width=680&sig=XnL6JRdFVavLbcL4Dr75leT%2FwVvjjeV7hg2CZmsn6%2Bg%3D"
+      "x": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/keeb/rainy75v2) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation.",
+      "z": "如果这些步骤无法解决问题，请参阅 Cloudflare 的[故障排除文档](https://www.kickstarter.com/projects/keeb/rainy75v2)，以获取更多帮助。有关如何禁用浏览器扩展程序或检查网络设置的详细指南，请参阅浏览器或设备的文档。"
      }
     ]
    },
@@ -373,8 +241,8 @@
     ],
     "score": 0.6476,
     "coverRemote": "https://i.kickstarter.com/assets/055/844/471/28e45442589d98f5a3ca70e4b1ad1b86_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1794319151&width=1024&sig=P2YYn7Sn%2FXb0XdEhJrZSbBgZDHrSbIhHXVdhxreLG1k%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1798410992-QWO%2F%2FPd5COJH%2F36NZz0r8ydiNuj57A5rJGb6BneJcug%3D/projects/5296061/video-1474236-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798410992-QWO%2F%2FPd5COJH%2F36NZz0r8ydiNuj57A5rJGb6BneJcug%3D/projects/5296061/video-1474236-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 0,
@@ -411,198 +279,188 @@
      }
     ],
     "rewardsTotal": 7,
-    "tiersDate": "2026-12-22",
-    "tiersCarried": "2026-12-22",
+    "tiersDate": "2026-12-28",
+    "tiersCarried": "",
     "cues": [
      [
       1.23,
-      3.67,
-      "如今的孩子们被屏幕包围着。"
+      3.63,
+      "如今的孩子们被屏幕包围。"
      ],
      [
-      3.67,
-      6.56,
+      3.63,
+      6.43,
       "事实上，十分之四的青少年表示他们"
      ],
      [
-      6.56,
-      9.45,
-      "几乎一直在线，但技术"
+      6.43,
+      8.23,
+      "几乎一直在线。"
      ],
      [
-      9.45,
-      9.79,
-      "不是"
+      8.23,
+      10.73,
+      "但问题不在于技术。"
      ],
      [
-      9.79,
-      11.23,
-      "问题"
+      10.73,
+      12.93,
+      "问题在于，当人们沉迷于刷屏时"
      ],
      [
-      11.23,
-      13.17,
-      "问题在于，当人们开始刷屏时"
-     ],
-     [
-      13.17,
+      12.93,
       14.96,
       "他们也可以花时间来想象，"
      ],
      [
       14.96,
-      15.35,
-      "学习"
+      16.23,
+      "学习和创作。"
      ],
      [
-      15.35,
-      17.31,
-      "和创造。"
-     ],
-     [
-      17.31,
-      19.92,
+      16.23,
+      18.8,
       "作为父母，真正的问题是我们如何"
      ],
      [
-      19.92,
-      22.39,
+      18.8,
+      21.23,
       "帮助我们的孩子更好地使用它。"
      ],
      [
-      22.39,
-      25.03,
-      "这就是Octavio AI Plus的用武之地。"
+      21.23,
+      25.23,
+      "这就是Octabio AI Plus的用武之地。"
      ],
      [
-      25.03,
-      27.69,
+      25.23,
+      27.55,
       "这是Brain-Binder机器人套件，"
      ],
      [
-      27.69,
-      30.21,
+      27.55,
+      29.75,
       "帮助孩子们将创意变为现实"
      ],
      [
-      30.21,
-      30.75,
+      29.75,
+      30.23,
       "专案"
      ],
      [
-      30.75,
-      33.23,
+      30.23,
+      32.73,
       "他们可以构建并赋予生命。"
      ],
      [
-      33.23,
-      36.19,
-      "但Octavio不仅仅是一个机器人。"
+      32.73,
+      35.73,
+      "但Octabio不仅仅是一个机器人。"
      ],
      [
-      36.19,
-      39.27,
+      35.73,
+      38.73,
       "这是一次完整的学习体验。"
      ],
      [
-      39.27,
-      41.67,
-      "采用易于组装的零件。"
+      38.73,
+      40.73,
+      "配备易于组装的零件。"
      ],
      [
-      41.67,
-      43.87,
-      "100多个项目。"
+      40.73,
+      43.23,
+      "100 多个项目。"
      ],
      [
-      43.87,
-      45.72,
-      "以及Octavio中的循序渐进课程"
+      43.23,
+      45.25,
+      "以及Octabio中的循序渐进课程"
      ],
      [
-      45.72,
-      47.61,
+      45.25,
+      47.32,
       "帮助他们从简单开始的学院"
      ],
      [
-      47.61,
-      47.99,
+      47.32,
+      47.73,
       "专案"
      ],
      [
-      47.99,
-      50.5,
+      47.73,
+      50.03,
       "并发展成为更大、更有抱负的"
      ],
      [
-      50.5,
-      51.27,
+      50.03,
+      50.73,
       "挑战"
      ],
      [
-      51.27,
-      53.92,
-      "在这个过程中，他们培养创造力，"
+      50.73,
+      54.01,
+      "在这个过程中，他们培养创造力、学习"
      ],
      [
-      53.92,
-      56.71,
-      "学习如何解决问题，并学会"
+      54.01,
+      55.73,
+      "如何解决问题，"
      ],
      [
-      56.71,
-      57.43,
-      "分享什么"
+      55.73,
+      57.73,
+      "并与他人分享他们创作的作品"
      ],
      [
-      57.43,
-      61.33,
-      "他们与家人和朋友一起创作，并且"
+      57.73,
+      58.73,
+      "家人和朋友"
      ],
      [
-      61.33,
-      64.75,
-      "也许要从小机器人开始。"
+      59.23,
+      64.47,
+      "也许这一切始于一个小机器人。"
      ],
      [
-      64.75,
-      67.34,
+      64.47,
+      67.1,
       "但总有一天，它可能会激发对"
      ],
      [
-      67.34,
-      69.67,
+      67.1,
+      69.47,
       "科学、工程，甚至太空。"
      ],
      [
-      69.67,
-      72.34,
+      69.47,
+      71.88,
       "您可能不知道他们的想法会走多远"
      ],
      [
-      72.34,
-      72.99,
+      71.88,
+      72.47,
       "拿走吧。"
      ],
      [
-      72.99,
-      75.28,
+      72.47,
+      74.97,
       "但你今天就可以为他们提供工具，"
      ],
      [
-      75.28,
-      77.11,
+      74.97,
+      76.97,
       "开始想象各种可能性。"
      ],
      [
-      77.11,
-      79.83,
+      76.97,
+      79.47,
       "他们的下一个伟大创意可能就从这里开始。"
      ],
      [
-      79.83,
-      82.15,
-      "在Kickstarter上探索Octavio AI Plus。"
+      79.47,
+      82.47,
+      "在Kickstarter上探索Octabio AI Plus。"
      ]
     ],
     "vttLang": "zh",
@@ -613,18 +471,18 @@
      },
      {
       "t": "p",
-      "x": "pledged of $20,000 pledged of $20,000 goal",
-      "z": "承诺 20,000 美元 承诺 20,000 美元目标"
+      "x": "Pledged Of Pledged Of Goal",
+      "z": "目标认捐额"
      },
      {
       "t": "p",
-      "x": "22 days to go",
-      "z": "还剩 22 天"
+      "x": "9 Days Time To Go",
+      "z": "还有 9 天"
      },
      {
       "t": "p",
       "x": "Build 100+ hands-on projects, learn coding and explore AI with one STEM robotics kit for curious minds, families and makers.",
-      "z": "使用一套 STEM 机器人套件，为好奇的头脑、家庭和创客构建 100 多个实践项目、学习编码和探索 AI。"
+      "z": "使用一套STEM机器人套件，打造100多个动手项目，学习编程并探索人工智能，适合好奇心旺盛的人、家庭和创客。"
      },
      {
       "t": "img",
@@ -632,38 +490,38 @@
      },
      {
       "t": "p",
-      "x": "First created•0 backed",
-      "z": "首次创建•0 支持"
+      "x": "First Created•Projects Backed",
+      "z": "首次创建•支持的项目"
      },
      {
       "t": "p",
       "x": "Build 100+ hands-on projects, learn coding and explore AI with one STEM robotics kit for curious minds, families and makers.",
-      "z": "使用一套 STEM 机器人套件，为好奇的头脑、家庭和创客构建 100 多个实践项目、学习编码和探索 AI。"
+      "z": "使用一套STEM机器人套件，打造100多个动手项目，学习编程并探索人工智能，适合好奇心旺盛的人、家庭和创客。"
      },
      {
       "t": "p",
-      "x": "pledged of $20,000 pledged of $20,000 goal",
-      "z": "承诺 20,000 美元 承诺 20,000 美元目标"
+      "x": "Pledged Of Pledged Of Goal",
+      "z": "目标认捐额"
      },
      {
       "t": "p",
-      "x": "22 days to go",
-      "z": "还剩 22 天"
+      "x": "9 Days Time To Go",
+      "z": "还有 9 天"
      },
      {
       "t": "p",
-      "x": "Kickstarter connects creators with backers to fund projects.",
-      "z": "Kickstarter 将创作者与支持者联系起来，为项目提供资金。"
+      "x": "Kickstarter Connects Creators",
+      "z": "Kickstarter 为创作者搭建桥梁"
      },
      {
       "t": "p",
-      "x": "Rewards aren’t guaranteed, but creators must regularly update backers.",
-      "z": "奖励无法保证，但创作者必须定期更新支持者。"
+      "x": "Rewards Arent Guaranteed",
+      "z": "奖励不予保证"
      },
      {
       "t": "p",
-      "x": "You’re only charged if the project meets its funding goal by the campaign deadline.",
-      "z": "仅当项目在活动截止日期前达到其融资目标时，您才需要付费。"
+      "x": "Youre Only Charged",
+      "z": "您只需支付"
      },
      {
       "t": "p",
@@ -672,13 +530,13 @@
      },
      {
       "t": "p",
-      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/octabioia/use-of-ai)",
+      "x": "*   [**AI Use**](https://www.kickstarter.com/projects/octabioia/use-of-ai)",
       "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/octabioia/use-of-ai)"
      },
      {
       "t": "p",
-      "x": "*   [**Environmental commitments**](https://www.kickstarter.com/projects/octabioia/environmental-commitments)",
-      "z": "* [**环境承诺**](https://www.kickstarter.com/projects/octabioia/environmental-commitments)"
+      "x": "*   [**Environmental Commitments**](https://www.kickstarter.com/projects/octabioia/environmental-commitments)",
+      "z": "* [**环保承诺**](https://www.kickstarter.com/projects/octabioia/environmental-commitments)"
      },
      {
       "t": "img",
@@ -731,67 +589,67 @@
      {
       "t": "p",
       "x": "Mass production & manufacturing scale-up While Octabio IA+ is in its final design and ready for mass production, scaling from pilot batches to large-volume manufacturing can introduce variability in assembly, finishing, and quality. We will mitigate this with clearly defined production checkpoints, functional testing, and quality control processes before units ship. Component sourcing & supply chain volatility Electronics supply chains can change quickly due to lead times, allocation, and unexpected shortages. To reduce this risk, we plan component procurement early, keep alternative suppliers for critical parts, and prioritize substitutions that do not affect the user experience or functionality. Shipping, customs & delivery timelines International shipping timelines can be affected by customs clearance, regional restrictions, and carrier performance. We will ship in organized batches, provide tracking whenever available, and keep backers updated with clear milestones. Delays—if they happen—will be communicated early with a revised timeline. Our commitment We believe transparency is part of the product. We will publish progress updates with production and shipping milestones so backers always know what stage we are in and what’s next.",
-      "z": "大规模生产和制造规模扩大 虽然 Octabio IA+ 已处于最终设计阶段并准备好进行大规模生产，但从中试批次到大批量制造的规模可能会导致装配、精加工和质量方面的变化。我们将在设备发货前通过明确定义的生产检查点、功能测试和质量控制流程来缓解这一问题。元件采购和供应链波动 由于交货时间、分配和意外短缺，电子产品供应链可能会迅速发生变化。为了降低这种风险，我们尽早计划组件采购，保留关键部件的替代供应商，并优先考虑不影响用户体验或功能的替代品。运输、海关和交付时间 国际运输时间可能会受到清关、区域限制和承运人表现的影响。我们将分批发货，尽可能提供跟踪，并为支持者提供清晰的里程碑更新。如果发生延误，我们将尽早与修改后的时间表进行沟通。我们的承诺 我们相信透明度是产品的一部分。我们将发布生产和运输里程碑的进度更新，以便支持者始终知道我们处于哪个阶段以及下一步是什么。"
+      "z": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
      },
      {
       "t": "p",
-      "x": "The owners of these works are or will be receiving credit for their work.",
-      "z": "这些作品的所有者正在或将会因其作品而获得荣誉。"
+      "x": "AI Funding Attribution",
+      "z": "人工智能资助归属"
      },
      {
       "t": "p",
-      "x": "For the database or source that I will use or will create, the consent of the persons whose works or information incorporated have been obtained.",
-      "z": "对于我将使用或将创建的数据库或来源，已获得其作品或信息纳入者的同意。"
+      "x": "AI Funding Consent",
+      "z": "AI 资金同意书"
      },
      {
       "t": "p",
-      "x": "There is or will be an opt-in or opt-out for those owners.",
-      "z": "这些所有者现在或将来可以选择加入或选择退出。"
+      "x": "AI Funding Opt",
+      "z": "AI 资助选项"
      },
      {
       "t": "p",
       "x": "This project will develop AI-powered technology. Octabio allows users to utilize pre-trained AI models or train their own image or audio classification models that are executed within Octabio (On the Edge) completely offline. This enables them to incorporate AI into their robotics projects. We currently have pre-trained models that are loaded using Scratch blocks, and we offer tutorials and support so that users can train their own models in a Python environment. However, we are developing an interface to make training models easier, which will be released in a few months.",
-      "z": "该项目将开发人工智能驱动的技术。 Octabio 允许用户利用预先训练的人工智能模型或训练自己的图像或音频分类模型，这些模型在 Octabio（边缘）中完全离线执行。这使他们能够将人工智能融入到他们的机器人项目中。目前，我们拥有使用 Scratch 块加载的预训练模型，并且提供教程和支持，以便用户可以在 Python 环境中训练自己的模型。不过，我们正在开发一个界面，使训练模型变得更加容易，该界面将在几个月后发布。"
+      "z": "QUERY LENGTH LIMIT EXCEEDED. MAX ALLOWED QUERY : 500 CHARS"
+     },
+     {
+      "t": "p",
+      "x": "Visit Environmental Resource Center To Learn",
+      "z": "访问环境资源中心了解详情"
      },
      {
       "t": "p",
       "x": "Octabio IA+ is designed to reduce its environmental impact by being a long-lasting, upgradeable platform rather than a short-lived robot. Its modular, expandable ecosystem lets users add new sensors, actuators, and projects over time without replacing the entire kit, extending the product’s useful life and helping reduce electronic waste.",
-      "z": "Octabio IA+ 旨在通过成为持久、可升级的平台而不是短命的机器人来减少对环境的影响。其模块化、可扩展的生态系统允许用户随着时间的推移添加新的传感器、执行器和项目，而无需更换整个套件，从而延长产品的使用寿命并帮助减少电子废物。"
+      "z": "Octabio IA+ 是一款经久耐用、可升级的平台，而非寿命短暂的机器人，旨在减少其对环境的影响。其模块化、可扩展的生态系统让用户能够随着时间的推移添加新的传感器、执行器和项目，而无需更换整个套件，从而延长产品的使用寿命，并有助于减少电子垃圾。"
      },
      {
       "t": "p",
-      "x": "Questions about this project? [Check out the FAQ](https://www.kickstarter.com/projects/octabioia/octabio-ai-ai-robotics-all-in-one-to-create-100-proyects//faqs)",
-      "z": "对这个项目有疑问吗？ [查看常见问题解答](https://www.kickstarter.com/projects/octabioia/octabio-ai-ai-robotics-all-in-one-to-create-100-proyects//faqs)"
+      "x": "Questions About This Project[Check Out The Faq](https://www.kickstarter.com/projects/octabioia/octabio-ai-ai-robotics-all-in-one-to-create-100-proyects//faqs)",
+      "z": "有关此项目的疑问[查看常见问题解答](https://www.kickstarter.com/projects/octabioia/octabio-ai-ai-robotics-all-in-one-to-create-100-proyects//faqs)"
      },
      {
       "t": "p",
-      "x": "Report this project to Kickstarter",
-      "z": "向 Kickstarter 报告此项目"
+      "x": "Report Project",
+      "z": "報表專案"
      },
      {
       "t": "p",
-      "x": "First created•0 backed",
-      "z": "首次创建•0 支持"
+      "x": "First Created•Projects Backed",
+      "z": "首次创建•支持的项目"
      },
      {
       "t": "p",
       "x": "ConeXalab It is an engineering innovation company focused on the environmentally sustainable management and development of Industry 5.0 and...",
-      "z": "ConeXalab 是一家专注于工业 5.0 和...的环境可持续管理和发展的工程创新公司。"
+      "z": "ConeXalab是一家工程创新公司，专注于工业5.0的环境可持续管理和发展，以及……"
      },
      {
       "t": "p",
-      "x": "Pledge amount",
-      "z": "质押金额"
+      "x": "Pledge Amount",
+      "z": "保证金"
      },
      {
       "t": "p",
-      "x": "Support the project for no reward, just because it speaks to you.",
-      "z": "支持该项目，无需任何奖励，只是因为它对您有用。"
-     },
-     {
-      "t": "p",
-      "x": "*   ![Image 31](https://i.kickstarter.com/assets/055/812/182/c0b7861d67d03fc194d0bff97cccb097_original.png?fit=scale-down&origin=ugc&q=80&v=1794067261&width=600&sig=eKAr6klxDOsNcdd%2BQpQ%2B%2Ba0Ko6ZbVxNX5%2Bjh4rP5OUY%3D)  ### Early Bird | Octabio AI Core",
-      "z": "* ![图片31](https://i.kickstarter.com/assets/055/812/182/c0b7861d67d03fc194d0bff97cccb097_original.png?fit=scale -down&origin=ugc&q=80&v=1794067261&width=600&sig=eKAr6klxDOsNcdd%2BQpQ%2B%2Ba0Ko6ZbVxNX5%2Bjh4rP5OUY%3D) ### 早鸟 | Octabio人工智能核心"
+      "x": "Support The Project For No Reward",
+      "z": "支持该项目，不领取奖励"
      }
     ]
    },
@@ -807,10 +665,10 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 20000.0,
-    "pledged": 118159.0,
-    "usdPledged": "118159.0",
+    "pledged": 118189.0,
+    "usdPledged": "118189.0",
     "goalUsd": 20000.0,
-    "percentFunded": 590.795,
+    "percentFunded": 590.9449999999999,
     "backers": 969,
     "deadline": 1798540895,
     "launchedAt": 1795516895,
@@ -824,15 +682,15 @@
     ],
     "score": 0.6272,
     "coverRemote": "https://i.kickstarter.com/assets/056/018/935/9ce87510dc883048082f84dedbc40f98_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795682885&width=1024&sig=lyK5wS6G3vdPoAAuf99hVFcdBtmYuNDvcr5tuYszNY4%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1798455770-X61pHKCjjxJiM0yuFeKPlohDHmcO%2FmEw%2F2kvd0lY%2FZg%3D/projects/5399909/video-1479005-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798455769-vGwHsS80ulRQ3QC%2FJIZJWPNfO0ptbLQr2quT%2FHkrvjk%3D/projects/5399909/video-1479005-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11469461,
       "price": 99.0,
       "title": "VIP Deposited",
       "desc": "Your AI Voice Controller, with your exclusive VIP price.",
-      "backers": 435,
+      "backers": 464,
       "limit": null,
       "remaining": null,
       "eta": 1801440000,
@@ -843,9 +701,9 @@
       "price": 119.0,
       "title": "Super Early Bird",
       "desc": "Your AI Voice Controller, with limited super early bird pricing.",
-      "backers": 377,
+      "backers": 425,
       "limit": 1000,
-      "remaining": 623,
+      "remaining": 575,
       "eta": 1801440000,
       "shipping": "unrestricted"
      },
@@ -861,24 +719,24 @@
       "shipping": "unrestricted"
      }
     ],
-    "rewardsTotal": 6,
-    "tiersDate": "2026-12-23",
-    "tiersCarried": "2026-12-23",
+    "rewardsTotal": 7,
+    "tiersDate": "2026-12-28",
+    "tiersCarried": "",
     "cues": [
      [
       0.0,
       2.48,
-      "来认识一下Patrick，一位才华横溢的导演，"
+      "这位是Patrick，一位才华横溢的导演，"
      ],
      [
       2.48,
       4.64,
-      "全面掌控，一路顺风。"
+      "全面掌控，一路顺畅。"
      ],
      [
       4.64,
       6.7,
-      "字面意思就是，我正在向他推销服装"
+      "字面意思，我正在向他推销服装"
      ],
      [
       6.7,
@@ -898,27 +756,27 @@
      [
       12.32,
       14.61,
-      "他们为什么要搬绿色沙发？"
+      "他们为什么要搬那张绿色沙发？"
      ],
      [
       14.61,
       16.08,
-      "又来？我需要一个黄球！"
+      "又来？我需要一个黄色的！"
      ],
      [
       16.08,
-      17.53,
+      17.74,
       "我不明白你为什么不能"
      ],
      [
-      17.53,
+      17.74,
       19.2,
-      "沟通。检查、检查、回放。"
+      "沟通。检查回放。"
      ],
      [
       19.2,
       21.28,
-      "只有一种法律教义，要么可以，要么不可以。"
+      "只有一种法律教学方法，或者根本没有。"
      ],
      [
       21.28,
@@ -933,7 +791,7 @@
      [
       25.36,
       26.95,
-      "太棒了！那道光真酷！好了，我们"
+      "太棒了，那道炫酷的光。好了，我们"
      ],
      [
       26.95,
@@ -957,33 +815,38 @@
      ],
      [
       33.2,
-      36.05,
-      "除非丢失更新的节点使用协助，"
+      35.32,
+      "除非节点丢失更新，否则请使用"
      ],
      [
-      36.05,
-      38.61,
+      35.32,
+      36.0,
+      "助理"
+     ],
+     [
+      36.96,
+      38.72,
       "我实在不能让他像这样受苦。"
      ],
      [
-      38.61,
+      38.72,
       38.96,
       "同时"
      ],
      [
       46.96,
-      49.67,
+      49.64,
       "一键即可保存，您的个人AI"
      ],
      [
-      49.67,
+      49.64,
       51.28,
       "控制器将完成其余工作。"
      ],
      [
       52.24,
       53.84,
-      "黄色沙发是这里的C位"
+      "黄沙发为这次活动提供了一个舞台。"
      ],
      [
       53.84,
@@ -1003,12 +866,12 @@
      [
       72.21,
       74.86,
-      "大树的伟大，大山的"
+      "大树的伟大，大山的伟大"
      ],
      [
       74.86,
       76.85,
-      "很好。不过，不，还是算了。"
+      "太好了。其实不用了，算了。"
      ],
      [
       76.85,
@@ -1017,21 +880,21 @@
      ],
      [
       77.65,
-      79.57,
-      "我正在找鬼魂或监狱。"
+      79.49,
+      "我在找一个鬼魂或Jendoshen人。"
      ],
      [
-      79.57,
-      82.53,
+      79.49,
+      82.45,
       "一键操作。AI 会聆听、记忆，并"
      ],
      [
-      82.53,
-      83.25,
+      82.45,
+      83.17,
       "外送"
      ],
      [
-      83.25,
+      83.17,
       85.17,
       "大家都准备好了吗？好了，就是这样。"
      ],
@@ -1054,57 +917,190 @@
     "vttLang": "zh",
     "story": [
      {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/476/356/5260043b3e04f3659f3e27c3d66fbaae_original.png?anim=false&fit=cover&height=338&origin=ugc&q=92&v=1791791658&width=338&sig=yg6BUmNxHOuGt0ewDaLoRvq8l%2F9dkUtYcxjcCQTHdWc%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/018/935/9ce87510dc883048082f84dedbc40f98_original.png?anim=false&fit=cover&gravity=auto&height=315&origin=ugc&q=92&v=1795682885&width=560&sig=WRO7lYCUAl2UH7tOQgQXfBkK9DqLby2SfunV4RyiSXs%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/995/212/f04c297dda883df979aea1574a44ba76_original.png?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1795512427&width=200&sig=yH77081FoKb06pPnfgdreptXTWemkI%2BSJtRz9MzuyDI%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/1639929212&quot;},&quot;title&quot;:&quot;Project"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/932/961/94b6b21812ccee884ca1cc8f656912ee_original.jpg?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1794975336&width=200&sig=xiK2cFTb27hIx%2BgCPSAx7mTsBZR6aHHJ1xCztYOtm1A%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/1103746876&quot;},&quot;title&quot;:&quot;collaborator&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci0xMDEyMTk0Njg=&quot;,&quot;name&quot;:&quot;BackerShares"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/036/933/090/e3efb6e8f631ba07b752008dae44ba30_original.jpg?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1650349501&width=200&sig=rBE3gR5SMNLJNCyS63t3euiXdVZnH0b35tSzZN3ZjsI%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/101219468&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci0xNjY4OTg4NDg=&quot;,&quot;name&quot;:&quot;BackerWeb"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/889/185/ba14a66abc114c1ff1e334a00bc2da23_original.jpg?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1794626632&width=200&sig=dXlii6BFXy9Pk2XZveNTK08B7Q6I0H4vgVppNuiC28M%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/166898848&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci04MTUwMDY0ODI=&quot;,&quot;name&quot;:&quot;Naturality"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/031/737/372/d4ba054d40034263a2d01b6e20213e4e_original.jpg?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1667804528&width=200&sig=qqAdihwjOZkGfIWK0%2FO0cFCKImRTRwfBQ5zP01cOzao%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/naturalitydigital&quot;},&quot;title&quot;:&quot;Project"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/852/488/fa32c47b1f2a90d4bbbeb762ee1d2053_original.png?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1794365091&width=200&sig=7LCP6eeSmupmpwZxltL2unbrQm88pD2ilAAap1vztdw%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/1349505410&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci0xMDg5MzYwNjcy&quot;,&quot;name&quot;:&quot;BackerPLAN"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/809/230/45afa2789ea97d6df619a7fd496e4b41_original.png?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1794034018&width=200&sig=QpjBwCQTjtMKWk1FGROqge04SoUfWWWpGXGTCDeN94k%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/1089360672&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci00OTk1OTczOTc=&quot;,&quot;name&quot;:&quot;BackerSpaces-www.backerspaces.com&quot;,&quot;imageUrl&quot;:&quot;https://i.kickstarter.com/assets/055/815/101/745317122bbebed5ff02693593ca67c8_original.jpg?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1794097045&width=200&sig=0Rth01B3sxK0NulvLIaBD3qRFe0v9m3m4p0qZNFYlic%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/499597397&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci0xMjk1NzY3NjUy&quot;,&quot;name&quot;:&quot;PledgeBox"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/219/527/6d3c97a92796db8387772436e08f39dc_original.png?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1790065943&width=200&sig=0YvgGHzl%2FXBgMYX4PyzfuAIThHbkk0pmdNlsKR2Ftps%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/1295767652&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci0xNDQ4NTEzMzI4&quot;,&quot;name&quot;:&quot;Kickbooster&quot;,&quot;imageUrl&quot;:&quot;https://i.kickstarter.com/assets/021/346/206/659c32cf7e102c2f1c3ce44dd37a297d_original.png?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1601909014&width=200&sig=GKNNuIw7wK2qmP%2BJ%2BHsPBAh5ZfAS7h3VRjpNkotwU9k%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/prettyslug&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci0xNzY0MTA5Mjcw&quot;,&quot;name&quot;:&quot;BackerONLINE&quot;,&quot;imageUrl&quot;:&quot;https://i.kickstarter.com/assets/055/843/665/6bd883e190ec7d2008074b85b239a72f_original.png?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1794314358&width=200&sig=cV9HT5cqmvhLjcVIoss2c4oJealteMG9KoJ2pmPJouQ%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/1764109270&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci03MjI4Njk4NzE=&quot;,&quot;name&quot;:&quot;HugeBackers"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/197/783/f42f64bcc6ee39b8bd77de6e2db98134_original.jpg?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1789923863&width=200&sig=Pb1Mepz8a3WUzBXr167TvDc29diHlOsPEJyoH8B93Xk%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/722869871&quot;},&quot;title&quot;:&quot;Community&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci0xOTA4NDE1OTY1&quot;,&quot;name&quot;:&quot;Jellop&quot;,&quot;imageUrl&quot;:&quot;https://i.kickstarter.com/assets/012/814/677/6069761f9cb7f03f9975d85869cf23bb_original.png?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1549029121&width=200&sig=FkId5vYL0P2N0wXNfjjh9fYZOYmUus5oFbrf9mQUGUs%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/jellop&quot;},&quot;title&quot;:&quot;Collaborator&quot;},{&quot;node&quot;:{&quot;id&quot;:&quot;VXNlci0xNDgxMjA0MzAz&quot;,&quot;name&quot;:&quot;BackerPLAN"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/030/632/45afa2789ea97d6df619a7fd496e4b41_original.png?anim=false&fit=cover&height=200&origin=ugc&q=92&v=1795779677&width=200&sig=2SIge2UY5RSLMwaHB9OcFZP%2FwCFQcuj0QTw6JTXJphk%3D&quot;,&quot;url&quot;:&quot;https://www.kickstarter.com/profile/1481204303&quot;},&quot;title&quot;:&quot;Community&quot;}]},&quot;timeline&quot;:{&quot;edges&quot;:[{&quot;node&quot;:{&quot;type&quot;:&quot;update&quot;,&quot;timestamp&quot;:1797390064,&quot;data&quot;:{&quot;id&quot;:&quot;RnJlZWZvcm1Qb3N0LTQ4ODY5NDg=&quot;}}}]},&quot;isInPostCampaignPledgingPhase&quot;:false},&quot;projectModal&quot;:{&quot;opened&quot;:false,&quot;modalType&quot;:null},&quot;watching&quot;:{&quot;projectIsLaunched&quot;:true,&quot;projectCanRemind&quot;:true,&quot;projectId&quot;:&quot;UHJvamVjdC0yMDk3NDQ5NTY1&quot;},&quot;currentUser&quot;:{}}"
+      "t": "p",
+      "x": "*   [**KOL&PR**](h:KOL-PR)",
+      "z": "* [**KOL 和公关**](h:KOL-PR)"
      },
      {
       "t": "p",
-      "x": "Designed by Genspark. Five keys. Any AI. Any app. Press and speak — done.",
-      "z": "由Genspark设计。五个按键。任何人工智能。任何应用程序。按下并说话——搞定。"
+      "x": "*   [**SECONDBRAIN**](h:SECONDBRAIN)",
+      "z": "* [**第二大脑**](h:SECONDBRAIN)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**SMART ACTIONS**](h:SMART-ACTIONS)",
+      "z": "* [**智能操作**](h:SMART-ACTIONS)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**MEETING NOTES**](h:MEETING-NOTES)",
+      "z": "* [**会议纪要**](h:MEETING-NOTES)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**CUSTOMIZABLE KEYS**](h:CUSTOMIZABLE-KEYS)",
+      "z": "* [**可自定义按键**](h:CUSTOMIZABLE-KEYS)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**HARDWARE**](h:HARDWARE)",
+      "z": "* [**硬件**](h:HARDWARE)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Details**](h:Details)",
+      "z": "* [**详情**](h:Details)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Genspark**](h:Genspark)",
+      "z": "* [**Genspark**](h:Genspark)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Why Kickstarter?**](h:Why-Kickstarter-)",
+      "z": "* [**为什么选择 Kickstarter？**](h:Why-Kickstarter-)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Timeline**](h:Timeline)",
+      "z": "* [**时间轴**](h:Timeline)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**Risks**](https://www.kickstarter.com/projects/genspark/risks-and-challenges)",
+      "z": "* [**风险**](https://www.kickstarter.com/projects/genspark/risks-and-challenges)"
+     },
+     {
+      "t": "p",
+      "x": "*   [**AI Use**](https://www.kickstarter.com/projects/genspark/use-of-ai)",
+      "z": "* [**人工智能使用**](https://www.kickstarter.com/projects/genspark/use-of-ai)"
+     },
+     {
+      "t": "p",
+      "x": "SecondBrain VoicePad is a five-key AI gadget for your desk.",
+      "z": "SecondBrain VoicePad 是一款适用于办公桌的五键式人工智能小工具。"
+     },
+     {
+      "t": "p",
+      "x": "Hold a key and talk, and clean text lands in any app on your Mac or PC. Double-tap, and your meeting turns into a transcript, a summary and next steps. The other keys do whatever you set them to: open an app, fire a shortcut, or run a whole routine.",
+      "z": "按住一个按键并说话，干净的文本就会出现在您 Mac 或 PC 上的任何应用程序中。双击，您的会议就会变成一份文字记录、一份摘要和后续步骤。其他按键可执行您设置的任何操作：打开应用程序、触发快捷方式或运行整个例程。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/016/936/55eef559657a11427262a1cebca972a4_original.png?fit=scale-down&origin=ugc&q=100&v=1795662894&width=680&sig=JREOm3CYy3QvnXxiiV5jadJvs3rtQX03wLlzWT7s1dk%3D"
+     },
+     {
+      "t": "p",
+      "x": "Emails, Slack replies, prompts for ChatGPT and Claude, notes to yourself. Most of what you type, you could just say. Hold the wide key, talk, and let go. VoicePad types it wherever your cursor is.",
+      "z": "电子邮件、Slack 回复、ChatGPT 和 Claude 的提示、写给自己的备忘录。您所输入的大部分内容，都可以直接说出来。按住宽键，说话，然后松开。VoicePad 会在光标所在的位置输入内容。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/991/934/b164cdafc480768d93c1a650d7dd14e7_original.png?fit=scale-down&origin=ugc&q=100&v=1795488269&width=680&sig=RO84H44JCRdKATcHbnPeJeKUJvIm4tXdwKJ8LEHVSl0%3D"
+     },
+     {
+      "t": "p",
+      "x": "You don't have to talk like you're reading a script. VoicePad drops the ums, the repeats and the false starts, and keeps what you meant. Voice typing is unlimited in your first year, then 4,000 words a week, free.",
+      "z": "您不必像念稿子那样说话。VoicePad会去掉“嗯”“呃”之类的语气词、重复和错误的开头，只保留您的本意。第一年语音输入无限制，之后每周可免费输入4000字。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/948/808/08816f515cfbad31b491ad210b45652d_original.png?fit=scale-down&origin=ugc&q=100&v=1795082463&width=680&sig=EbJeRkag5rDTzqwCwXOS9fkKzZQfxEYrLk%2FFG0q8h9c%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/018/952/4ded193fd4811c5cf517f2b382e6c84f_original.png?fit=scale-down&origin=ugc&q=100&v=1795682929&width=680&sig=vloM6BzIASD5FcaVS2F1DOEgfcJpvO4wPVrLgI3W3ns%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/043/119/1cb8f6f7c65485d1d63e47ea48b6a3c9_original.png?fit=scale-down&origin=ugc&q=100&v=1795937469&width=680&sig=zY9epINCQ%2FCyTI3dAI369LOeLKvH10Gdk5tIcAqsous%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/043/227/e64486226cd92badefdb6f25787e0edd_original.gif?fit=scale-down&origin=ugc&q=92&v=1795939093&width=680&sig=nNWKEuXdMcjPjnaGQUvFwzxbLcbjWSiduWmUYt2tW%2BU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/995/565/7f387db80c4b787ed46b6cf310469f11_original.gif?fit=scale-down&origin=ugc&q=92&v=1795514310&width=680&sig=DRalaTpYmyAu4D0L5Dh8pCBWUovbnhY1NyZI%2BvR9aTM%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/948/824/e9f8ed702aed982814fb1e853161e425_original.png?fit=scale-down&origin=ugc&q=100&v=1795082557&width=680&sig=oVCT1fjpBsq2kKmzdOrkTMbN30tdfsxdFs3glqd0%2FOc%3D"
+     },
+     {
+      "t": "p",
+      "x": "Made for open offices. The two mics sit right at your mouth, not across the desk in your laptop, so a quiet voice still gets every word.",
+      "z": "专为开放式办公室打造。两个麦克风位于您的嘴边，而不是在桌子对面的笔记本电脑上，因此即使声音很小，也能清晰拾取每个字。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/948/823/1b743806aaa405c882ae391bc09b98f7_original.png?fit=scale-down&origin=ugc&q=100&v=1795082554&width=680&sig=yLRSjrIIPGNWigf3s0aKtUyo%2FzgUyhgYXS895%2F8IaBg%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/957/314/ea1a3de6278bfd51122cc0654fc3ea92_original.png?fit=scale-down&origin=ugc&q=100&v=1795145219&width=680&sig=dnLi4NofLPLjFNilXG3IrCflK3vCAJGNqqKYJH%2FjVwM%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/043/448/7a97ecbc6382cfee7d170546bdaa331c_original.gif?fit=scale-down&origin=ugc&q=92&v=1795943087&width=680&sig=ov3p7f47zN3J%2FUGUgr%2FBJ762Mg0tDZOZJJHCNyO25tk%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/818/212/fed8380fbbc330d08e23853d88c69949_original.webp?fit=scale-down&origin=ugc&q=92&v=1794144402&width=680&sig=5oEe%2FwTI8sUci8UIGL7jGf8lI2r7ScdPQEh4gGg8xvg%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/055/957/768/ec67c11df56158d7d36930226bcb0f05_original.png?fit=scale-down&origin=ugc&q=100&v=1795149509&width=680&sig=ZBBnAbIBYDWUvRY4B%2BLIvjocRN%2BGSazjFTNjTuZvXOc%3D"
+     },
+     {
+      "t": "p",
+      "x": "Every key does what you tell it. Set them up in the free Genspark Super App for Mac and Windows, and choose whether each one works with a tap, a double-tap or a hold.",
+      "z": "每个按键都听从您的指令。在适用于 Mac 和 Windows 的免费 Genspark Super App 中设置它们，并选择每个按键是通过单击、双击还是长按来操作。"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/043/562/22f0fd7fbfbd61a538fc3edf4c7eeee1_original.png?fit=scale-down&origin=ugc&q=100&v=1795944110&width=680&sig=AMZTo8gIZ8D2AAMJg%2FbaBLKI0sPw9Vobl3DqWAxXhVE%3D"
+     },
+     {
+      "t": "p",
+      "x": "Smart Action is a routine on one key. Pick the press, line up the steps, and voice steps can even follow your own custom instructions. Three to start with:",
+      "z": "智能操作是一键式例程。选择按键，排列步骤，语音步骤甚至可以遵循您自己的自定义指令。首先介绍三个："
+     },
+     {
+      "t": "p",
+      "x": "• Ask Claude. Open Claude › wait 0.5 s › dictate › press Return.",
+      "z": "• 询问 Claude。打开 Claude › 等待 0.5 秒 › 口述 › 按下 Return 键。"
+     },
+     {
+      "t": "p",
+      "x": "• Voice to checklist. Open Notes › dictate › AI prompt: “Turn this into a checklist.”",
+      "z": "• 语音转为清单。打开“备忘录” › “听写” › AI 提示：“将这段内容转为清单。”"
+     },
+     {
+      "t": "p",
+      "x": "• Stand-up update. Open Slack › type “Stand-up:” › Professional Rewrite › press Return.",
+      "z": "• 站立会议最新情况。打开 Slack › 输入“站立会议：” › 专业改写 › 按下回车键。"
+     },
+     {
+      "t": "p",
+      "x": "Every key sits on a CHERRY MX Ultra Low Profile Tactile switch, CHERRY's ultra-low-profile mechanical switch, just 3.9 mm tall. The press is short and crisp with a clear tactile point, so you know it registered without looking.",
+      "z": "每个按键均采用 CHERRY MX 超薄段落轴，这是 CHERRY 的超薄机械轴，高度仅为 3.9 毫米。按键行程短促干脆，具有清晰的段落感，因此您无需看就能知道按键已触发。"
+     },
+     {
+      "t": "p",
+      "x": "Everything you use day to day is included. The 1,000 Super Agent credits that come with VoicePad are yours to use in your first year.",
+      "z": "包括您日常使用的所有内容。VoicePad随附的1,000点超级代理积分供您在第一年使用。"
+     },
+     {
+      "t": "p",
+      "x": "Already a Genspark Plus, Pro or Team member? You get unlimited voice typing with VoicePad, and transcription and translation draw on the 24 free hours a day included with your plan.",
+      "z": "已经是 Genspark Plus、Pro 或团队会员了吗？您可以使用 VoicePad 进行不限次数的语音输入，转录和翻译将计入您的套餐中包含的每天 24 小时免费额度。"
+     },
+     {
+      "t": "p",
+      "x": "*   Microphones: 2",
+      "z": "* 麦克风：2个"
      }
     ]
    },
@@ -1120,11 +1116,11 @@
     "currency": "HKD",
     "currencySymbol": "$",
     "goal": 40000.0,
-    "pledged": 2384110.0,
-    "usdPledged": "304326.4202991",
+    "pledged": 2391012.0,
+    "usdPledged": "305207.44548372",
     "goalUsd": 5105.91,
-    "percentFunded": 5960.275,
-    "backers": 868,
+    "percentFunded": 5977.53,
+    "backers": 870,
     "deadline": 1800712800,
     "launchedAt": 1796827207,
     "staffPick": true,
@@ -1136,19 +1132,19 @@
      "ai",
      "sensor"
     ],
-    "score": 0.6264,
+    "score": 0.6265,
     "coverRemote": "https://i.kickstarter.com/assets/056/257/364/176854473a3f8cf9695bc481f1ad5c1f_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1797836110&width=1024&sig=oBLQ6rnOtAqpetuTx%2FoDTPPLculN0AAvepcrscSDYm0%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1798443952-pV43i9BReCU7eQrsqL87%2FvrgKM%2F%2B%2F9jFXfn207LJydk%3D/projects/5380523/video-1483682-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798443952-pV43i9BReCU7eQrsqL87%2FvrgKM%2F%2B%2F9jFXfn207LJydk%3D/projects/5380523/video-1483682-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11573955,
       "price": 2490.0,
       "title": "[Christmas Special Offer]",
       "desc": "SAVE $206 | 39% OFF\\n\\nThe gift for anyone who loves the outdoors after dark. Nycto M6 Ultra with a spare battery for twice the time out, plus a tripod from us, free.\\n\\nThe Ultra is our top model: two lenses (wide + telephoto), 2x optical + 8x digital zoom, bigger 8µm sensors for a brighter picture in less light, up to 2,000m of range and a laser rangefinder to 1,200m.\\n\\n📦 Shipping prices are listed on the Kickstarter page and will be charged in the post-campaign survey.",
-      "backers": 149,
-      "limit": 160,
-      "remaining": 11,
+      "backers": 238,
+      "limit": 250,
+      "remaining": 12,
       "eta": 1803859200,
       "shipping": "unrestricted"
      },
@@ -1157,9 +1153,9 @@
       "price": 2537.0,
       "title": "[Launch Special Offer]",
       "desc": "SAVE $210 | 39% OFF\\n\\nReady to record from your first night out. Nycto M6 Ultra with a 128GB SD card, shipped free to your door.\\n\\nThe Ultra is our top model: two lenses (wide + telephoto), 2x optical + 8x digital zoom, bigger 8µm sensors for a brighter picture in less light, up to 2,000m of range and a laser rangefinder to 1,200m.\\n\\n📦 Shipping is free with this reward.",
-      "backers": 252,
-      "limit": 270,
-      "remaining": 18,
+      "backers": 286,
+      "limit": 300,
+      "remaining": 14,
       "eta": 1803859200,
       "shipping": "unrestricted"
      },
@@ -1168,7 +1164,7 @@
       "price": 2718.0,
       "title": "[Full Pack]",
       "desc": "SAVE $237 | 41% OFF\\n\\nFor the complete night vision experience. Nycto M6 Ultra with a spare battery, a 64GB SD card and a dual-port charging dock, so you stay powered and ready for every adventure.\\n\\nThe Ultra is our top model: two lenses (wide + telephoto), 2x optical + 8x digital zoom, bigger 8µm sensors for a brighter picture in less light, up to 2,000m of range and a laser rangefinder to 1,200m.\\n\\n📦 Shipping prices are listed on the Kickstarter page and will be charged in the post-campaign survey.",
-      "backers": 115,
+      "backers": 166,
       "limit": null,
       "remaining": null,
       "eta": 1803859200,
@@ -1176,73 +1172,73 @@
      }
     ],
     "rewardsTotal": 25,
-    "tiersDate": "2026-12-22",
-    "tiersCarried": "2026-12-22",
+    "tiersDate": "2026-12-28",
+    "tiersCarried": "",
     "cues": [
      [
       2.38,
       5.3,
-      "科尔是荒野野生动物向导"
+      "Cole 是一位野生动物荒野向导"
      ],
      [
       5.3,
       6.38,
-      "摄影师。"
+      "摄影师"
      ],
      [
       6.38,
       9.63,
-      "嘿爸爸，你能带回来更多吗？"
+      "嘿，爸爸，你还会带回来更多"
      ],
      [
       9.63,
       11.38,
-      "这些灰色的模糊的？"
+      "这些灰色毛茸茸的？"
      ],
      [
       11.38,
       13.38,
-      "这次不是。"
+      "不是这张。"
      ],
      [
       13.38,
       20.98,
-      "今晚他正在寻找白尾"
+      "今晚，他在寻找白尾。"
      ],
      [
       20.98,
       28.77,
-      "鹿，希望把它们的世界带回家。"
+      "鹿，希望将它们的世界带回家。"
      ],
      [
       28.77,
-      31.08,
-      "最后，他成为了白尾鹿"
+      31.06,
+      "他终于找到了他一直在寻找的"
      ],
      [
-      31.08,
+      31.06,
       31.77,
-      "寻找。"
+      "寻找"
      ],
      [
       31.77,
       43.58,
-      "F1.0 光圈可让更多光线进入。"
+      "F1.0光圈可让更多光线进入。"
      ],
      [
       43.58,
       46.58,
-      "8. 微米像素捕获更多光线。"
+      "8. 微米级像素捕捉更多光线。"
      ],
      [
       46.58,
       53.9,
-      "或者3.一代人工智能。"
+      "或第三代人工智能。"
      ],
      [
       53.9,
       55.9,
-      "SP 可减少噪音和重影。"
+      "SP 可减少噪点和重影。"
      ],
      [
       55.9,
@@ -1252,12 +1248,12 @@
      [
       57.9,
       69.28,
-      "这就是你所缺失的世界。"
+      "这就是您错过的世界。"
      ],
      [
       69.28,
       71.28,
-      "有东西穿过小溪。"
+      "有东西在小溪上移动。"
      ],
      [
       71.28,
@@ -1277,56 +1273,43 @@
      [
       89.73,
       107.61,
-      "10倍混合光学变焦揭晓"
+      "10 倍混合光学变焦呈现"
      ],
      [
       107.61,
       124.49,
-      "山谷对面远处的细节。"
+      "山谷对面的远处细节。"
      ],
      [
       124.49,
       126.82,
-      "他的孩子们终于度过了夜晚"
+      "他的孩子们终于熬过了漫漫长夜"
      ],
      [
       126.82,
       128.49,
-      "他的眼睛、颜色和细节。"
+      "他的眼睛、色彩和细节。"
      ],
      [
       128.49,
-      145.93,
-      "下次他的儿子就会发现"
+      148.66,
+      "下次他的儿子会发现那个世界"
      ],
      [
-      145.93,
+      148.66,
       154.42,
-      "自己的世界。"
+      "为自己。"
      ]
     ],
     "vttLang": "zh",
     "story": [
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/248/908/1d760062d9e27f6e0fb7b4682ddffe90_original.gif?fit=scale-down&origin=ugc&q=92&v=1797775317&width=680&sig=aAR70o1RJwW3joeRUv%2B9yQnlqLdhVuv2YuK0I4jfOU8%3D"
+      "u": "https://i.kickstarter.com/assets/056/321/770/c021dc04d472249f0f5d1b162d7a3696_original.gif?fit=scale-down&origin=ugc&q=92&v=1798440927&width=680&sig=clLi43XTkURkFKyAtekhLh4PGL9deskeEdgQrYZrjJI%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/248/913/d8e22becf5757e37845dbaa5c40eb8c1_original.gif?fit=scale-down&origin=ugc&q=92&v=1797775340&width=680&sig=zLsuspyBKP5Amhf1nBUh7eII9MiyNUpaWq2K%2FL8JKtc%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/248/914/a5727a9e93e6dbe6af3fc588fb622b0a_original.gif?fit=scale-down&origin=ugc&q=92&v=1797775354&width=680&sig=4rNPoIUV4OIGdfl42XC9g4QPigWcTJqI2biq7lgKc50%3D"
-     },
-     {
-      "t": "p",
-      "x": "Comment [here](https://www.kickstarter.com/projects/nyctom6/nycto-m6-ultra-all-in-one-wide-and-tele-night-vision/comments) what you love about NYCTO M6",
-      "z": "[在此](https://www.kickstarter.com/projects/nyctom6/nycto-m6-ultra-all-in-one-wide-and-tele-night-vision/comments)评论您喜欢NYCTO M6的哪些方面"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/234/827/b98e157e17f33598540893f4e48aaea9_original.gif?fit=scale-down&origin=ugc&q=92&v=1797602585&width=680&sig=1BwL%2F7JcaXPU1WywbsPFUhRoma%2FKLENPqyNVH4quGxc%3D"
+      "u": "https://i.kickstarter.com/assets/056/321/919/ae71f5351462aa23f803563700214ab1_original.png?fit=scale-down&origin=ugc&q=100&v=1798442010&width=680&sig=p2kjrpAJXNchrqlDYi3r2D7NBxWSMeTSGgyv6q1lV3o%3D"
      },
      {
       "t": "img",
@@ -1339,7 +1322,7 @@
      {
       "t": "p",
       "x": "Night vision has always made you pick one: a wide view to find it, or a long lens to see it. Zoom in on one lens and the picture turns to mush.",
-      "z": "夜视功能一直让您面临二选一的困境：用广角镜头来寻找，还是用长焦镜头来看清。用一个镜头放大，画面就会变得模糊不清。"
+      "z": "夜视功能一直让您面临一个选择：用广角视野来寻找，还是用长焦镜头来看清。用一个镜头放大，画面就会变得模糊不清。"
      },
      {
       "t": "p",
@@ -1349,7 +1332,7 @@
      {
       "t": "p",
       "x": "Scan the whole tree line, then zoom up to 10x and let the telephoto bring what you found in close, sharp and in full color, as far as 2,000m away in available light. One press tells you how far it is. Another saves it as a 4K photo.",
-      "z": "扫描整条树线，然后放大至 10 倍，让长焦镜头在现有光线下将您发现的景物拉近，呈现清晰的画面和鲜艳的色彩，最远可达 2000 米。按一下即可显示距离。再按一下，即可将其保存为 4K 照片。"
+      "z": "扫描整条树线，然后放大至 10 倍，让长焦镜头在现有光线下将您发现的景物拉近，呈现清晰的全彩影像，最远可达 2000 米。按一下即可显示距离。再按一下，即可将其保存为 4K 照片。"
      },
      {
       "t": "img",
@@ -1369,7 +1352,11 @@
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/198/660/ff3463028ddb33c5b6b20bbdc5275e8f_original.png?fit=scale-down&origin=ugc&q=100&v=1797318137&width=680&sig=Uye%2FgkUAxCzUQyZntX13hl%2FkYowsd9glL%2BQyNLlBkLU%3D"
+      "u": "https://i.kickstarter.com/assets/056/167/445/499e1fb3f8c1d10659a0ef2edc469f83_original.png?fit=scale-down&origin=ugc&q=100&v=1797003018&width=680&sig=yatd%2BjtDd3wPsebQAkrntJp%2F0yciwzvyfMklhJZRJZY%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/310/624/4513ec30cbe4360e7821093213b166c1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1798312031&width=680&sig=t6sK%2BADOWQts%2FuNf%2BOJb5IeBGiYdpLPhJrplusR%2FEw0%3D"
      },
      {
       "t": "img",
@@ -1377,106 +1364,55 @@
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/248/307/1f91daee3d93d5b0bae9d0d7d678b132_original.jpg?fit=scale-down&origin=ugc&q=92&v=1797766760&width=680&sig=6%2B6w%2FrLtFFvTsycxAC9QhGfQfm6XapAnNr36qKjZFP8%3D"
+      "u": "https://i.kickstarter.com/assets/056/198/660/ff3463028ddb33c5b6b20bbdc5275e8f_original.png?fit=scale-down&origin=ugc&q=100&v=1797318137&width=680&sig=Uye%2FgkUAxCzUQyZntX13hl%2FkYowsd9glL%2BQyNLlBkLU%3D"
      },
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/167/445/499e1fb3f8c1d10659a0ef2edc469f83_original.png?fit=scale-down&origin=ugc&q=100&v=1797003018&width=680&sig=yatd%2BjtDd3wPsebQAkrntJp%2F0yciwzvyfMklhJZRJZY%3D"
-     },
-     {
-      "t": "p",
-      "x": "Start wide and take in the whole yard at once. The 30° view holds the field, the fence line and the edge of the woods in one frame, so you catch the deer the moment it steps out.",
-      "z": "从广角开始，一次性拍下整个院子。30° 视野将田野、栅栏线和树林边缘尽收一个取景框内，因此您可以在鹿走出来的那一刻捕捉到它。"
-     },
-     {
-      "t": "p",
-      "x": "Then zoom in, up to 10x, and see it close and sharp: its ears, its coat, the way it moves. There are no lenses to swap and no second device to grab.",
-      "z": "然后放大，最高可达10倍，近距离清晰地观察：它的耳朵、它的毛发、它的动作。无需更换镜头，也无需拿起第二台设备。"
-     },
-     {
-      "t": "p",
-      "x": "It's ready about five seconds after you switch it on, so the moment doesn't end before you know what you saw.",
-      "z": "打开开关后约五秒钟即可就绪，因此在您意识到自己看到了什么之前，这一刻并不会结束。"
-     },
-     {
-      "t": "p",
-      "x": "At the heart of the M6 Ultra is a dual system: two lenses and two sensors working as one.",
-      "z": "M6 Ultra的核心是一个双系统：两个镜头和两个传感器协同工作。"
-     },
-     {
-      "t": "p",
-      "x": "A 25mm wide-angle and a 40mm telephoto run side by side, each on its own industrial-grade sensor, both live the second you switch it on. Their images blend into a single view, and as you zoom, one hands over to the other without a jump",
-      "z": "25mm 广角镜头和 40mm 长焦镜头并排工作，每个镜头都有自己的工业级传感器，两者在您打开相机的那一刻就同时启动。它们的图像融合为一个视图，当您变焦时，一个镜头会无缝切换到另一个镜头。"
-     },
-     {
-      "t": "p",
-      "x": "The big picture and the close look, from one device. Night vision has never worked like this before.",
-      "z": "一台设备，即可实现全景和特写。夜视功能从未如此出色。"
+      "u": "https://i.kickstarter.com/assets/056/310/647/d8924ac5059e458f982338c052ddac87_original.jpg?fit=scale-down&origin=ugc&q=92&v=1798312426&width=680&sig=FXAqbFOTZcKfWmRPtDpNxcxJq54AFsdOdgYm82xIaxc%3D"
      },
      {
       "t": "p",
       "x": "It's so dark you can barely see your own hand. Look through the M6, and the fox across the field is right there, in full color, its red coat sharp and clear.",
-      "z": "天色太黑了，您几乎都看不清自己的手。透过M6望去，田野对面的狐狸就在眼前，色彩鲜艳，红色的皮毛清晰可见。"
+      "z": "天色太黑，您几乎都看不清自己的手。透过M6望去，田野对面的狐狸就在眼前，色彩鲜艳，红色的皮毛清晰可见。"
      },
      {
       "t": "p",
       "x": "Sensors with 8 µm pixels and fast F1.0 and F1.2 lenses catch the faintest light, down to a rated 0.0001 lux. Full moonlight is about 0.1 lux, so that's a thousand times darker. The built-in AI chip then cleans out the grain and brings the color back.",
-      "z": "配备8 µm像素的传感器以及快速的F1.0和F1.2镜头，能够捕捉到最微弱的光线，最低可达额定0.0001勒克斯。满月时的月光亮度约为0.1勒克斯，因此这比满月时还要暗一千倍。内置的AI芯片随后会消除噪点，还原色彩。"
+      "z": "配备8 µm像素和快速F1.0及F1.2镜头，传感器能够捕捉到最微弱的光线，最低可达额定0.0001勒克斯。满月时的月光亮度约为0.1勒克斯，因此这比满月时还要暗一千倍。内置的 AI 芯片随后会消除噪点，还原色彩。"
      },
      {
       "t": "p",
       "x": "The color holds when you zoom, and your shots save in color too. All it needs is a sliver of light. Below that, switch to infrared.",
-      "z": "变焦时色彩不变，拍摄的照片也会以彩色保存。它只需要一丝光线。低于此亮度，则切换到红外模式。"
+      "z": "变焦时色彩不变，拍摄的照片也会以彩色保存。它只需要一丝光线。低于此亮度，请切换到红外模式。"
      },
      {
-      "t": "p",
-      "x": "A 40mm telephoto, an F1.2 aperture, large 1/1.79\" sensors and AI image processing work together to bring out what the dark hides. The deer at the far end of the pasture. The boat out on the lake. The barn across the valley. Now they're all in view.",
-      "z": "40mm 长焦镜头、F1.2 光圈、大尺寸 1/1.79 英寸传感器和 AI 图像处理协同工作，将黑暗中隐藏的事物显露出来。牧场尽头的鹿。湖面上的船。山谷对面的谷仓。现在，它们都尽收眼底。"
-     },
-     {
-      "t": "p",
-      "x": "With a little light to work with, such as moonlight, starlight or the last glow after sunset, you can make out a person at 500m, large wildlife at 1,000m and a building at 2,000m.",
-      "z": "在微弱的光线下，例如月光、星光或日落后的余晖，您可以在500米处辨认出一个人，在1000米处辨认出大型野生动物，在2000米处辨认出一栋建筑物。"
-     },
-     {
-      "t": "p",
-      "x": "Captured by Nycto M6 Ultra (object is ~980 meters away at 7x zoom)",
-      "z": "由Nycto M6 Ultra拍摄（物体距离约980米，7倍变焦）"
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/144/905/cba97e43ca63be49d77fead45ba7c0c3_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796822169&width=680&sig=oN1WyFUC79CQw6lYeEpMy7gwQ%2BU5bJ5Fd0n%2Be1UqUAA%3D"
      },
      {
       "t": "p",
       "x": "On most night vision, zoom just enlarges the image. A few steps in, and it's mush.",
-      "z": "在大多数夜视仪上，变焦只是放大图像。走进去几步，就变得模糊不清了。"
+      "z": "在大多数夜视仪上，变焦只是放大图像。走进去几步，就变得模糊不清。"
      },
      {
       "t": "p",
       "x": "The M6 Ultra zooms from 1x to 10x in one smooth move, like a phone. Between 4x and 6x, the telephoto takes over. The close-up comes from a real long lens with 2x optical zoom, so the detail holds. The rest of the way to 10x is digital, built on that sharper picture.",
-      "z": "M6 Ultra 可以像手机一样，一气呵成地从 1 倍变焦到 10 倍。在 4 倍到 6 倍之间，长焦镜头接管。特写镜头来自具有 2 倍光学变焦的真正长焦镜头，因此细节得以保留。从这里到 10 倍变焦的其余部分是数字变焦，建立在更清晰的图像之上。"
+      "z": "M6 Ultra 像手机一样，一气呵成地从 1 倍变焦到 10 倍。在 4 倍到 6 倍之间，长焦镜头接管。特写镜头来自具有 2 倍光学变焦的真正长焦镜头，因此细节得以保留。从这里到 10 倍变焦的其余部分是数字变焦，建立在更清晰的图像之上。"
      },
      {
       "t": "p",
-      "x": "Moonless night, too dark for color? Hold the MODE button for two seconds and switch to infrared.",
-      "z": "无月之夜，太暗而无法拍摄彩色照片？按住“模式”按钮两秒钟，切换到红外模式。"
+      "x": "A 40mm telephoto, an F1.2 aperture, large 1/1.79\" sensors and AI image processing work together to bring out what the dark hides. The deer at the far end of the pasture. The boat out on the lake. The barn across the valley. Now they're all in view.",
+      "z": "40mm 长焦镜头、F1.2 光圈、大尺寸 1/1.79 英寸传感器和 AI 图像处理技术协同工作，将黑暗中隐藏的事物显露出来。牧场尽头的鹿。湖面上的小船。山谷对面的谷仓。现在，它们都尽收眼底。"
      },
      {
       "t": "p",
-      "x": "The built-in 850nm infrared lamp lights up the scene with light your eyes can't see but the M6 can. You get a clear, high-contrast black-and-white view out to about 30m: the barn, the campsite, the near edge of the woods. And there's no flashlight glare to give you away.",
-      "z": "内置的 850 纳米红外灯用肉眼不可见但 M6 可以“看到”的光照亮场景。您将获得清晰、高对比度的黑白影像，视野可达约30米：谷仓、营地、树林边缘。而且没有手电筒的强光会暴露您的行踪。"
-     },
-     {
-      "t": "p",
-      "x": "Pick from three brightness levels to suit the scene. Use a low setting for what's close and turn it up to reach farther. Hold MODE again, and you're back to full color.",
-      "z": "从三个亮度级别中选择，以适应拍摄场景。对于近距离拍摄，请使用低亮度设置；对于远距离拍摄，请调高亮度。再次长按“模式”键，即可恢复全彩模式。"
-     },
-     {
-      "t": "p",
-      "x": "NYCTO's built-in AI chip, a 3rd-generation AI-ISP running 12.8 trillion operations per second, cuts the ghosting from shaky hands and movement as it happens. A fox crossing the field, a person walking the tree line, a slow sweep across the valley: each stays clear enough to tell what you're looking at. It all runs on the device, with no phone or internet needed.",
-      "z": "NYCTO 的内置 AI 芯片是一款第 3 代 AI-ISP，每秒可执行 12.8 万亿次运算，能够实时消除因手抖和移动造成的重影。一只狐狸穿过田野，一个人沿着树林边缘行走，镜头缓缓扫过山谷：每个画面都足够清晰，让您看清所拍摄的对象。所有这一切都在设备上运行，无需手机或互联网。"
+      "x": "With a little light to work with, such as moonlight, starlight or the last glow after sunset, you can make out a person at 500m, large wildlife at 1,000m and a building at 2,000m.",
+      "z": "在微弱的光线下，如月光、星光或日落后的余晖，您可以在500米处辨认出一个人，在1000米处辨认出大型野生动物，在2000米处辨认出一栋建筑物。"
      },
      {
       "t": "p",
       "x": "Something moves down by the creek. Is it 100m away or 400m? In the dark, you can't tell.",
-      "z": "小溪边有东西在往下游动。是100米远还是400米远？在黑暗中，您无法分辨。"
+      "z": "小溪边有东西在往下移动。是100米远还是400米远？在黑暗中，您无法分辨。"
      },
      {
       "t": "p",
@@ -1491,48 +1427,197 @@
      {
       "t": "p",
       "x": "The rangefinder comes on the M6 Ultra. It uses an eye-safe Class 1 laser, but never aim it at anyone's eyes.",
-      "z": "测距仪随M6 Ultra一同提供。它使用对眼睛安全的1类激光，但切勿将其对准任何人的眼睛。"
+      "z": "测距仪随M6 Ultra附带。它使用对眼睛安全的1类激光，但切勿将其对准任何人的眼睛。"
+     },
+     {
+      "t": "p",
+      "x": "At the heart of the M6 Ultra is a dual system: two lenses and two sensors working as one.",
+      "z": "M6 Ultra的核心是一个双系统：两个镜头和两个传感器协同工作。"
+     },
+     {
+      "t": "p",
+      "x": "A 25mm wide-angle and a 40mm telephoto run side by side, each on its own industrial-grade sensor, both live the second you switch it on. Their images blend into a single view, and as you zoom, one hands over to the other without a jump",
+      "z": "25mm 广角镜头和 40mm 长焦镜头并排工作，每个镜头都有自己的工业级传感器，两者在您打开开关的那一刻就同时启动。它们的图像融合为一个视图，当您变焦时，一个镜头会平稳地切换到另一个镜头，不会出现跳跃。"
+     },
+     {
+      "t": "p",
+      "x": "The big picture and the close look, from one device. Night vision has never worked like this before.",
+      "z": "一台设备，即可实现全景与特写。夜视功能从未如此出色。"
+     },
+     {
+      "t": "p",
+      "x": "Moonless night, too dark for color? Hold the MODE button for two seconds and switch to infrared.",
+      "z": "无月之夜，太暗而无法拍摄彩色照片？按住“模式”按钮两秒钟，切换到红外模式。"
+     },
+     {
+      "t": "p",
+      "x": "The built-in 850nm infrared lamp lights up the scene with light your eyes can't see but the M6 can. You get a clear, high-contrast black-and-white view out to about 30m: the barn, the campsite, the near edge of the woods. And there's no flashlight glare to give you away.",
+      "z": "内置的 850 纳米红外灯用肉眼看不见但 M6 能看见的光照亮场景。您可以看到约30米范围内清晰、高对比度的黑白图像：谷仓、营地、树林边缘。而且没有手电筒的强光会暴露您的行踪。"
+     },
+     {
+      "t": "p",
+      "x": "Pick from three brightness levels to suit the scene. Use a low setting for what's close and turn it up to reach farther. Hold MODE again, and you're back to full color.",
+      "z": "从三个亮度级别中选择，以适应拍摄场景。对于近距离拍摄，请使用低亮度设置；对于远距离拍摄，请调高亮度。再次长按“模式”键，即可恢复全彩模式。"
+     },
+     {
+      "t": "p",
+      "x": "NYCTO's built-in AI chip, a 3rd-generation AI-ISP running 12.8 trillion operations per second, cuts the ghosting from shaky hands and movement as it happens. A fox crossing the field, a person walking the tree line, a slow sweep across the valley: each stays clear enough to tell what you're looking at. It all runs on the device, with no phone or internet needed.",
+      "z": "NYCTO 的内置 AI 芯片是一款第 3 代 AI-ISP，每秒可执行 12.8 万亿次运算，能够实时消除因手抖和移动而产生的重影。一只狐狸穿过田野，一个人沿着树林边缘行走，镜头缓缓扫过山谷：每个画面都足够清晰，让您看清所拍摄的对象。所有操作都在设备上进行，无需手机或互联网。"
+     },
+     {
+      "t": "p",
+      "x": "Put your eye to it and the night fills the view. The distortion-corrected eyepiece shows a picture about 5 inches across, straight to the edges.",
+      "z": "将眼睛贴近目镜，夜色便映入眼帘。经过畸变校正的目镜可显示直径约5英寸的图像，一直延伸到边缘。"
+     },
+     {
+      "t": "p",
+      "x": "The soft eyecup blocks stray light, so the porch light behind you stays out of the picture. Keep your glasses on: 35mm of eye relief gives you the full view.",
+      "z": "柔软的眼罩可阻挡杂散光，因此您身后的门廊灯不会出现在画面中。戴着眼镜也能使用：35 毫米的出瞳距离让您尽享全视野。"
+     },
+     {
+      "t": "p",
+      "x": "Ten brightness levels keep the screen from dazzling you in the dark. A lux reading tells you when it's time for infrared.",
+      "z": "十级亮度调节，让屏幕在黑暗中不会刺眼。照度读数会告诉您何时该切换到红外线模式。"
+     },
+     {
+      "t": "p",
+      "x": "Keep the night just as you saw it, with one press. Every photo saves in 4K, in full color, with all the detail the telephoto brought in. Or record 2K video with sound, so you get the owl's call along with the owl.",
+      "z": "一键按下，将您所见的夜色原样留存。每张照片都以4K全彩保存，保留长焦镜头捕捉的所有细节。或者录制带声音的2K视频，这样您就能在拍到猫头鹰的同时，也录下它的叫声。"
+     },
+     {
+      "t": "p",
+      "x": "Open it on a bigger screen the next morning: the markings on the buck, the shape by the fence line. Next time you say there was something out there, you'll have the picture to prove it.",
+      "z": "第二天早上，在更大的屏幕上打开照片：雄鹿身上的斑纹，栅栏边的轮廓。下次你说外面有东西时，你就有照片可以证明了。"
      }
     ]
    },
    {
-    "id": 1341516180,
-    "name": "Hanakuto: Open-Top Self-Cleaning Litter Box",
-    "blurb": "Open-top, low-entry | Auto-clean | 304 stainless steel | AI cat ID & alerts | Odor control | Quiet | Safety sensors | No subscription",
-    "url": "https://www.kickstarter.com/projects/690970806/hanakuto-open-smart-litter-box",
-    "category": "Hardware",
-    "creator": "Hanakuto",
-    "location": "Hong Kong, Hong Kong",
-    "country": "Hong Kong",
-    "currency": "HKD",
+    "id": 1784593931,
+    "name": "Sonurevia: AI Open-Ear Earbuds with Touchscreen Case",
+    "blurb": "6-Mic AI Clear Calls | AI Translation | Smart Touchscreen Case | Directional Audio | 13mm Drivers | BT 5.4 | Up to 50H | IPX5",
+    "url": "https://www.kickstarter.com/projects/1352332493/sonurevia-ai-open-ear-earbuds-with-touchscreen-case",
+    "category": "Gadgets",
+    "creator": "Sonurevia",
+    "location": "California City, CA",
+    "country": "the United States",
+    "currency": "USD",
     "currencySymbol": "$",
-    "goal": 78888.0,
-    "pledged": 1254941.0,
-    "usdPledged": "160179.5397931",
-    "goalUsd": 10069.19,
-    "percentFunded": 1590.7882060642937,
-    "backers": 421,
-    "deadline": 1799330500,
-    "launchedAt": 1796738500,
+    "goal": 1000.0,
+    "pledged": 3420.0,
+    "usdPledged": "3420.0",
+    "goalUsd": 1000.0,
+    "percentFunded": 342.0,
+    "backers": 62,
+    "deadline": 1798549351,
+    "launchedAt": 1796821351,
     "staffPick": false,
     "sources": [
-     "Hardware 热门"
+     "AI 关键词"
     ],
     "kwHits": [
      "ai",
-     "sensor"
+     "smart"
     ],
-    "score": 0.5941,
-    "coverRemote": "https://i.kickstarter.com/assets/056/130/247/572dd7d2bad16d0098ba4a045680401c_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1796716953&width=1024&sig=Vm4hfFMt1Cx%2Fk4E9stA5YDZEJIhW3oF%2FfkDh%2BFOM8d4%3D",
-    "videoMp4": null,
-    "videoHls": null,
-    "rewards": [],
-    "rewardsTotal": 0,
-    "tiersDate": "",
+    "score": 0.5944,
+    "coverRemote": "https://i.kickstarter.com/assets/056/019/909/b20eabea5ea02ec467e95f4c125f189c_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795689302&width=1024&sig=13lyrCPWbzUJ0iNIl6uArUwg6YMJHLMMpaeooE0xGI0%3D",
+    "videoMp4": "https://v2.kickstarter.com/1798380118-aLA5sp24iLPqCVFa81vSdjFFjCEYtWMIqWo3qE%2BB8kw%3D/projects/5400774/video-1483051-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798380118-aLA5sp24iLPqCVFa81vSdjFFjCEYtWMIqWo3qE%2BB8kw%3D/projects/5400774/video-1483051-hls_playlist.m3u8",
+    "rewards": [
+     {
+      "id": 11468094,
+      "price": 46.0,
+      "title": "Launch Day Special",
+      "desc": "🎁 Get Sonurevia for Only $46\\n\\nSave $33 — 41% OFF\\n\\nExclusive launch pricing, available only during the first 72 hours of our campaign. Secure our lowest single-set price before this special offer ends!\\n\\nWhat’s Included:\\n\\n✅ Sonurevia Earbuds × 1 Pair\\n\\n✅ Full-Color Smart Touchscreen Charging Case × 1\\n\\n✅ USB-C Charging Cable × 1\\n\\n- Shipping fees and details will be collected via a survey after the campaign ends.",
+      "backers": 43,
+      "limit": null,
+      "remaining": null,
+      "eta": 1803859200,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11571821,
+      "price": 48.0,
+      "title": "Super Early Bird",
+      "desc": "🎁 Get Sonurevia for Only $48\\n\\nSave $31 — 39% OFF\\n\\nSecure your early bird savings and discover a smarter way to listen, communicate, and connect.\\n\\nWhat’s Included:\\n\\n✅ Sonurevia Earbuds × 1 Pair\\n\\n✅ Full-Color Smart Touchscreen Charging Case × 1\\n\\n✅ USB-C Charging Cable × 1\\n\\n- Shipping fees and details will be collected via a survey after the campaign ends.",
+      "backers": 9,
+      "limit": null,
+      "remaining": null,
+      "eta": 1803859200,
+      "shipping": "unrestricted"
+     },
+     {
+      "id": 11571824,
+      "price": 89.0,
+      "title": "Duo Pack",
+      "desc": "🎁 Get 2 Sonurevia Sets for Only $89\\n\\nSave $69 — 43% OFF\\n\\nOnly $44.50 per Set\\n\\nDouble the experience. Share smarter listening with someone special while enjoying even greater savings.\\n\\nWhat’s Included:\\n\\n✅ Sonurevia Earbuds × 2 Pairs\\n\\n✅ Full-Color Smart Touchscreen Charging Case × 2\\n\\n✅ USB-C Charging Cable × 2\\n\\n- Shipping fees and details will be collected via a survey after the campaign ends.",
+      "backers": 7,
+      "limit": null,
+      "remaining": null,
+      "eta": 1803859200,
+      "shipping": "unrestricted"
+     }
+    ],
+    "rewardsTotal": 5,
+    "tiersDate": "2026-12-28",
     "tiersCarried": "",
     "cues": [],
     "vttLang": "",
-    "story": []
+    "story": [
+     {
+      "t": "img",
+      "u": "https://www.kickstarter.com/favicon.ico"
+     },
+     {
+      "t": "p",
+      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "z": "本网站使用安全服务来防范恶意机器人。在网站验证您不是机器人时，会显示此页面。"
+     },
+     {
+      "t": "p",
+      "x": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:",
+      "z": "您的浏览器扩展或网络设置阻止了 www.kickstarter.com 所需的安全验证流程。要解决此问题，请尝试以下步骤："
+     },
+     {
+      "t": "p",
+      "x": "Temporarily disable browser extensions:",
+      "z": "暂时禁用浏览器扩展："
+     },
+     {
+      "t": "p",
+      "x": "1.   Go to your browser settings.",
+      "z": "1. 前往您的浏览器设置。"
+     },
+     {
+      "t": "p",
+      "x": "2.   Locate your browser extensions and temporarily disable them.",
+      "z": "2. 找到您的浏览器扩展程序，并暂时禁用它们。"
+     },
+     {
+      "t": "p",
+      "x": "3.   Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/1352332493/sonurevia-ai-open-ear-earbuds-with-touchscreen-case).",
+      "z": "3. 禁用浏览器扩展程序后，[刷新此页面](https://www.kickstarter.com/projects/1352332493/sonurevia-ai-open-ear-earbuds-with-touchscreen-case)。"
+     },
+     {
+      "t": "p",
+      "x": "Check your network settings:",
+      "z": "检查网络设置"
+     },
+     {
+      "t": "p",
+      "x": "1.   Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings.",
+      "z": "1. 确认您的互联网或防火墙设置是否阻止了您的设备访问“challenges.cloudflare.com”。您可能需要查阅操作系统的帮助文档或咨询网络管理员，以获取有关调整防火墙设置的指导。"
+     },
+     {
+      "t": "p",
+      "x": "2.   If you do not have permission to adjust network settings, try connecting to a different network.",
+      "z": "2. 如果您没有权限调整网络设置，请尝试连接到其他网络。"
+     },
+     {
+      "t": "p",
+      "x": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/1352332493/sonurevia-ai-open-ear-earbuds-with-touchscreen-case) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation.",
+      "z": "如果这些步骤无法解决问题，请参阅 Cloudflare 的[故障排除文档](https://www.kickstarter.com/projects/1352332493/sonurevia-ai-open-ear-earbuds-with-touchscreen-case)，以获取更多帮助。有关如何禁用浏览器扩展或检查网络设置的详细指南，请参阅浏览器或设备的文档。"
+     }
+    ]
    }
   ]
  },
