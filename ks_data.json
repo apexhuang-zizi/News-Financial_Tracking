@@ -1,10 +1,10 @@
 [
  {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T14:48:15+07:00",
+  "generatedAt": "2027-01-01T19:30:03+07:00",
   "source": "Kickstarter discover/advanced API + 项目详情页",
   "method": "popularity 位次 + 筹款/支持人数加权 + AI/自动化关键词加权",
-  "poolSize": 41,
+  "poolSize": 40,
   "projects": [
    {
     "id": 1831784034,
@@ -80,407 +80,299 @@
      [
       0.0,
       2.35,
-      "当你远离文明时，看到"
+      "When you're far from civilization, seeing"
      ],
      [
       2.35,
       4.64,
-      "正在发生的事情只是事情的一半。"
+      "what's happening is only half the story."
      ],
      [
       4.64,
       6.59,
-      "您还需要确切知道它在哪里"
+      "You also need to know exactly where it's"
      ],
      [
       6.59,
       7.08,
-      "发生。"
+      "happening."
      ],
      [
       7.08,
       9.16,
-      "当今的工具各自解决一个问题。"
+      "Today's tools each solve one problem."
      ],
      [
       9.16,
       11.18,
-      "运动相机记录的 GPS 轨迹如图所示"
+      "Action cameras record GPS track as show"
      ],
      [
       11.18,
       11.64,
-      "位置Location"
+      "location."
      ],
      [
       11.64,
       13.04,
-      "地图应用程序可以帮助您导航，"
+      "Mapping apps help you navigate,"
      ],
      [
       13.04,
       14.34,
-      "但它们都不能提供所有这些功能"
+      "but none of them bring all of those"
      ],
      [
       14.34,
       15.12,
-      "将各项能力结合起来"
+      "capabilities together"
      ],
      [
       15.12,
       16.96,
-      "集成在一台坚固耐用的电池供电设备中，"
+      "in one rugged battery-powered device,"
      ],
      [
       16.96,
       19.7,
-      "一台显示器-一台摄像头，或最多100台摄像头"
+      "a monitor-one camera, or up to 100 from a"
      ],
      [
       19.7,
       20.84,
-      "单一仪表板。"
+      "single dashboard."
      ],
      [
       20.84,
       23.08,
-      "每颗恒星都有自己的名字和生命"
+      "Each identified by its own name and live"
      ],
      [
       23.08,
       24.2,
-      "地图上的位置查找器"
+      "location on the map."
      ],
      [
       24.2,
       25.97,
-      "我们的软件工程师团队和"
+      "Our team of software engineers and"
      ],
      [
       25.97,
       26.44,
-      "发明者"
+      "inventors"
      ],
      [
       26.44,
       28.42,
-      "最初开发这项技术是为了"
+      "originally built this technology for the"
      ],
      [
       28.42,
       29.36,
-      "物流行业。"
+      "logistics industry."
      ],
      [
       29.36,
       31.28,
-      "我们知道贵重物品的位置"
+      "We're knowing the location of valuable"
      ],
      [
       31.28,
       32.24,
-      "资产至关重要。"
+      "assets is critical."
      ],
      [
       32.24,
       33.99,
-      "我们借鉴所学到的经验，重新设计了"
+      "We took what we learned, redesigned the"
      ],
      [
       33.99,
       35.24,
-      "从零开始打造硬件，"
+      "hardware from the ground up,"
      ],
      [
       35.24,
       37.13,
-      "并打造了一个具备以下特点的现场就绪平台："
+      "and created a field-ready platform with"
      ],
      [
       37.13,
       38.2,
-      "多日续航时间"
+      "multi-day battery life"
      ],
      [
       38.2,
       39.96,
-      "结构坚固耐用"
+      "and rugged construction for real"
      ],
      [
       39.96,
       40.56,
-      "影片"
+      "adventures."
      ],
      [
       40.56,
       42.54,
-      "对于创作者来说，Ghostcam完全"
+      "For makers, Ghostcam is completely"
      ],
      [
       42.54,
       43.24,
-      "开元"
+      "open-source."
      ],
      [
       43.24,
       45.64,
-      "使用我们的DIY套件打造您自己的产品，进行个性化定制"
+      "Build your own from our DIY kit, customize"
      ],
      [
       45.64,
       46.16,
-      "软件"
+      "software,"
      ],
      [
       46.16,
       48.36,
-      "设计新的外壳和配件，"
+      "design new enclosures and accessories,"
      ],
      [
       48.36,
       50.39,
-      "或为我们的 GitHub 贡献功能"
+      "or contribute features to our GitHub"
      ],
      [
       50.39,
       50.96,
-      "可能性。"
+      "community."
      ],
      [
       50.96,
       52.4,
-      "如果您不想自己组装，"
+      "If you'd rather skip the assembly,"
      ],
      [
       52.4,
       53.96,
-      "我们还将提供一个完整版本，"
+      "we'll also offer a fully built version"
      ],
      [
       53.96,
       55.44,
-      "准备好进入现场。"
+      "that's ready to head into the field."
      ],
      [
       55.44,
       57.31,
-      "Kickstarter将帮助我们推出我们的第一款"
+      "Kickstarter will help us launch our first"
      ],
      [
       57.31,
       58.0,
-      "生产运行"
+      "production run,"
      ],
      [
       58.0,
       59.92,
-      "扩展开源平台，"
+      "expand the open-source platform,"
      ],
      [
       59.92,
       61.97,
-      "并发展一个由创作者和"
+      "and grow a community of builders and"
      ],
      [
       61.97,
       62.48,
-      "探测器"
+      "explorers"
      ],
      [
       62.48,
       65.08,
-      "他们将决定Ghostcam的未来发展方向。"
+      "who will shape where Ghostcam goes next."
      ],
      [
       65.08,
       67.37,
-      "如果您认为最好的工具是那些"
+      "If you believe the best tools are the ones"
      ],
      [
       67.37,
       68.24,
-      "您可以做出改进，"
+      "you can improve,"
      ],
      [
       68.24,
       70.36,
-      "我们很希望您能加入我们。"
+      "we'd love to have you join us."
      ],
      [
       70.36,
       72.84,
-      "支持Ghostcam，助力打造"
+      "Back Ghostcam and help build the future of"
      ],
      [
       72.84,
       73.96,
-      "已连接 FieldCam。"
+      "Connected FieldCam."
      ]
     ],
-    "vttLang": "zh",
+    "vttLang": "en",
     "story": [
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/338/865/5be8b254cac86f5cb2845d5c0efdbb90_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1798576659&width=1024&sig=vwhHgu0mCAEhheIASMcUDGbtGmxc3cYd5r4kgXFjoig%3D"
+      "u": "https://www.kickstarter.com/favicon.ico"
      },
      {
       "t": "p",
-      "x": "pledged of $10,000 pledged of $10,000 goal",
-      "z": "已认捐 $10,000 已认捐 $10,000 目标金额"
+      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "z": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot."
      },
      {
       "t": "p",
-      "x": "58 days to go",
-      "z": "天数"
+      "x": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:",
+      "z": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:"
      },
      {
       "t": "p",
-      "x": "GHOST, a rugged stand alone surveillance cam for any application. Power automation or robotics projects with our DIY open source kit.",
-      "z": "GHOST是一款坚固耐用的独立式监控摄像头，适用于各种应用场景。使用我们的DIY开源套件为自动化或机器人项目提供动力。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/244/143/de2c5728530341518eb0d7003e206d1e_original.png?anim=false&fit=cover&height=160&origin=ugc&q=92&v=1797708792&width=160&sig=smijVQu4%2FQ1q1c%2FBhI9tKbnxQZP%2F9VXX8tPaEr9CSi0%3D"
+      "x": "Temporarily disable browser extensions:",
+      "z": "Temporarily disable browser extensions:"
      },
      {
       "t": "p",
-      "x": "Ian Ragsdale",
-      "z": "Ian Ragsdale"
+      "x": "1.   Go to your browser settings.",
+      "z": "1. Go to your browser settings."
      },
      {
       "t": "p",
-      "x": "First created•1 backed",
-      "z": "首次创建•1 人支持"
+      "x": "2.   Locate your browser extensions and temporarily disable them.",
+      "z": "2. Locate your browser extensions and temporarily disable them."
      },
      {
       "t": "p",
-      "x": "GHOST, a rugged stand alone surveillance cam for any application. Power automation or robotics projects with our DIY open source kit.",
-      "z": "GHOST是一款坚固耐用的独立式监控摄像头，适用于任何应用场景。使用我们的DIY开源套件为自动化或机器人项目提供动力。"
+      "x": "3.   Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/ghostcam/ghostcam-gps-and-4g-lte-adventure-cam-diy-stem-projects).",
+      "z": "3. Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/ghostcam/ghostcam-gps-and-4g-lte-adventure-cam-diy-stem-projects)."
      },
      {
       "t": "p",
-      "x": "pledged of $10,000 pledged of $10,000 goal",
-      "z": "已认捐 $10,000 已认捐 $10,000 目标金额"
+      "x": "Check your network settings:",
+      "z": "Check your network settings:"
      },
      {
       "t": "p",
-      "x": "58 days to go",
-      "z": "天数"
+      "x": "1.   Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings.",
+      "z": "1. Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings."
      },
      {
       "t": "p",
-      "x": "Kickstarter connects creators with backers to fund projects.",
-      "z": "Kickstarter 将创作者与支持者联系起来，为项目筹集资金。"
+      "x": "2.   If you do not have permission to adjust network settings, try connecting to a different network.",
+      "z": "2. If you do not have permission to adjust network settings, try connecting to a different network."
      },
      {
       "t": "p",
-      "x": "Rewards aren’t guaranteed, but creators must regularly update backers.",
-      "z": "回报并非有保证，但创作者必须定期向支持者提供最新消息。"
-     },
-     {
-      "t": "p",
-      "x": "You’re only charged if the project meets its funding goal by the campaign deadline.",
-      "z": "只有在项目在活动截止日期前达到筹资目标时，您才需要支付款项。"
-     },
-     {
-      "t": "p",
-      "x": "*   [**The GHOSTcam started out life as a cargo tracking and surveillance hardware and software platform for the logistics industry.**](h:The-GHOSTcam-started-out-life-as-a-cargo-tracking-and-surveillance-hardware-and-software-platform-for-the-logistics-industry-)",
-      "z": "* [**GHOSTcam 最初是为物流行业打造的货物跟踪和监控软硬件平台。**](h:The-GHOSTcam-started-out-life-as-a-cargo-tracking-and-surveillance-hardware-and-software-platform-for-the-logistics-industry-)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**WHAT MAKES GHOSTcam DIFFERENT?**](h:WHAT-MAKES-GHOSTcam-DIFFERENT-)",
-      "z": "* [**GHOSTcam有何与众不同之处？**](h:WHAT-MAKES-GHOSTcam-DIFFERENT-)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**REWARD TIERS**](h:REWARD-TIERS)",
-      "z": "* [**奖励等级**](h:REWARD-TIERS)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**WHY WE NEED YOUR SUPPORT**](h:WHY-WE-NEED-YOUR-SUPPORT)",
-      "z": "* [**我们为何需要您的支持**](h:WHY-WE-NEED-YOUR-SUPPORT)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Through Kickstarter, we aim to support work in the following areas:**](h:Through-Kickstarter-we-aim-to-support-work-in-the-following-areas-)",
-      "z": "* [**通过Kickstarter，我们旨在支持以下领域的工作：**](h:Through-Kickstarter-we-aim-to-support-work-in-the-following-areas-)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**PRODUCTION, TESTING, AND DELIVERY TIMELINE**](h:PRODUCTION-TESTING-AND-DELIVERY-TIMELINE)",
-      "z": "* [**生产、测试和交付时间表**](h:PRODUCTION-TESTING-AND-DELIVERY-TIMELINE)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**GHOSTcam - BUILD IT. CONNECT IT. DEPLOY IT. MAKE IT YOUR OWN.**](h:GHOSTcam-BUILD-IT-CONNECT-IT-DEPLOY-IT-MAKE-IT-YOUR-OWN-)",
-      "z": "* [**GHOSTcam - 组装。连接。部署。打造专属您的系统。**](h:GHOSTcam-BUILD-IT-CONNECT-IT-DEPLOY-IT-MAKE-IT-YOUR-OWN-)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Risks**](https://www.kickstarter.com/projects/ghostcam/risks-and-challenges)",
-      "z": "* [**风险**](https://www.kickstarter.com/projects/ghostcam/risks-and-challenges)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Use of AI**](https://www.kickstarter.com/projects/ghostcam/use-of-ai)",
-      "z": "* [**人工智能的使用**](https://www.kickstarter.com/projects/ghostcam/use-of-ai)"
-     },
-     {
-      "t": "p",
-      "x": "*   [**Environmental commitments**](https://www.kickstarter.com/projects/ghostcam/environmental-commitments)",
-      "z": "* [**环保承诺**](https://www.kickstarter.com/projects/ghostcam/environmental-commitments)"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/937/792/d5c27e5d46f9aa19fb4d79ba6177b66c_original.png?fit=scale-down&origin=ugc&q=100&v=1795009249&width=680&sig=0AcA2lbShM2CnOgrKfAMpmga9%2FMSMjstlNuq%2FV6qM%2Fs%3D"
-     },
-     {
-      "t": "p",
-      "x": "The idea came from an incident where one our co-founders' rare collector cars was joy ridden and nearly totaled during transport.",
-      "z": "这个想法源于一次意外事件，当时我们一位联合创始人的珍藏老爷车在运输过程中被随意驾驶，差点报废。"
-     },
-     {
-      "t": "p",
-      "x": "Our idea was to provide a level of tracking and oversight for high value cargo that would solve the problem of important items being abused or mishandled during transport, and give owners a way to watch their assets or know the exact location.",
-      "z": "我们的想法是为高价值货物提供一定程度的跟踪和监督，从而解决重要物品在运输过程中被滥用或处理不当的问题，并为货主提供一种方式来观察其资产或了解其确切位置。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/950/401/f8267066b606dc761e75fe1e0c99ce21_original.png?fit=scale-down&origin=ugc&q=100&v=1795093288&width=680&sig=fnRMa1FGDcR8XB1fmizjwkJW%2BCNTHvczPieivdzUL0A%3D"
-     },
-     {
-      "t": "p",
-      "x": "WHAT MAKES GHOSTcam DIFFERENT",
-      "z": "GHOSTcam的与众不同之处"
-     },
-     {
-      "t": "p",
-      "x": "WHY WE CREATED GHOSTcam",
-      "z": "我们为何打造GHOSTcam"
-     },
-     {
-      "t": "p",
-      "x": "In 2025, our team decided to pivot to a hardware and software package that would be more versatile, portable, and ultimately solve the problem of tracking and recording video footage for anyone, in any situation.",
-      "z": "2025年，我们的团队决定转向一款软硬件套装，该套装将更加通用、便携，并最终解决任何人、在任何情况下跟踪和记录视频片段的问题。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/964/360/23ce8c0b99679f6fd7ef58b2cfb304c5_original.png?fit=scale-down&origin=ugc&q=100&v=1795200743&width=680&sig=BayvtTsdY0b17Ltk7Yu0EtTxWMwRHTqJVX%2F7rt6E6FQ%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/937/813/0063646f023c46f208b28443cb9edc77_original.png?fit=scale-down&origin=ugc&q=100&v=1795009320&width=680&sig=06Olqx1TAfiu5%2FJuCg5eWKfICb8jNiP0C2w%2BcAVBoro%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/055/939/078/18906fed5669abb54929cef1691dae7e_original.png?fit=scale-down&origin=ugc&q=100&v=1795016244&width=680&sig=d1xjhnYDUVUgnzrM5hh7Z52xQAYkeCT7w%2FM6ydXQA80%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://trkn.us/pixel/conv/ppt=26950;g=sitewide;gid=70662;ord=[uniqueid]"
+      "x": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/ghostcam/ghostcam-gps-and-4g-lte-adventure-cam-diy-stem-projects) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation.",
+      "z": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/ghostcam/ghostcam-gps-and-4g-lte-adventure-cam-diy-stem-projects) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation."
      }
     ]
    },
@@ -496,11 +388,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 1212182.0,
-    "usdPledged": "1212182.0",
+    "pledged": 1213744.0,
+    "usdPledged": "1213744.0",
     "goalUsd": 10000.0,
-    "percentFunded": 12121.82,
-    "backers": 7425,
+    "percentFunded": 12137.439999999999,
+    "backers": 7434,
     "deadline": 1799244023,
     "launchedAt": 1794924023,
     "staffPick": true,
@@ -514,17 +406,17 @@
     ],
     "score": 0.6752,
     "coverRemote": "https://i.kickstarter.com/assets/055/968/259/65ad52f5cdb29ff02cebd2f37985401d_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1795252901&width=1024&sig=UMkgdUp%2Fl0opcXDPwBTW0llEqqWnRIapj68lebsM71c%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1798757872-TXlncKradE1yF%2BcFyS%2FRD259VM9R57FP2t5wEwkGu1k%3D/projects/5405349/video-1477659-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798757872-TXlncKradE1yF%2BcFyS%2FRD259VM9R57FP2t5wEwkGu1k%3D/projects/5405349/video-1477659-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11498595,
       "price": 105.0,
       "title": "Returning Customer Exclusive",
       "desc": "An exclusive price for returning customers from our official website or Amazon. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 799,
+      "backers": 818,
       "limit": 3000,
-      "remaining": 2201,
+      "remaining": 2182,
       "eta": 1798761600,
       "shipping": "restricted"
      },
@@ -533,9 +425,9 @@
       "price": 108.0,
       "title": "12-Hour Launch Special",
       "desc": "Launch pricing for the first 12 hours of the Rainy 75 V2 campaign. Shipping fee is charged separately.\\n\\nIncludes 1 × Rainy 75 V2 fully assembled keyboard with 1 complete set of preinstalled keycaps and 81 preinstalled switches.\\n\\nScreen modules are not included and are sold separately as optional add-ons.",
-      "backers": 1382,
+      "backers": 1378,
       "limit": 2000,
-      "remaining": 618,
+      "remaining": 622,
       "eta": 1798761600,
       "shipping": "restricted"
      },
@@ -552,86 +444,86 @@
      }
     ],
     "rewardsTotal": 19,
-    "tiersDate": "2026-12-31",
-    "tiersCarried": "2026-12-31",
+    "tiersDate": "2027-01-01",
+    "tiersCarried": "",
     "cues": [
      [
       0.0,
       3.0,
-      "历史铭记着那部红色电话。"
+      "History remembers a red phone."
      ],
      [
       5.2,
       6.2,
-      "一行"
+      "One line."
      ],
      [
       7.0,
       9.0,
-      "华盛顿呼叫莫斯科。"
+      "Washington, to Moscow."
      ],
      [
       11.1,
       12.5,
-      "第一次说话"
+      "Its first words."
      ],
      [
       13.7,
       15.3,
-      "按过每个键。"
+      "Touched every key."
      ],
      [
       17.18,
       20.18,
-      "莫斯科的某个地方，有人回复了消息。"
+      "Somewhere in Moscow, someone typed back."
      ],
      [
       21.78,
       23.38,
-      "它从来都不是一部手机。"
+      "It was never a phone."
      ],
      [
       24.38,
       27.79,
-      "那是一块键盘。"
+      "It was a keyboard."
      ],
      [
       27.99,
       30.39,
-      "每个人都记得第一步。"
+      "Everyone remembers the first step."
      ],
      [
       30.99,
       32.59,
-      "至"
+      "1969."
      ],
      [
       32.79,
       33.99,
-      "月球轨道。"
+      "Luna orbit."
      ],
      [
       33.99,
       36.82,
-      "在发动机点火前五秒，"
+      "Five seconds before the engine lit, the"
      ],
      [
       36.82,
       38.99,
-      "电脑请求权限。"
+      "computer asked for permission."
      ],
      [
       39.99,
       41.99,
-      "他没有回答一个字。"
+      "It was not answered with a word."
      ],
      [
       42.99,
       44.99,
-      "答案是一把钥匙。"
+      "It was answered with a key."
      ]
     ],
-    "vttLang": "zh",
+    "vttLang": "en",
     "story": [
      {
       "t": "img",
@@ -640,52 +532,52 @@
      {
       "t": "p",
       "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-      "z": "本网站使用安全服务来防范恶意机器人。在网站验证您不是机器人时，会显示此页面。"
+      "z": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot."
      },
      {
       "t": "p",
       "x": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:",
-      "z": "您的浏览器扩展或网络设置阻止了 www.kickstarter.com 所需的安全验证流程。要解决此问题，请尝试以下步骤："
+      "z": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:"
      },
      {
       "t": "p",
       "x": "Temporarily disable browser extensions:",
-      "z": "暂时禁用浏览器扩展："
+      "z": "Temporarily disable browser extensions:"
      },
      {
       "t": "p",
       "x": "1.   Go to your browser settings.",
-      "z": "1. 前往您的浏览器设置。"
+      "z": "1. Go to your browser settings."
      },
      {
       "t": "p",
       "x": "2.   Locate your browser extensions and temporarily disable them.",
-      "z": "2. 找到您的浏览器扩展程序，并暂时禁用它们。"
+      "z": "2. Locate your browser extensions and temporarily disable them."
      },
      {
       "t": "p",
       "x": "3.   Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/keeb/rainy75v2).",
-      "z": "3. 禁用浏览器扩展程序后，[刷新此页面](https://www.kickstarter.com/projects/keeb/rainy75v2)。"
+      "z": "3. Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/keeb/rainy75v2)."
      },
      {
       "t": "p",
       "x": "Check your network settings:",
-      "z": "检查网络设置"
+      "z": "Check your network settings:"
      },
      {
       "t": "p",
       "x": "1.   Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings.",
-      "z": "1. 确认您的互联网或防火墙设置是否阻止了您的设备访问“challenges.cloudflare.com”。您可能需要查阅操作系统的帮助文档或咨询网络管理员，以获得有关调整防火墙设置的指导。"
+      "z": "1. Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings."
      },
      {
       "t": "p",
       "x": "2.   If you do not have permission to adjust network settings, try connecting to a different network.",
-      "z": "2. 如果您没有权限调整网络设置，请尝试连接到其他网络。"
+      "z": "2. If you do not have permission to adjust network settings, try connecting to a different network."
      },
      {
       "t": "p",
       "x": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/keeb/rainy75v2) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation.",
-      "z": "如果这些步骤无法解决问题，请参阅 Cloudflare 的[故障排除文档](https://www.kickstarter.com/projects/keeb/rainy75v2)，以获取更多帮助。有关如何禁用浏览器扩展程序或检查网络设置的详细指南，请参阅浏览器或设备的文档。"
+      "z": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/keeb/rainy75v2) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation."
      }
     ]
    },
@@ -701,11 +593,11 @@
     "currency": "HKD",
     "currencySymbol": "$",
     "goal": 40000.0,
-    "pledged": 2916801.0,
-    "usdPledged": "372323.25985581",
+    "pledged": 2938497.0,
+    "usdPledged": "375092.70674157",
     "goalUsd": 5105.91,
-    "percentFunded": 7292.0025,
-    "backers": 1058,
+    "percentFunded": 7346.242499999999,
+    "backers": 1065,
     "deadline": 1800712800,
     "launchedAt": 1796827207,
     "staffPick": true,
@@ -717,19 +609,19 @@
      "ai",
      "sensor"
     ],
-    "score": 0.6686,
+    "score": 0.6688,
     "coverRemote": "https://i.kickstarter.com/assets/056/347/396/a936f5ae8eb2fb7b16e3c664df6843c4_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1798646307&width=1024&sig=8xN96hMuSMdDRNmMYQZjl3dzWVEQ3afgNSgoC9gWKg8%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1798728962-VbiDs4N4%2BzayGyeebNHaPh4uAqXQc3OHh2DDDhR%2BMrc%3D/projects/5380523/video-1483682-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798728962-VbiDs4N4%2BzayGyeebNHaPh4uAqXQc3OHh2DDDhR%2BMrc%3D/projects/5380523/video-1483682-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11573955,
       "price": 2490.0,
       "title": "[Christmas Special Offer]",
       "desc": "SAVE $206 | 39% OFF\\n\\nThe gift for anyone who loves the outdoors after dark. Nycto M6 Ultra with a spare battery for twice the time out, plus a tripod from us, free.\\n\\nThe Ultra is our top model: two lenses (wide + telephoto), 2x optical + 8x digital zoom, bigger 8µm sensors for a brighter picture in less light, up to 2,000m of range and a laser rangefinder to 1,200m.\\n\\n📦 Shipping prices are listed on the Kickstarter page and will be charged in the post-campaign survey.",
-      "backers": 256,
-      "limit": 265,
-      "remaining": 9,
+      "backers": 265,
+      "limit": 275,
+      "remaining": 10,
       "eta": 1803859200,
       "shipping": "unrestricted"
      },
@@ -738,9 +630,9 @@
       "price": 2537.0,
       "title": "[Launch Special Offer]",
       "desc": "SAVE $210 | 39% OFF\\n\\nReady to record from your first night out. Nycto M6 Ultra with a 128GB SD card, shipped free to your door.\\n\\nThe Ultra is our top model: two lenses (wide + telephoto), 2x optical + 8x digital zoom, bigger 8µm sensors for a brighter picture in less light, up to 2,000m of range and a laser rangefinder to 1,200m.\\n\\n📦 Shipping is free with this reward.",
-      "backers": 289,
+      "backers": 287,
       "limit": 320,
-      "remaining": 31,
+      "remaining": 33,
       "eta": 1803859200,
       "shipping": "unrestricted"
      },
@@ -757,190 +649,322 @@
      }
     ],
     "rewardsTotal": 26,
-    "tiersDate": "2026-12-31",
-    "tiersCarried": "2026-12-31",
+    "tiersDate": "2027-01-01",
+    "tiersCarried": "",
     "cues": [
      [
       2.38,
       5.3,
-      "Cole 是一名荒野导游，专门从事野生动物导览。"
+      "Cole is a wilderness guide wildlife"
      ],
      [
       5.3,
       6.38,
-      "摄影师"
+      "photographer."
      ],
      [
       6.38,
       9.63,
-      "嘿，爸爸，你还会带回来更多"
+      "Hey Dad, are you gonna bring back more of"
      ],
      [
       9.63,
       11.38,
-      "这些灰色毛茸茸的？"
+      "these grey fuzzy ones?"
      ],
      [
       11.38,
       13.38,
-      "不是这张。"
+      "Not this time."
      ],
      [
       13.38,
       20.98,
-      "今晚，他在寻找白尾。"
+      "Tonite, he is searching for White Tail"
      ],
      [
       20.98,
       28.77,
-      "鹿，希望将它们的世界带回家。"
+      "deer, hoping to bring their world home."
      ],
      [
       28.77,
       31.06,
-      "他终于找到了他一直在寻找的"
+      "At last the White Tail deer he has been"
      ],
      [
       31.06,
       31.77,
-      "寻找"
+      "looking for."
      ],
      [
       31.77,
       43.58,
-      "F1.0光圈可让更多光线进入。"
+      "F1.0 aperture lets in more light."
      ],
      [
       43.58,
       46.58,
-      "8. 微米级像素捕捉更多光线。"
+      "8. Micron pixels capture more light."
      ],
      [
       46.58,
       53.9,
-      "或第三代人工智能。"
+      "Or 3. Generation AI."
      ],
      [
       53.9,
       55.9,
-      "SP 可减少噪点和重影。"
+      "SP reduces noise and ghosting."
      ],
      [
       55.9,
       57.9,
-      "恢复自然色彩。"
+      "Restoring natural color."
      ],
      [
       57.9,
       69.28,
-      "这就是您错过的世界。"
+      "This is the world you are missing."
      ],
      [
       69.28,
       71.28,
-      "有东西在小溪上移动。"
+      "Something moves across the creek."
      ],
      [
       71.28,
       77.28,
-      "他的手机看不到。"
+      "His phone can't see it."
      ],
      [
       77.28,
       84.11,
-      "双镜头和双传感器带来"
+      "Dual lenses and dual sensors bring"
      ],
      [
       84.11,
       89.73,
-      "夜间细节尽收眼底。"
+      "nighttime details into view."
      ],
      [
       89.73,
       107.61,
-      "10 倍混合光学变焦呈现"
+      "10 times hybrid optical zoom reveals"
      ],
      [
       107.61,
       124.49,
-      "山谷对面的远处细节。"
+      "distant details across the valley."
      ],
      [
       124.49,
       126.82,
-      "他的孩子们终于熬过了漫漫长夜"
+      "His children finally see the night through"
      ],
      [
       126.82,
       128.49,
-      "他的眼睛、色彩和细节。"
+      "his eyes and color and detail."
      ],
      [
       128.49,
       148.66,
-      "下次他的儿子会发现那个世界"
+      "Next time his son will discover that world"
      ],
      [
       148.66,
       154.42,
-      "为自己。"
+      "for himself."
      ]
     ],
-    "vttLang": "zh",
+    "vttLang": "en",
     "story": [
      {
       "t": "img",
-      "u": "https://www.kickstarter.com/favicon.ico"
+      "u": "https://i.kickstarter.com/assets/056/321/919/ae71f5351462aa23f803563700214ab1_original.png?fit=scale-down&origin=ugc&q=100&v=1798442010&width=680&sig=p2kjrpAJXNchrqlDYi3r2D7NBxWSMeTSGgyv6q1lV3o%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/142/357/8af6596e24aceb0485e63d58fbc0a533_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796800892&width=680&sig=TmUN%2BnrX6XtCEwPACw6qxca9dCsPvrW8bsKolP5uJmE%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/231/801/37c87fe61f6b86fd128296e452cbcce6_original.png?fit=scale-down&origin=ugc&q=100&v=1797582165&width=680&sig=2U6tRAGQU0a0llYOdPYawOWmRcMqGjxgdjeLkcSEsS0%3D"
      },
      {
       "t": "p",
-      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
-      "z": "本网站使用安全服务来防范恶意机器人。在网站验证您不是机器人时，会显示此页面。"
+      "x": "See the night in sharp detail and full color: the red coat of a fox crossing your yard, the blue car that just stopped outside your house, the black mask on the raccoon raiding your campsite.",
+      "z": "See the night in sharp detail and full color: the red coat of a fox crossing your yard, the blue car that just stopped outside your house, the black mask on the raccoon raiding your campsite."
      },
      {
       "t": "p",
-      "x": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:",
-      "z": "您的浏览器扩展或网络设置阻止了 www.kickstarter.com 所需的安全验证流程。要解决此问题，请尝试以下步骤："
+      "x": "NYCTO M6 Ultra makes that possible with the first dual-lens, dual-sensor design in night vision. One lens shows you the whole scene, the other brings you in close, and a built-in AI chip combines both into one clear, full-color picture, even with just a sliver of light.",
+      "z": "NYCTO M6 Ultra makes that possible with the first dual-lens, dual-sensor design in night vision. One lens shows you the whole scene, the other brings you in close, and a built-in AI chip combines both into one clear, full-color picture, even with just a sliver of light."
      },
      {
       "t": "p",
-      "x": "Temporarily disable browser extensions:",
-      "z": "暂时禁用浏览器扩展："
+      "x": "So when something moves out there, you don't have to guess. Zoom up to 10x to see what it is. One press tells you how far away it is, and another saves it as a 4K photo. With a little light, your view reaches as far as 2,000m.",
+      "z": "So when something moves out there, you don't have to guess. Zoom up to 10x to see what it is. One press tells you how far away it is, and another saves it as a 4K photo. With a little light, your view reaches as far as 2,000m."
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/143/570/5e548d9f3852c9a307485157168ee76a_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796809767&width=680&sig=l0hWqjz0MG%2FxTE%2BlF0O5kBFL8JJkGJ9Zv%2FBh0dfwCBU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/145/993/d7f124ae168aa4a6bbd53e891d3af170_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796827350&width=680&sig=1P20ewLA7MkQMx%2BGpDRW%2FgaNtQalh7lDPxqBcG77tsc%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/144/801/43affe4fb56a8d9d6ac39a91c54a2cb8_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796821403&width=680&sig=hi0YB8Uk%2FPH7VcMDvLd5JzcPwDU%2B9MDwPngL7MdlXos%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/231/368/8d852da181ebdb14bb0e2b1460a25c0a_original.gif?fit=scale-down&origin=ugc&q=92&v=1797577902&width=680&sig=%2BLLXj6aGtRNbsXB145sR8b1KcDVTqqjILO0jJgodNSs%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/343/569/aaea14c5af7dfb245b0714f51ec1a73b_original.gif?fit=scale-down&origin=ugc&q=92&v=1798617735&width=680&sig=On1zeBHSIK1GCU%2FkKmqLDD612xkLGNwF9d9BnHnZJJ8%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/167/445/499e1fb3f8c1d10659a0ef2edc469f83_original.png?fit=scale-down&origin=ugc&q=100&v=1797003018&width=680&sig=yatd%2BjtDd3wPsebQAkrntJp%2F0yciwzvyfMklhJZRJZY%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/310/624/4513ec30cbe4360e7821093213b166c1_original.jpg?fit=scale-down&origin=ugc&q=92&v=1798312031&width=680&sig=t6sK%2BADOWQts%2FuNf%2BOJb5IeBGiYdpLPhJrplusR%2FEw0%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/198/674/d33f36f14faaabb3685346a8b6fa2f4a_original.png?fit=scale-down&origin=ugc&q=100&v=1797318179&width=680&sig=n5jjKYbilpUqNnT259gohVbjaoclPt56ypG6ShbA48k%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/198/660/ff3463028ddb33c5b6b20bbdc5275e8f_original.png?fit=scale-down&origin=ugc&q=100&v=1797318137&width=680&sig=Uye%2FgkUAxCzUQyZntX13hl%2FkYowsd9glL%2BQyNLlBkLU%3D"
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/310/647/d8924ac5059e458f982338c052ddac87_original.jpg?fit=scale-down&origin=ugc&q=92&v=1798312426&width=680&sig=FXAqbFOTZcKfWmRPtDpNxcxJq54AFsdOdgYm82xIaxc%3D"
      },
      {
       "t": "p",
-      "x": "1.   Go to your browser settings.",
-      "z": "1. 前往您的浏览器设置。"
+      "x": "It's so dark you can barely see your own hand. Look through the M6, and the deer at the edge of the woods is right there, in full color.",
+      "z": "It's so dark you can barely see your own hand. Look through the M6, and the deer at the edge of the woods is right there, in full color."
      },
      {
       "t": "p",
-      "x": "2.   Locate your browser extensions and temporarily disable them.",
-      "z": "2. 找到您的浏览器扩展程序，并暂时禁用它们。"
+      "x": "The M6 Ultra holds color down to a rated 0.0001 lux, about 1,000 times darker than a full moon. All it needs is a sliver of light. Below that, switch to infrared.",
+      "z": "The M6 Ultra holds color down to a rated 0.0001 lux, about 1,000 times darker than a full moon. All it needs is a sliver of light. Below that, switch to infrared."
      },
      {
       "t": "p",
-      "x": "3.   Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/nyctom6/nycto-m6-ultra-all-in-one-wide-and-tele-night-vision).",
-      "z": "3. 禁用浏览器扩展程序后，[刷新此页面](https://www.kickstarter.com/projects/nyctom6/nycto-m6-ultra-all-in-one-wide-and-tele-night-vision)。"
+      "x": "The color holds when you zoom, and your shots save in color too.",
+      "z": "The color holds when you zoom, and your shots save in color too."
+     },
+     {
+      "t": "img",
+      "u": "https://i.kickstarter.com/assets/056/144/905/cba97e43ca63be49d77fead45ba7c0c3_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796822169&width=680&sig=oN1WyFUC79CQw6lYeEpMy7gwQ%2BU5bJ5Fd0n%2Be1UqUAA%3D"
      },
      {
       "t": "p",
-      "x": "Check your network settings:",
-      "z": "检查网络设置"
+      "x": "Zoom in, and the detail comes with you. On most night vision, zoom just enlarges the image. A few steps in, and it's mush.",
+      "z": "Zoom in, and the detail comes with you. On most night vision, zoom just enlarges the image. A few steps in, and it's mush."
      },
      {
       "t": "p",
-      "x": "1.   Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings.",
-      "z": "1. 确认您的互联网或防火墙设置是否阻止了您的设备访问“challenges.cloudflare.com”。您可能需要查阅操作系统的帮助文档或咨询网络管理员，以获取有关调整防火墙设置的指导。"
+      "x": "The picture stays detailed because the M6 Ultra doesn't rely on one lens. It zooms from 1x to 10x in one smooth move, like a phone. You start on a 25mm wide lens, and between 4x and 6x, a 40mm telephoto lens takes over.",
+      "z": "The picture stays detailed because the M6 Ultra doesn't rely on one lens. It zooms from 1x to 10x in one smooth move, like a phone. You start on a 25mm wide lens, and between 4x and 6x, a 40mm telephoto lens takes over."
      },
      {
       "t": "p",
-      "x": "2.   If you do not have permission to adjust network settings, try connecting to a different network.",
-      "z": "2. 如果您没有权限调整网络设置，请尝试连接到其他网络。"
+      "x": "The close-up comes from a real long lens with 2x optical zoom. The rest of the way to 10x is digital, built on that sharper picture.",
+      "z": "The close-up comes from a real long lens with 2x optical zoom. The rest of the way to 10x is digital, built on that sharper picture."
      },
      {
       "t": "p",
-      "x": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/nyctom6/nycto-m6-ultra-all-in-one-wide-and-tele-night-vision) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation.",
-      "z": "如果这些步骤无法解决问题，请参阅 Cloudflare 的[故障排除文档](https://www.kickstarter.com/projects/nyctom6/nycto-m6-ultra-all-in-one-wide-and-tele-night-vision)，以获取更多帮助。如需了解有关如何禁用浏览器扩展程序或检查网络设置的详细指南，请参阅浏览器或设备的文档。"
+      "x": "A 40mm telephoto, an F1.2 aperture, large 1/1.79\" sensors and AI image processing work together to bring out what the dark hides. The deer at the far end of the pasture. The boat out on the lake. The barn across the valley. Now they're all in view.",
+      "z": "A 40mm telephoto, an F1.2 aperture, large 1/1.79\" sensors and AI image processing work together to bring out what the dark hides. The deer at the far end of the pasture. The boat out on the lake. The barn across the valley. Now they're all in view."
+     },
+     {
+      "t": "p",
+      "x": "With a little light to work with, such as moonlight, starlight or the last glow after sunset, you can make out a person at 500m, large wildlife at 1,000m and a building at 2,000m.",
+      "z": "With a little light to work with, such as moonlight, starlight or the last glow after sunset, you can make out a person at 500m, large wildlife at 1,000m and a building at 2,000m."
+     },
+     {
+      "t": "p",
+      "x": "Something moves down by the creek. Is it 100m away or 400m? In the dark, you can't tell.",
+      "z": "Something moves down by the creek. Is it 100m away or 400m? In the dark, you can't tell."
+     },
+     {
+      "t": "p",
+      "x": "Aim and press the center button. A crosshair appears, and the exact distance shows right in your view, up to 1,200m.",
+      "z": "Aim and press the center button. A crosshair appears, and the exact distance shows right in your view, up to 1,200m."
+     },
+     {
+      "t": "p",
+      "x": "Now you know how close that deer really is, how far it is to the other bank, and whether it's worth the walk.",
+      "z": "Now you know how close that deer really is, how far it is to the other bank, and whether it's worth the walk."
+     },
+     {
+      "t": "p",
+      "x": "The rangefinder comes on the M6 Ultra. It uses an eye-safe Class 1 laser, but never aim it at anyone's eyes.",
+      "z": "The rangefinder comes on the M6 Ultra. It uses an eye-safe Class 1 laser, but never aim it at anyone's eyes."
+     },
+     {
+      "t": "p",
+      "x": "You've seen what the M6 Ultra can do. Here's what makes it possible: two lenses and two sensors working as one. It starts with the lenses.",
+      "z": "You've seen what the M6 Ultra can do. Here's what makes it possible: two lenses and two sensors working as one. It starts with the lenses."
+     },
+     {
+      "t": "p",
+      "x": "A 25mm wide-angle and a 40mm telephoto run side by side, both live the second you switch it on. The wide lens shows you the whole scene, so you notice what's moving. The telephoto brings you in close, so you can tell what it is.",
+      "z": "A 25mm wide-angle and a 40mm telephoto run side by side, both live the second you switch it on. The wide lens shows you the whole scene, so you notice what's moving. The telephoto brings you in close, so you can tell what it is."
+     },
+     {
+      "t": "p",
+      "x": "As you zoom, one hands over to the other without a jump. There's nothing to attach, swap or set up in the dark.",
+      "z": "As you zoom, one hands over to the other without a jump. There's nothing to attach, swap or set up in the dark."
+     },
+     {
+      "t": "p",
+      "x": "The big picture and the close look, from one device. Night vision has never worked like this before.",
+      "z": "The big picture and the close look, from one device. Night vision has never worked like this before."
+     },
+     {
+      "t": "p",
+      "x": "Behind each lens is its own industrial-grade sensor, the part that turns light into a picture. On the M6 Ultra, both have large 8 µm pixels. The bigger the pixel, the more light it collects, and the more color and detail you see in the dark.",
+      "z": "Behind each lens is its own industrial-grade sensor, the part that turns light into a picture. On the M6 Ultra, both have large 8 µm pixels. The bigger the pixel, the more light it collects, and the more color and detail you see in the dark."
+     },
+     {
+      "t": "p",
+      "x": "Both sensors capture the same moment, each with its own detail and color. The 3rd-generation AI chip blends the two images into a single view, clears up the grain and brings back the color the dark hides.",
+      "z": "Both sensors capture the same moment, each with its own detail and color. The 3rd-generation AI chip blends the two images into a single view, clears up the grain and brings back the color the dark hides."
+     },
+     {
+      "t": "p",
+      "x": "Two images go in. One sharp, full-color picture comes out.",
+      "z": "Two images go in. One sharp, full-color picture comes out."
+     },
+     {
+      "t": "p",
+      "x": "Moonless night, too dark for color? Hold the MODE button for two seconds and switch to infrared.",
+      "z": "Moonless night, too dark for color? Hold the MODE button for two seconds and switch to infrared."
+     },
+     {
+      "t": "p",
+      "x": "The built-in 850nm infrared lamp lights up the scene with light your eyes can't see but the M6 can. You get a clear, high-contrast black-and-white view out to about 30m: the barn, the campsite, the near edge of the woods. And there's no flashlight glare to give you away.",
+      "z": "The built-in 850nm infrared lamp lights up the scene with light your eyes can't see but the M6 can. You get a clear, high-contrast black-and-white view out to about 30m: the barn, the campsite, the near edge of the woods. And there's no flashlight glare to give you away."
+     },
+     {
+      "t": "p",
+      "x": "Pick from three brightness levels to suit the scene. Use a low setting for what's close and turn it up to reach farther. Hold MODE again, and you're back to full color.",
+      "z": "Pick from three brightness levels to suit the scene. Use a low setting for what's close and turn it up to reach farther. Hold MODE again, and you're back to full color."
+     },
+     {
+      "t": "p",
+      "x": "With infrared alone, you see only as far as the beam reaches. Anything past it stays hidden in the dark.",
+      "z": "With infrared alone, you see only as far as the beam reaches. Anything past it stays hidden in the dark."
      }
     ]
    },
@@ -956,11 +980,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 10000.0,
-    "pledged": 970109.0,
-    "usdPledged": "970109.0",
+    "pledged": 973892.0,
+    "usdPledged": "973892.0",
     "goalUsd": 10000.0,
-    "percentFunded": 9701.09,
-    "backers": 3452,
+    "percentFunded": 9738.92,
+    "backers": 3467,
     "deadline": 1801144800,
     "launchedAt": 1797345982,
     "staffPick": true,
@@ -969,19 +993,19 @@
      "Technology 热门"
     ],
     "kwHits": [],
-    "score": 0.6562,
+    "score": 0.6564,
     "coverRemote": "https://i.kickstarter.com/assets/056/233/614/78542d95011ab1046d0ef490889fbfff_original.png?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1797592206&width=1024&sig=pjnCoVZIUB8EKT%2FXpVj3ez0WQXdMTBI%2BC1LIqwUfxJk%3D",
-    "videoMp4": "https://v2.kickstarter.com/1798716298-pdPebPtQNU1hYsxkDFwrEflS8D36rkvTTp112yT4tjo%3D/projects/5333525/video-1484972-h264_high.mp4",
-    "videoHls": "https://v2.kickstarter.com/1798716298-pdPebPtQNU1hYsxkDFwrEflS8D36rkvTTp112yT4tjo%3D/projects/5333525/video-1484972-hls_playlist.m3u8",
+    "videoMp4": "https://v2.kickstarter.com/1798802699-m7rdM0bE8dixxaVEbh0kN18iwzsDw6Vq9AxV53DtL3I%3D/projects/5333525/video-1484972-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798802699-m7rdM0bE8dixxaVEbh0kN18iwzsDw6Vq9AxV53DtL3I%3D/projects/5333525/video-1484972-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11204492,
       "price": 199.0,
       "title": "1x nanoOne: Super Early Bird",
       "desc": "SAVE $130 | 40% OFF\\n\\nGet nanoOne at our special Kickstarter price!\\n\\nEnjoy faster, more thorough daily brushing with nanoOne. With 72-76 rotating brushes, 300,000+ nylon bristles, and a 45° brushing angle toward the gumline, nanoOne is designed to deliver a thorough, hands-free brushing experience in just 5 seconds.\\n\\n📦 Shipping fees will be calculated and charged through the post-campaign survey.\\n\\n🎨✔️ Size and color selection (Blue, Purple, Red or Black) will be made in the post-campaign survey.",
-      "backers": 745,
+      "backers": 750,
       "limit": 800,
-      "remaining": 55,
+      "remaining": 50,
       "eta": 1809129600,
       "shipping": "unrestricted"
      },
@@ -990,9 +1014,9 @@
       "price": 239.0,
       "title": "Christmas Special Offer",
       "desc": "🎅CHRISTMAS SPECIAL: SAVE $159 | 40% OFF \\n\\nGet nanoOne with a pair of Replacement Brush Modules and FREE 1 Year Extended Warranty at our special Christmas price! 🌲\\n\\nGive yourself or someone you care about the gift of faster, easier daily oral care this Christmas. Enjoy hands-free 5-second brushing and keep your nanoOne brushes fresh with an extra pair of easily replaceable brush modules.\\n\\n📦 Shipping fees will be calculated and charged through the post-campaign survey.\\n\\n🎨✔️ Size and color selection (Blue, Purple, Red or Black) will be made in the post-campaign survey.",
-      "backers": 679,
+      "backers": 682,
       "limit": 800,
-      "remaining": 121,
+      "remaining": 118,
       "eta": 1809129600,
       "shipping": "unrestricted"
      },
@@ -1001,9 +1025,9 @@
       "price": 259.0,
       "title": "Full Pack",
       "desc": "FULL PACK: SAVE $179 | 41% OFF\\n\\nGet nanoOne with a pair of Replacement Brush Modules, a Travel Case, and Foaming Toothpaste at our special Kickstarter bundle price! ✨\\n\\nEverything you need to enjoy hands-free 5-second brushing at home and on the go. Keep your brushes fresh and your daily oral care essentials organized in one convenient travel case.\\n\\n📦 Shipping fees will be calculated and charged through the post-campaign survey.\\n\\n🎨✔️ Size and color selection (Blue, Purple, Red or Black) will be made in the post-campaign survey.",
-      "backers": 947,
+      "backers": 953,
       "limit": 1030,
-      "remaining": 83,
+      "remaining": 77,
       "eta": 1809129600,
       "shipping": "unrestricted"
      }
@@ -1015,142 +1039,142 @@
      [
       0.0,
       3.08,
-      "从阴影中雕琢出的原始工具"
+      "From primitive tools carved in the shadows"
      ],
      [
       3.08,
       4.32,
-      "古老的洞穴，"
+      "of ancient caves,"
      ],
      [
       4.32,
       7.1,
-      "到远古时代使用的手工棍棒"
+      "to handmade sticks used in distant"
      ],
      [
       7.1,
       7.76,
-      "丛林"
+      "jungles,"
      ],
      [
       7.76,
       10.68,
-      "到上世纪初期的木制刷子，"
+      "to the early wooden brushes of the last"
      ],
      [
       10.68,
       11.28,
-      "世纪"
+      "century,"
      ],
      [
       11.28,
       14.61,
-      "每一代人都相信自己的解决方案"
+      "every generation believed their solution"
      ],
      [
       14.61,
       15.44,
-      "是最终决定。"
+      "was final."
      ],
      [
       15.44,
       18.08,
-      "当电气设备首次出现时，"
+      "And when electric devices first appeared,"
      ],
      [
       18.08,
       20.63,
-      "人们重复着他们说过的话"
+      "people said the same words they've said"
      ],
      [
       20.63,
       22.0,
-      "对于每一次革命，"
+      "for every revolution,"
      ],
      [
       22.0,
       26.24,
-      "太奇怪、太大胆、太没必要。"
+      "too strange, too bold, too unnecessary."
      ],
      [
       26.24,
       28.32,
-      "这永远行不通。"
+      "It will never work."
      ],
      [
       28.4,
       30.67,
-      "所以问题从来都不是"
+      "And so the question was never whether"
      ],
      [
       30.67,
       32.08,
-      "日常工作流程应有所改变，"
+      "routines should change,"
      ],
      [
       32.08,
       34.86,
-      "而是我们愿意走多远"
+      "but how far we're willing to go to"
      ],
      [
       34.86,
       36.0,
-      "重新定义它们。"
+      "redefine them."
      ],
      [
       36.0,
       38.56,
-      "如今，答案已然成形。"
+      "Today, that answer takes form."
      ],
      [
       38.56,
       41.36,
-      "在设计上不追求大音量，"
+      "In something designed not to be louder,"
      ],
      [
       41.36,
       45.2,
-      "而是要更聪明、更简洁、更精准。"
+      "but to be smarter, cleaner, more precise."
      ],
      [
       45.2,
       48.07,
-      "微旋转设计，可扫净每个"
+      "Micro rotations engineered to sweep every"
      ],
      [
       48.07,
       48.56,
-      "表面"
+      "surface"
      ],
      [
       48.56,
       51.36,
-      "以完美的45度角。"
+      "at the perfect 45 degree angle."
      ],
      [
       51.36,
       54.27,
-      "从上到下和从下到上的有针对性运动"
+      "Targeted movement from top down and bottom"
      ],
      [
       54.27,
       54.48,
-      "上涨"
+      "up,"
      ],
      [
       54.48,
       57.28,
-      "模仿专业人士的清洁方式，"
+      "mirroring the way professionals clean,"
      ],
      [
       57.28,
       58.72,
-      "但速度更快。"
+      "but faster."
      ],
      [
       58.72,
       62.08,
-      "一种可中和高达"
+      "A spectrum of light that neutralizes up to"
      ],
      [
       62.08,
@@ -1160,226 +1184,94 @@
      [
       62.32,
       64.95,
-      "隐藏在其中的有害细菌"
+      "of unwanted bacteria where they hide the"
      ],
      [
       64.95,
       65.28,
-      "最"
+      "most,"
      ],
      [
       65.28,
       80.39,
-      "创建的设备不冲突，不"
+      "device created not to a contradiction, not"
      ],
      [
       80.39,
       82.91,
-      "完全 沒有 。"
+      "at all."
      ],
      [
       82.91,
       85.15,
-      "这是新仪式的第一步，"
+      "This is the beginning of a new ritual,"
      ],
      [
       85.15,
       88.75,
-      "新的标准，新的前进方向。"
+      "a new standard, a new way forward."
      ],
      [
       88.75,
       92.19,
-      "我们称之为Nanna 1。"
+      "We call it, Nanna 1."
      ]
     ],
-    "vttLang": "zh",
+    "vttLang": "en",
     "story": [
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/231/550/42003fc904d23e8034a932985bdf77b9_original.png?fit=scale-down&origin=ugc&q=100&v=1797579748&width=680&sig=t8JUe6gdWh3FB4b0j3W38HK%2FKRAESnpaiwDrtzmcbqM%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/288/178/5c0a1edd6f3839b33497b977550704d9_original.png?fit=scale-down&origin=ugc&q=100&v=1798054167&width=680&sig=cR4pHZvEhK9v%2BtX%2FxEtchORMAsGppTEbIjlcDDDDib0%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/232/286/a61284a698955096f77a1e75a6f87102_original.png?fit=scale-down&origin=ugc&q=100&v=1797584919&width=680&sig=3kg270dyEEUomrBZU3aMetVou5htuKegUjAtLY5nDB4%3D"
+      "u": "https://www.kickstarter.com/favicon.ico"
      },
      {
       "t": "p",
-      "x": "Meet the new generation of fully autonomous toothbrushes.",
-      "z": "认识新一代全自动牙刷。"
+      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "z": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot."
      },
      {
       "t": "p",
-      "x": "Get a thorough, dentist-level clean in a fraction of the time, with zero effort.",
-      "z": "在极短的时间内，轻松获得牙医级别的彻底清洁。"
+      "x": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:",
+      "z": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:"
      },
      {
       "t": "p",
-      "x": "With 72–76 rotating brushing elements and over 300,000 ultra-fine nylon bristles, nanoOne is designed to clean the inner, outer, and chewing surfaces of your teeth all at once. With brushes rotating at a 45° angle toward the gumline, nanoOne is designed to reach areas you might miss during everyday brushing.",
-      "z": "nanoOne 拥有 72–76 个旋转刷头和超过 30 万根超细尼龙刷毛，旨在一次性清洁牙齿的内侧、外侧和咬合面。nanoOne的刷头以45°角朝向牙龈线旋转，旨在清洁您在日常刷牙过程中可能遗漏的部位。"
+      "x": "Temporarily disable browser extensions:",
+      "z": "Temporarily disable browser extensions:"
      },
      {
       "t": "p",
-      "x": "And the care goes beyond brushing. With built-in tongue cleaning, whitening support, and gum care, you get advanced oral care in just 5 seconds, completely hands-free.",
-      "z": "而且，护理不仅仅是刷牙。内置舌头清洁、美白辅助和牙龈护理功能，让您仅需5秒即可享受先进的口腔护理，完全解放双手。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/203/416/d51e88902ce070699634bd99f86c70ac_original.gif?fit=scale-down&origin=ugc&q=92&v=1797347287&width=680&sig=wXE1JCkhArsHfSkDEgFjFi28JcLBqxn%2FZTKSnA13h8k%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/166/398/74fa8c6b4861a32180e1e0e61c014000_original.png?fit=scale-down&origin=ugc&q=100&v=1796991983&width=680&sig=9Bkv%2BWf4%2B8l%2B4P54m99lldMM98gUc51Jbrra9UFJfXQ%3D"
+      "x": "1.   Go to your browser settings.",
+      "z": "1. Go to your browser settings."
      },
      {
       "t": "p",
-      "x": "Spend less time brushing and more time getting on with your day. nanoOne is designed to bring your daily brushing routine down to just 5 seconds.",
-      "z": "减少刷牙时间，让您有更多时间享受生活。nanoOne旨在将您的日常刷牙时间缩短至仅5秒。"
+      "x": "2.   Locate your browser extensions and temporarily disable them.",
+      "z": "2. Locate your browser extensions and temporarily disable them."
      },
      {
       "t": "p",
-      "x": "Its 72–76 rotating brushing elements and over 300,000 ultra-fine nylon bristles work together to clean multiple tooth surfaces at once, achieving a brushing speed that no regular toothbrush can match.",
-      "z": "其72–76个旋转刷头和30多万根超细尼龙刷毛协同工作，一次性清洁多处牙齿表面，刷牙速度是普通牙刷无法比拟的。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/165/796/f358295b93b3cb60f25a2bb82cbe9fb5_original.gif?fit=scale-down&origin=ugc&q=92&v=1796986199&width=680&sig=rFwGwraroDKZOSmp24uLpj4tMjil8PEHDnLbAwbOuiI%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/166/219/10083417cd1d8e8830e836fa6ab64bc9_original.png?fit=scale-down&origin=ugc&q=100&v=1796990115&width=680&sig=hLF70lPZ%2BB9PjITMlMaWFFgbz9nT4UlfeB%2BefFACfLs%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/200/619/6b895c718623d9be7e1ceee423099e3d_original.gif?fit=scale-down&origin=ugc&q=92&v=1797331450&width=680&sig=BKw%2FzLLhnrFRbmmMC6ljPEYlQpeR58vlb4PFkvnnYow%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/260/926/5a011a5ac3a6df7a7ef22b0ec6b3c4b2_original.png?fit=scale-down&origin=ugc&q=100&v=1797865566&width=680&sig=WQifoIrjMJ51hfgGoRqk4KK6Z6wWplWKSojrDo21AiY%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/334/730/dedd6ece700e62ff2ba3f053e82da7b8_original.png?fit=scale-down&origin=ugc&q=100&v=1798543256&width=680&sig=4dsZGAIEWKBj9xjkO%2Bjqwc4S%2FUJelnI4k%2B35N%2F%2BlQN4%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/334/732/650ac209c2d518561113510b90444c5f_original.png?fit=scale-down&origin=ugc&q=100&v=1798543274&width=680&sig=da3fUcgFPuzT%2FVLKNOwFFSL8JH4jOrcWDzaFS8wyTvY%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/166/400/865fef8f3db3431b93fbbd99a2b35a2b_original.png?fit=scale-down&origin=ugc&q=100&v=1796991987&width=680&sig=4zb8Zyerb1yr5JIjVqOZg7SSH6KfrsAiNVHWqrRFJEU%3D"
+      "x": "3.   Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/nanoone/nanoone-a-dentist-level-oral-care-in-just-5-seconds).",
+      "z": "3. Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/nanoone/nanoone-a-dentist-level-oral-care-in-just-5-seconds)."
      },
      {
       "t": "p",
-      "x": "Fast brushing is only impressive if it's done well. That's why nanoOne is designed around dentist-recommended brushing techniques.",
-      "z": "快速刷牙只有刷得好才令人印象深刻。这就是为什么nanoOne的设计以牙医推荐的刷牙技巧为核心。"
+      "x": "Check your network settings:",
+      "z": "Check your network settings:"
      },
      {
       "t": "p",
-      "x": "From your front teeth to your back molars, its rotating brushes are designed to reach the inner, outer, and chewing surfaces of your teeth simultaneously, including those hard-to-reach areas you might miss with a regular toothbrush.",
-      "z": "从您的前牙到后磨牙，其旋转刷头旨在同时清洁牙齿的内侧、外侧和咬合面，包括您使用普通牙刷可能遗漏的那些难以触及的部位。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/166/230/e533201436590e11677fd6f4332b3cfa_original.png?fit=scale-down&origin=ugc&q=100&v=1796990182&width=680&sig=7N1ijjVQNJpRvNV8PGwOJdayTJmTbL9Wc3EZ%2BIU7SrU%3D"
+      "x": "1.   Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings.",
+      "z": "1. Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings."
      },
      {
       "t": "p",
-      "x": "The brushes rotate at approximately 45° toward the gumline, moving downward on your upper teeth and upward on your lower teeth. This coordinated brushing motion is designed to target plaque along the gumline for a more thorough, all-around clean.",
-      "z": "刷头以大约 45° 的角度朝向牙龈线旋转，在上牙上向下移动，在下牙上向上移动。这种协调的刷牙动作旨在针对牙龈线上的牙菌斑，以实现更彻底、更全面的清洁。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/187/894/ea2a6e31646ca3bdd0b3b65547bab5f3_original.gif?fit=scale-down&origin=ugc&q=92&v=1797239976&width=680&sig=lVRkzqLCVRhjWuwRwQlXsTRL7KyGyv2SOkOiH3v%2F4w0%3D"
+      "x": "2.   If you do not have permission to adjust network settings, try connecting to a different network.",
+      "z": "2. If you do not have permission to adjust network settings, try connecting to a different network."
      },
      {
       "t": "p",
-      "x": "A brighter smile, healthier gums, and an easier oral care routine.",
-      "z": "笑容更灿烂，牙龈更健康，口腔护理更轻松。"
-     },
-     {
-      "t": "p",
-      "x": "nanoOne brings brushing, whitening support, and gum care together. Support a whiter smile and healthier gums with every brush, without adding extra steps to your daily routine.",
-      "z": "nanoOne将刷牙、美白辅助和牙龈护理融为一体。每次刷牙都能让笑容更洁白、牙龈更健康，无需在日常护理中增加额外步骤。"
-     },
-     {
-      "t": "p",
-      "x": "Enjoy fresher breath and feel confident in every conversation.",
-      "z": "享受清新口气，在每次交谈中都充满自信。"
-     },
-     {
-      "t": "p",
-      "x": "nanoOne’s built-in tongue cleaner uses high-frequency micro-vibrations and soft silicone pads to remove up to 90% of odor-causing microbes from your tongue while brushing your teeth.",
-      "z": "nanoOne的内置舌苔清洁器采用高频微振动和柔软的硅胶垫，在刷牙的同时去除舌头上多达90%的致臭微生物。"
-     },
-     {
-      "t": "p",
-      "x": "All that freshness without a separate tongue-cleaning routine.![Image 22](https://i.kickstarter.com/assets/056/165/761/e28ddf50394e292d687e3c48710a740b_original.gif?fit=scale-down&origin=ugc&q=92&v=1796985938&width=700&sig=bGtwc5XLDm3weeErcbzwogf2q%2Bpk3B9wGukHYBVCiH8%3D)",
-      "z": "无需单独的舌头清洁步骤，即可享受清新口气！[图片22](https://i.kickstarter.com/assets/056/165/761/e28ddf50394e292d687e3c48710a740b_original.gif?fit=scale-down&origin=ugc&q=92&v=1796985938&width=700&sig=bGtwc5XLDm3weeErcbzwogf2q%2Bpk3B9wGukHYBVCiH8%3D)"
-     },
-     {
-      "t": "p",
-      "x": "nanoOne is designed to adapt to your mouth for comfortable, precise brushing.",
-      "z": "nanoOne专为贴合您的口腔而设计，带来舒适、精准的刷牙体验。"
-     },
-     {
-      "t": "p",
-      "x": "With brush modules available in 3 anatomical sizes, a central hinge, and flexible brush supports, nanoOne adjusts to the natural shape of your dental arch. Simply give the mouthpiece a gentle squeeze to insert it. Once inside, it opens to fit around your teeth, helping the brushes reach more tooth surfaces.",
-      "z": "nanoOne的刷头模块有3种解剖尺寸可供选择，配有中央铰链和柔性刷头支撑，可适应您的牙弓自然形状。只需轻轻捏一下牙托即可将其插入。进入口腔后，它会张开以贴合您的牙齿，帮助刷头触及更多的牙齿表面。"
-     },
-     {
-      "t": "p",
-      "x": "Its medical-grade nylon bristles gently massage your gums, while its adaptive design is engineered to minimize pressure and gag reflex triggers for a more comfortable brushing experience.",
-      "z": "其医用级尼龙刷毛可轻轻按摩牙龈，而其自适应设计旨在最大限度地减少压力和引发呕吐反射，从而带来更舒适的刷牙体验。"
-     },
-     {
-      "t": "p",
-      "x": "Choose from soft, medium, or hard bristles to find what feels best for you.",
-      "z": "从软毛、中等硬度或硬毛中选择，找到最适合您的刷毛。"
-     },
-     {
-      "t": "p",
-      "x": "*The nanoOne device itself comes in one standard size. You'll be able to choose your brush module size (S, M, or L) before shipping using our digital or printable sizing guide.",
-      "z": "*nanoOne设备本身只有一个标准尺寸。您可以在发货前使用我们的数字或可打印尺码指南选择刷头模块的尺码（S、M或L）。"
-     },
-     {
-      "t": "p",
-      "x": "Keep your nanoOne clean and ready for your next brush without any extra effort.",
-      "z": "保持nanoOne洁净，无需额外操作即可随时再次刷牙。"
-     },
-     {
-      "t": "p",
-      "x": "Simply rinse it after use and place it back in its dock. The built-in UV-C light is designed to reduce microorganisms on the brush surfaces.",
-      "z": "使用后只需冲洗干净，然后放回底座即可。内置的UV-C灯旨在减少刷头表面上的微生物。"
-     },
-     {
-      "t": "p",
-      "x": "The hygiene cycle runs automatically while nanoOne charges, so there's nothing extra for you to do.",
-      "z": "nanoOne充电时，卫生周期会自动运行，因此您无需进行任何额外操作。"
-     },
-     {
-      "t": "p",
-      "x": "Charge for just 10 minutes and enjoy over 3 months of daily brushing.*",
-      "z": "只需充电 10 分钟，即可享受超过 3 个月的日常刷牙体验。*"
-     },
-     {
-      "t": "p",
-      "x": "With up to 200 brushing sessions per charge, you can brush twice a day without constantly worrying about recharging. And when it's time to travel, you can leave your charger at home.",
-      "z": "每次充电最多可刷牙200次，您可以每天刷牙两次，无需时时担心充电问题。当您需要出行时，您可以将充电器留在家里。"
-     },
-     {
-      "t": "p",
-      "x": "Simply place nanoOne on its magnetic wireless charging dock whenever it needs a power boost.",
-      "z": "当nanoOne需要充电时，只需将其放在磁性无线充电底座上即可。"
-     },
-     {
-      "t": "p",
-      "x": "*Based on two 5-second brushing sessions per day in Daily Clean mode.",
-      "z": "*基于每天在“日常清洁”模式下刷牙两次，每次 5 秒。"
+      "x": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/nanoone/nanoone-a-dentist-level-oral-care-in-just-5-seconds) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation.",
+      "z": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/nanoone/nanoone-a-dentist-level-oral-care-in-just-5-seconds) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation."
      }
     ]
    },
@@ -1395,11 +1287,11 @@
     "currency": "USD",
     "currencySymbol": "$",
     "goal": 2000.0,
-    "pledged": 41081.0,
-    "usdPledged": "41081.0",
+    "pledged": 41508.0,
+    "usdPledged": "41508.0",
     "goalUsd": 2000.0,
-    "percentFunded": 2054.05,
-    "backers": 199,
+    "percentFunded": 2075.4,
+    "backers": 201,
     "deadline": 1799672405,
     "launchedAt": 1796216405,
     "staffPick": false,
@@ -1410,10 +1302,10 @@
      "ai",
      "solar"
     ],
-    "score": 0.6097,
+    "score": 0.6101,
     "coverRemote": "https://i.kickstarter.com/assets/056/210/601/61d42eb857170767581b352d8b972e14_original.jpg?anim=false&fit=cover&gravity=auto&height=576&origin=ugc&q=92&v=1797401373&width=1024&sig=N6lNr4fiOc4PB8LtyPJwExDC1W1IDGYeJdW9bxHlQ%2FE%3D",
-    "videoMp4": null,
-    "videoHls": null,
+    "videoMp4": "https://v2.kickstarter.com/1798728767-8xBtt4h4al7F4KNIu9L8TO%2Bt%2FAdzzeKinznPUFNj%2FD4%3D/projects/5412798/video-1481923-h264_high.mp4",
+    "videoHls": "https://v2.kickstarter.com/1798728767-8xBtt4h4al7F4KNIu9L8TO%2Bt%2FAdzzeKinznPUFNj%2FD4%3D/projects/5412798/video-1481923-hls_playlist.m3u8",
     "rewards": [
      {
       "id": 11564351,
@@ -1450,307 +1342,220 @@
      }
     ],
     "rewardsTotal": 14,
-    "tiersDate": "2026-12-31",
-    "tiersCarried": "2026-12-31",
+    "tiersDate": "2027-01-01",
+    "tiersCarried": "",
     "cues": [
      [
       0.0,
       2.56,
-      "有些礼物能让专业学习更近一步。"
+      "Some gifts bring major a little closer."
      ],
      [
       2.56,
       4.56,
-      "感谢使用"
+      "Thank you!"
      ],
      [
       5.56,
       6.56,
-      "嗟乎！"
+      "Wow!"
      ],
      [
       6.56,
       8.89,
-      "认识一下Zubuddy，一个来自后院的小小奇迹，"
+      "Meet Zubuddy, a little backyard wonder you"
      ],
      [
       8.89,
       10.0,
-      "可以一起设置。"
+      "can set up together."
      ],
      [
       10.0,
       12.99,
-      "只需几个简单步骤，即可了解街区"
+      "A few simple steps, and the neighborhood"
      ],
      [
       12.99,
       15.0,
-      "有一个新的停靠点。"
+      "has a new place to stop by."
      ],
      [
       15.0,
       19.31,
-      "轻触一下，即可将熟悉的通话发送到"
+      "One tap sends a familiar call into the"
      ],
      [
       19.31,
       20.1,
-      "花园"
+      "garden."
      ],
      [
       20.1,
       25.2,
-      "有客人来的时候，爷爷不会"
+      "When a visitor arrives, grandpa doesn't"
      ],
      [
       25.2,
       27.95,
-      "必须错过一件事。"
+      "have to miss a thing."
      ],
      [
       27.95,
       32.97,
-      "欢迎您，Grace Steiner！"
+      "Welcome, Grace Steiner!"
      ],
      [
       32.97,
       35.72,
-      "Zubuddy 会将您的英语口语"
+      "Speaking English, Zubuddy turns your words"
      ],
      [
       35.72,
       36.77,
-      "变成鸟鸣。"
+      "into bird calls."
      ],
      [
       36.77,
       39.41,
-      "小鸟一直在吃东西，一直在叽叽喳喳地叫。"
+      "The birds keep eating and chirp right"
      ],
      [
       39.41,
       39.77,
-      "返回"
+      "back."
      ],
      [
       39.77,
       44.52,
-      "然后，小细节将成为主角"
+      "Then the little details take center stage"
      ],
      [
       44.52,
       48.81,
-      "从意想不到的第二位房客到每一位房客"
+      "from a surprise second guest to every"
      ],
      [
       48.81,
       50.66,
-      "羽毛在视野中。"
+      "feather in view."
      ],
      [
       50.66,
       53.66,
-      "当不速之客出现时……"
+      "And when an uninvited guest shows up..."
      ],
      [
       53.66,
       59.57,
-      "Zubuddy 介入。"
+      "Zubuddy steps in."
      ],
      [
       59.57,
       62.57,
-      "这样，您就可以待在欢乐的中心。"
+      "So you can stay right where the fun is."
      ],
      [
       62.57,
       68.0,
-      "下雨时，托盘将收回"
+      "Rain starts, the tray retracts"
      ],
      [
       68.0,
       70.53,
-      "到"
+      "automatically."
      ],
      [
       70.53,
       76.67,
-      "苹果树告诉爷爷，种子快用完了。"
+      "Low on seed, an apple-ert tells grandpa"
      ],
      [
       76.67,
       79.82,
-      "是时候补货了。"
+      "it's time to refill."
      ],
      [
       79.82,
       83.16,
-      "太阳能辅助供电和全天候设计"
+      "Solar-assisted power and a weather-ready"
      ],
      [
       83.16,
       85.67,
-      "专为后院打造的设计。"
+      "design, made for the backyard."
      ],
      [
       85.67,
       89.56,
-      "收藏喜爱的景点。"
+      "Save a favorite visit."
      ],
      [
       89.56,
       91.56,
-      "分享一个美妙的瞬间。"
+      "Share a little moment of wonder."
      ],
      [
       91.56,
       96.74,
-      "Zubuddy，更贴近大自然。"
+      "Zubuddy, a little closer to nature."
      ]
     ],
-    "vttLang": "zh",
+    "vttLang": "en",
     "story": [
      {
       "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/211/439/5c725c4d19cbc96598df9917fda6457e_original.jpg?fit=scale-down&origin=ugc&q=92&v=1797407942&width=680&sig=E5eamcjteWU2Stw7f5i0KRgKqmj7F0k%2BOD13f3PvyLU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/079/370/64315e79c0a7012ed245aea7fe1b2289_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796211188&width=680&sig=36B%2BM7emzCYHwy5b718OWv1hYC6iiH3jEksetImPB1U%3D"
+      "u": "https://www.kickstarter.com/favicon.ico"
      },
      {
       "t": "p",
-      "x": "A bird can land, choose a seed, and be gone before you've set down your coffee. ZooBuddy brings you close enough to notice the seed in its beak. This smart feeder lets you watch in 4K photos and 4K video, learn who's visiting, and play a bird call from your phone. A solar roof and a tray that retracts for rain and squirrels help keep the table ready for whoever lands next.",
-      "z": "一只鸟可以降落，挑选一颗种子，然后在您放下咖啡之前飞走。ZooBuddy让您近距离观察，甚至能看到鸟儿嘴里的种子。这款智能喂食器让您可以通过4K照片和4K视频进行观察，了解来访的鸟类，并用手机播放鸟鸣声。太阳能顶棚和可收回的托盘可遮挡雨水和松鼠，让喂食器随时准备好迎接下一位访客。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/088/976/09a39b987771601c66f1d66e1474c41c_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796287862&width=680&sig=WQMyxUN96PbgTnhfolyqzkI7Rh6Baqb16s%2FPAbFElwA%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/077/179/34661935ec24b089de8b2e4cf037fe43_original.gif?fit=scale-down&origin=ugc&q=92&v=1796196873&width=680&sig=nJxdX9d8oQyJYI603QQ2zPH3QZ8LO4GBeCgCfnKLgdI%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/076/743/7712e85197d3d9c73ba5a6e21811560f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796193938&width=680&sig=rYKyQDhfIEd2k4brKu281wwsIp6jE5KcEEPkf%2BE1Wq8%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/079/014/4efe53629d4ede580e76b317158387b5_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796208476&width=680&sig=1yGGPUFcRA83XsN6ZMTkwazyQL9Ygik%2Bq5CMXmNtp2c%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/076/963/7df40d7fa0737c3b7f2c43b6b030dad6_original.gif?fit=scale-down&origin=ugc&q=92&v=1796195119&width=680&sig=e%2FqYRoaH%2BtqqCrhlZdjwZ5HGqHOX8Do6IdqsmRuf828%3D"
+      "x": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.",
+      "z": "This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot."
      },
      {
       "t": "p",
-      "x": "Some mornings, your first visitor arrives while you're still making breakfast. ZooBuddy sends a notification when a bird stops by. Open the live view and you might catch a chickadee weighing up two sunflower seeds before flying off with one.",
-      "z": "有些早上，您还在做早餐时，第一位访客就来了。当有鸟儿光临，ZooBuddy会发送通知。打开实时视图，您可能会看到一只山雀在掂量两粒葵花籽，然后叼走一粒飞走。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/086/408/e00e06d22410ca69269d34e89d88c13f_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796267328&width=680&sig=ajWeygEAMwuSDYyY%2BcgKyGUzM%2Fxq0YbgucFskUNaOkY%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/079/017/818a5ea82ae5dfffcec136f219b9b9c8_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796208498&width=680&sig=l%2BLXLXOGLirV9kB%2BCko0avoud3mm5%2FnlUGEqWfjZUKU%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/076/997/56e9656429f40517d3bcb2b13858765c_original.gif?fit=scale-down&origin=ugc&q=92&v=1796195327&width=680&sig=ebK%2BUCvge2cQfqk6tWG3pdqyCxCyJdHiN%2Bub8zgMn2w%3D"
+      "x": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:",
+      "z": "Your browser extensions or network settings have blocked the security verification process required by www.kickstarter.com. To resolve this, try the following steps:"
      },
      {
       "t": "p",
-      "x": "You know the little bird with the black cap by sight. Now you can learn its name. ZooBuddy's AI helps identify the species at your feeder, so the next time those familiar white cheeks appear, you'll know who stopped by.",
-      "z": "您见过这种头顶黑色的鸟。现在，您可以知道它的名字了。ZooBuddy 的人工智能可以帮助您识别出现在您喂食器上的鸟类，这样下次当那些熟悉的白脸颊出现时，您就知道是谁来访了。"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/086/097/437cc409dc8e4f26c89a82a0889ad247_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796264856&width=680&sig=W9f7xaKuzfV5xS7Xirp3QN5xk7yn%2BFibC18yO%2FiVLHc%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/088/996/def51ea491d9c114e41c890b12118c50_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796287992&width=680&sig=wZRrHJih%2Br55HjItaFQnFEJIeIqA%2B%2Bqu9t6rOd6mjl4%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/077/005/cc4811bae7ecd1794e12b1427305ccee_original.gif?fit=scale-down&origin=ugc&q=92&v=1796195372&width=680&sig=lMC3FfBgIv44uDUoWeBqoJ7ORMw%2FVkZnJw4nw4z7Qhc%3D"
-     },
-     {
-      "t": "img",
-      "u": "https://i.kickstarter.com/assets/056/088/423/9f46d3d607ed45b16fe14d25846c6caf_original.jpg?fit=scale-down&origin=ugc&q=92&v=1796282631&width=680&sig=ofXFIQSAOFJiu7geDL9MZJbHQ01X5M7d5qR304Vv%2Bmo%3D"
+      "x": "Temporarily disable browser extensions:",
+      "z": "Temporarily disable browser extensions:"
      },
      {
       "t": "p",
-      "x": "Save an AI-enhanced 4K photo for a closer look at the fine red feathers around a cardinal's eye. Switch to 4K video to capture the landing, the shuffle, and the takeoff. The 160° field of view leaves room for the bird waiting at the other end of the perch.",
-      "z": "保存一张经 AI 增强的 4K 照片，近距离观察红雀眼睛周围的细小红色羽毛。切换到 4K 视频，捕捉鸟儿降落、蹭步和起飞的瞬间。160°的视野范围为栖木另一端等待的鸟儿留出了空间。"
+      "x": "1.   Go to your browser settings.",
+      "z": "1. Go to your browser settings."
      },
      {
       "t": "p",
-      "x": "What would you say to the little visitor outside your window? Say it in the ZooBuddy app, and AI turns your greeting into a playful birdlike call. Your backyard hello might start with a simple Good morning, little one.",
-      "z": "你会对窗外的小访客说什么？在ZooBuddy应用中说出来，人工智能会将您的问候语变成俏皮的鸟鸣声。您在后院的问候可能以一句简单的“早上好，小家伙”开始。"
+      "x": "2.   Locate your browser extensions and temporarily disable them.",
+      "z": "2. Locate your browser extensions and temporarily disable them."
      },
      {
       "t": "p",
-      "x": "Choosing the seed is part of the pleasure of feeding birds. Fill the 2L hopper with a mix for the visitors you hope to see. Its clear sides let you check how much is left with a glance through the kitchen window.",
-      "z": "选择鸟食是喂鸟乐趣的一部分。在2升的料斗中装入您希望吸引的访客喜爱的混合饲料。通过厨房的窗户，您一眼就能看到透明的侧面，从而了解剩余的鸟食量。"
+      "x": "3.   Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/zoobuddy/zoobuddy-worlds-first-ai-bird-talking-4k-bird-feeder).",
+      "z": "3. Once browser extensions are disabled, [refresh this page](https://www.kickstarter.com/projects/zoobuddy/zoobuddy-worlds-first-ai-bird-talking-4k-bird-feeder)."
      },
      {
       "t": "p",
-      "x": "Wondering whether there's still breakfast on the tray? A laser sensor tracks the seed level in the hopper, while the camera checks what's available to eat. When supplies run low, ZooBuddy sends a reminder to your phone.",
-      "z": "想知道托盘上还有没有早餐吗？激光传感器跟踪料斗中的种子水平，而摄像头则检查有哪些食物可供食用。当食物即将用完时，ZooBuddy会向您的手机发送提醒。"
+      "x": "Check your network settings:",
+      "z": "Check your network settings:"
      },
      {
       "t": "p",
-      "x": "A squirrel has a way of treating the whole feeder as takeaway. ZooBuddy plays a warning sound as it approaches. If it keeps coming closer, the seed tray retracts. Once it leaves, the tray slides back out for the birds.",
-      "z": "A squirrel has a way of treating the whole feeder as takeaway. ZooBuddy plays a warning sound as it approaches. If it keeps coming closer, the seed tray retracts. Once it leaves, the tray slides back out for the birds."
+      "x": "1.   Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings.",
+      "z": "1. Verify if your internet or firewall settings have blocked your device from reaching “challenges.cloudflare.com”. You may need to consult your operating system's help documentation or your network administrator for guidance on adjusting firewall settings."
      },
      {
       "t": "p",
-      "x": "When the drops reach ZooBuddy, the seed tray draws inside, helping shelter the mix from rain before it gets soggy. Once the shower passes, the tray slides out again. You can stay by the window for this one.",
-      "z": "When the drops reach ZooBuddy, the seed tray draws inside, helping shelter the mix from rain before it gets soggy. Once the shower passes, the tray slides out again. You can stay by the window for this one."
+      "x": "2.   If you do not have permission to adjust network settings, try connecting to a different network.",
+      "z": "2. If you do not have permission to adjust network settings, try connecting to a different network."
      },
      {
       "t": "p",
-      "x": "Find a spot where sunlight reaches the roof, and the built-in 3W panel will top up the battery through the day. It's a small detail you'll appreciate when you step outside with a scoop of seed and can leave the charging cable indoors.",
-      "z": "Find a spot where sunlight reaches the roof, and the built-in 3W panel will top up the battery through the day. It's a small detail you'll appreciate when you step outside with a scoop of seed and can leave the charging cable indoors."
-     },
-     {
-      "t": "p",
-      "x": "The sun may slip behind the trees long before the last bird leaves. ZooBuddy draws on its removable 5,200mAh battery when daylight fades. When the feeder needs a fuller charge, you can top it up via USB-C.",
-      "z": "The sun may slip behind the trees long before the last bird leaves. ZooBuddy draws on its removable 5,200mAh battery when daylight fades. When the feeder needs a fuller charge, you can top it up via USB-C."
-     },
-     {
-      "t": "p",
-      "x": "Note: You’ll be able to choose your preferred color in the post-campaign survey after the Kickstarter campaign ends.",
-      "z": "Note: You’ll be able to choose your preferred color in the post-campaign survey after the Kickstarter campaign ends."
-     },
-     {
-      "t": "p",
-      "x": "Some visits deserve a second look. With up to 30 days of cloud storage, you can return to the moment a goldfinch landed at the edge of the frame, or show someone over dinner the bird they missed that morning.",
-      "z": "Some visits deserve a second look. With up to 30 days of cloud storage, you can return to the moment a goldfinch landed at the edge of the frame, or show someone over dinner the bird they missed that morning."
-     },
-     {
-      "t": "p",
-      "x": "You probably know exactly who'd love that clip of a cardinal with a seed balanced on the tip of its beak. Share your favorite ZooBuddy photos and videos on social media. Look who came for breakfast is all the caption you need.",
-      "z": "You probably know exactly who'd love that clip of a cardinal with a seed balanced on the tip of its beak. Share your favorite ZooBuddy photos and videos on social media. Look who came for breakfast is all the caption you need."
-     },
-     {
-      "t": "p",
-      "x": "At [ZooBuddy](https://zoobuddy.cn/), we believe a closer connection with nature begins with the everyday moments around us. Our mission is to bring intelligent technology and natural beauty together, helping people discover, appreciate, and care for the wildlife that shares their surroundings.",
-      "z": "At [ZooBuddy](https://zoobuddy.cn/), we believe a closer connection with nature begins with the everyday moments around us. Our mission is to bring intelligent technology and natural beauty together, helping people discover, appreciate, and care for the wildlife that shares their surroundings."
-     },
-     {
-      "t": "p",
-      "x": "We create smart bird feeders that combine practical functionality with thoughtful design. Inspired by the textures and colors of nature, our products are designed to complement gardens and outdoor spaces while making birdwatching more accessible, engaging, and personal. Through connected viewing and intelligent features, we turn passing visits into opportunities for discovery, learning, and shared enjoyment.",
-      "z": "We create smart bird feeders that combine practical functionality with thoughtful design. Inspired by the textures and colors of nature, our products are designed to complement gardens and outdoor spaces while making birdwatching more accessible, engaging, and personal. Through connected viewing and intelligent features, we turn passing visits into opportunities for discovery, learning, and shared enjoyment."
-     },
-     {
-      "t": "p",
-      "x": "Our vision extends beyond a single feeder. We aspire to build a community connected by curiosity, a love of birds, and respect for the natural world. Whether enjoyed alone, shared across generations, or given as a meaningful gift, ZooBuddy invites everyone to become an observer and a guardian of nature—one bird visit at a time.",
-      "z": "Our vision extends beyond a single feeder. We aspire to build a community connected by curiosity, a love of birds, and respect for the natural world. Whether enjoyed alone, shared across generations, or given as a meaningful gift, ZooBuddy invites everyone to become an observer and a guardian of nature—one bird visit at a time."
+      "x": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/zoobuddy/zoobuddy-worlds-first-ai-bird-talking-4k-bird-feeder) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation.",
+      "z": "If these steps do not resolve the issue, refer to Cloudflare's [troubleshooting documentation](https://www.kickstarter.com/projects/zoobuddy/zoobuddy-worlds-first-ai-bird-talking-4k-bird-feeder) for more help. For detailed guidance on how to disable your browser extensions or check your network settings, refer to your browser or device’s documentation."
      }
     ]
    }
